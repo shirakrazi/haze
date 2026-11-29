@@ -1,30 +1,20 @@
 {
- "updated": "2026-11-29T22:00:00+08:00",
+ "updated": "2026-11-30T05:00:00+08:00",
  "psi": {
-  "west": 51,
-  "east": 47,
-  "central": 55,
-  "south": 42,
-  "north": 53
+  "west": 53,
+  "east": 45,
+  "central": 54,
+  "south": 43,
+  "north": 52
  },
  "pm25": {
-  "west": 26,
-  "east": 20,
-  "central": 30,
-  "south": 12,
-  "north": 21
+  "west": 5,
+  "east": 5,
+  "central": 3,
+  "south": 4,
+  "north": 3
  },
  "hist": [
-  {
-   "t": "2026-11-24T18:00:00+08:00",
-   "psi": {
-    "west": 36,
-    "east": 43,
-    "central": 49,
-    "south": 41,
-    "north": 38
-   }
-  },
   {
    "t": "2026-11-24T20:00:00+08:00",
    "psi": {
@@ -494,9 +484,19 @@
     "south": 42,
     "north": 53
    }
+  },
+  {
+   "t": "2026-11-30T05:00:00+08:00",
+   "psi": {
+    "west": 53,
+    "east": 45,
+    "central": 54,
+    "south": 43,
+    "north": 52
+   }
   }
  ],
- "newsUpdated": "2026-11-29T22:34:40+08:00",
+ "newsUpdated": "2026-11-30T05:56:12+08:00",
  "news": [
   {
    "source": "CNA",
@@ -505,6 +505,13 @@
    "time": "",
    "summary": "Added by the page owner. Open the article for CNA's full report.",
    "pinned": true
+  },
+  {
+   "source": "The Straits Times",
+   "title": "Prabowo apologises to Singapore and Malaysia for issues caused by haze during ASEAN Summit",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9kWFhBOW9Bdnpoa0FRN3VTaVlSaDhrWWQzWXRPQTV5OWk3MVVDWTJXX2ZHTTdzY3lMWU5SSlVTNTRmWUIxVVAyYVRtdjQ4UDZLZ2dBTXNLdkJDMEQxTmc?oc=5",
+   "time": "2026-11-29T22:28:53+08:00",
+   "summary": ""
   },
   {
    "source": "The Straits Times",
@@ -518,13 +525,6 @@
    "title": "Singapore to strengthen regional framework on haze when it’s ASEAN chair in 2027",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPWVBXSVY3emdXYmlWWG82UDVpdEpEMi1TWGJtdlE4aWZDeDFLM1h3anJ0NGd4NXpsWXE2TEdrc3NEVl8tSW1ObHdfX093d3BxTGZRbE1LOWRQX3BvNWc?oc=5",
    "time": "2026-11-29T10:40:23+08:00",
-   "summary": ""
-  },
-  {
-   "source": "The Straits Times",
-   "title": "The Singapore connections to the Indonesian companies causing the haze",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE12LTZsQnVNSE9BeElxVzd1STh4U3VXMm1xbjRUaGtBUXkyTE56WDZZS0N4Mnd6SGZXZG5vamRrREYzOGpTYjRmelMyNnlBRkozMnVkb0xzS2x1bU82RXc?oc=5",
-   "time": "2026-11-29T10:13:00+08:00",
    "summary": ""
   },
   {
