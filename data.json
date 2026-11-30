@@ -1,30 +1,20 @@
 {
- "updated": "2026-11-30T05:00:00+08:00",
+ "updated": "2026-11-30T11:00:00+08:00",
  "psi": {
-  "west": 53,
-  "east": 45,
-  "central": 54,
-  "south": 43,
-  "north": 52
+  "west": 54,
+  "east": 46,
+  "central": 52,
+  "south": 41,
+  "north": 49
  },
  "pm25": {
-  "west": 5,
-  "east": 5,
-  "central": 3,
-  "south": 4,
-  "north": 3
+  "west": 7,
+  "east": 8,
+  "central": 6,
+  "south": 5,
+  "north": 9
  },
  "hist": [
-  {
-   "t": "2026-11-24T20:00:00+08:00",
-   "psi": {
-    "west": 39,
-    "east": 44,
-    "central": 52,
-    "south": 43,
-    "north": 39
-   }
-  },
   {
    "t": "2026-11-24T21:00:00+08:00",
    "psi": {
@@ -494,9 +484,19 @@
     "south": 43,
     "north": 52
    }
+  },
+  {
+   "t": "2026-11-30T11:00:00+08:00",
+   "psi": {
+    "west": 54,
+    "east": 46,
+    "central": 52,
+    "south": 41,
+    "north": 49
+   }
   }
  ],
- "newsUpdated": "2026-11-30T05:56:12+08:00",
+ "newsUpdated": "2026-11-30T11:08:53+08:00",
  "news": [
   {
    "source": "CNA",
@@ -505,6 +505,13 @@
    "time": "",
    "summary": "Added by the page owner. Open the article for CNA's full report.",
    "pinned": true
+  },
+  {
+   "source": "The Straits Times",
+   "title": "NEA issues notices to 3 more companies in Indonesia over fires contributing to haze",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QRTlXdFpnNjFCWFpNaFJ6WEdwMXJ3SEdTY05mdF9HS0d2SEdhcXdZYXkycTBaQ1JGQm56a05KVlRRaXZTR1BGYmZ2cHdGOFZZYmZlOFhxNURUNC1rNWc?oc=5",
+   "time": "2026-11-30T09:56:49+08:00",
+   "summary": ""
   },
   {
    "source": "The Straits Times",
@@ -521,31 +528,10 @@
    "summary": ""
   },
   {
-   "source": "The Straits Times",
-   "title": "Singapore to strengthen regional framework on haze when it’s ASEAN chair in 2027",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPWVBXSVY3emdXYmlWWG82UDVpdEpEMi1TWGJtdlE4aWZDeDFLM1h3anJ0NGd4NXpsWXE2TEdrc3NEVl8tSW1ObHdfX093d3BxTGZRbE1LOWRQX3BvNWc?oc=5",
-   "time": "2026-11-29T10:40:23+08:00",
-   "summary": ""
-  },
-  {
    "source": "Tempo.co English",
    "title": "Fact Check: Are Jokowi and Purbaya Now Leading Indonesia's PSI Party?",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQlZxRmlLdm1Tb245dGZ5T2lyOXhNT2xtenVhS0piMlo0NllkaVM1dGdqOXhwdzZ1MWU3R3R3d3Y4cTBDR0pjdEVoZTRtX1hVemkwYzg4Qm9PY3I4SzJLSUYtUjRJUTNpZElRcy1MREFsb1doVHI3ZmZqWVBFS25jLUVMTmdpSmJDcmZMNHVHTmsxakVWdlJyajEwdFZDOWxB?oc=5",
    "time": "2026-11-29T07:00:00+08:00",
-   "summary": ""
-  },
-  {
-   "source": "Yeni Safak English",
-   "title": "Indonesia's forest fires cover region in haze",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdXo0RWxZTDlSNnV0Zmp4RU5ydEFNS041UmNSVVU4aWNtXzZwczRVT3ZlU0pnbHIzamUyT3dVbUQzNkVvVGhiYTNKd09Ub1VMaGtMZjhBTUpjNnFmem13QzBlSHF5c3ZjV0w3RWRIM0pPZHA2N1hYZlgzUzBUUGZVOXRIX051Xy1ZNklj?oc=5",
-   "time": "2026-11-28T09:48:25+08:00",
-   "summary": ""
-  },
-  {
-   "source": "Yeni Safak English",
-   "title": "Indonesian leader prays for rain in haze-hit city",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdVFQVmpkVWctcWRiY0xTQ2dnU3hkaEpzYnZwTlBtdmhwTUkycUhsSU5qMVl0OXVRWHZVRTdNOVBXZ0xVWXFDTW1nNzZrM0ZLZC13TnBXUU9nV0ZlZTlZallnVGs1aS1wQzRwQ1FXa0Q0NUZtalFxRUI0UElZLVZYXzNrWUs4aWNjcjNnOU52YjhOdw?oc=5",
-   "time": "2026-11-28T09:44:20+08:00",
    "summary": ""
   }
  ]
