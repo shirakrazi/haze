@@ -1,30 +1,20 @@
 {
- "updated": "2026-12-01T12:00:00+08:00",
+ "updated": "2026-12-02T06:00:00+08:00",
  "psi": {
-  "west": 51,
-  "east": 41,
-  "central": 47,
-  "south": 37,
-  "north": 41
+  "west": 37,
+  "east": 45,
+  "central": 36,
+  "south": 36,
+  "north": 37
  },
  "pm25": {
-  "west": 4,
-  "east": 11,
+  "west": 6,
+  "east": 10,
   "central": 8,
-  "south": 10,
-  "north": 9
+  "south": 8,
+  "north": 8
  },
  "hist": [
-  {
-   "t": "2026-11-24T23:00:00+08:00",
-   "psi": {
-    "west": 40,
-    "east": 41,
-    "central": 51,
-    "south": 44,
-    "north": 42
-   }
-  },
   {
    "t": "2026-11-25T00:00:00+08:00",
    "psi": {
@@ -494,9 +484,19 @@
     "south": 37,
     "north": 41
    }
+  },
+  {
+   "t": "2026-12-02T06:00:00+08:00",
+   "psi": {
+    "west": 37,
+    "east": 45,
+    "central": 36,
+    "south": 36,
+    "north": 37
+   }
   }
  ],
- "newsUpdated": "2026-12-01T12:14:42+08:00",
+ "newsUpdated": "2026-12-02T06:38:29+08:00",
  "news": [
   {
    "source": "CNA",
@@ -507,24 +507,52 @@
    "pinned": true
   },
   {
+   "source": "IQAir",
+   "title": "Air quality and haze in Toledo",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Sa2dxX0M3Sl9TY1c0a3hYOHFGYjZRclZGb3RITzFvNnBVNDRVcTJRUVhfU3hkRVhoeUxweVFMaEFWWTlwaGRkZGZFa2pFaFh3NmhGY3pKMnYtbFRHS3NBUFFSRXljQ3EwellqS0p6alVTelRrZkhab2I5cw?oc=5",
+   "time": "2026-12-02T03:26:36+08:00",
+   "summary": ""
+  },
+  {
+   "source": "The Straits Times",
+   "title": "The Singapore connections to the Indonesian companies causing the haze",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE12LTZsQnVNSE9BeElxVzd1STh4U3VXMm1xbjRUaGtBUXkyTE56WDZZS0N4Mnd6SGZXZG5vamRrREYzOGpTYjRmelMyNnlBRkozMnVkb0xzS2x1bU82RXc?oc=5",
+   "time": "2026-12-02T00:33:38+08:00",
+   "summary": ""
+  },
+  {
+   "source": "The Straits Times",
+   "title": "Companies expected to cooperate with haze investigation: Shanmugam",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMYjlTYTBQUkxYcktvSkpWUlZGWXJCQnVKWEZ6ZlV1WUl1T3B0WUJ5TTh3NUpBenZOdjV4SUlPanQ0VW5WR0VsUXF3TFNvZnFGMllpMUNpWWF5MG5VcVE?oc=5",
+   "time": "2026-12-01T22:32:06+08:00",
+   "summary": ""
+  },
+  {
+   "source": "IQAir",
+   "title": "Air quality and haze in Padangbatung",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNT2NqdHh0TWJqQlhORHdOOGZyRmJoc0pFNlFMT0JKelBmVHhGeU5oZXZ5X1ZwU2pBOFo5bDlsRk1ReXpiRUhzY21WazQ3S0xYRWk2LWdCZ01aVkFlNUdIOV92Sy1GZjB1X2ZNUDRlSzlXcXZMRF9TeUFVSnNIaHd4RzZR?oc=5",
+   "time": "2026-12-01T21:29:12+08:00",
+   "summary": ""
+  },
+  {
+   "source": "The Sun Malaysia",
+   "title": "Malaysia seeks stronger ASEAN haze response, sustainable funding, says Mohamad Hasan",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeXlraHE1M1IyMW5wVzRMNDZoa1NDTmZnajJpSXI1TDlpYVlLSGVWTlQyc2VsR0l1czF0SVk1MEhPUzNKWXNxOVltYmxhMnhWTnJ1MDVkTk10TmItWHE2QV9nY1B4WDNiVXBaZF9nU2QwQUpjOXlWNzlsTm1iLWoxM0FMbzFZc3Y1Y2tpLTZWSkxYMkJNUXlLQU5WZ29ueTlKNmxFX3dwTXJuRGFvUHlYWENKZV9nVnM0R1BBNHNnQzFUb2VnaWdB?oc=5",
+   "time": "2026-12-01T13:58:52+08:00",
+   "summary": ""
+  },
+  {
+   "source": "The Business Times",
+   "title": "After COP31, Asean must act on haze now",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZlhTdGJGNktzb0JyUElIZGt1cWxQaVpYRnB1bmIxYmtSTWNTYmNoUXBBSUZmLWhPYmdtNS1nOExOeGxHRWcxVWhoM0tjYUFnd00yRVFDNFhKM0tKeEQ4UG5IX0htdDdySUFjVU9xNlZGc19vcExpWk9xM3BBYk9WYWozcndoWThUNFUzZW53?oc=5",
+   "time": "2026-12-01T13:00:00+08:00",
+   "summary": ""
+  },
+  {
    "source": "The Straits Times",
    "title": "Why this year’s haze in Singapore could be as bad as 2015",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsX2l1MDV6LU5lbWJYbW96WXdkV3o3eUczNldUZ3BFeHJXWmR4dUJtbG9Yc3NWTmUtWVJhSklSQTBKVlZGdGlPYjVoU04zaXNPaGI1UHpTZWRiT2pYQlE?oc=5",
    "time": "2026-12-01T07:31:18+08:00",
-   "summary": ""
-  },
-  {
-   "source": "The Straits Times",
-   "title": "Grace Fu: Singapore ready to assist with Indonesia over haze-causing forest fires",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1PZXpGaE81emI5TGRLa1dFQjhMSUEyYjEyZy02S3lSWTVSakRObE9IOUhtdnp0V0JpUUVPOTByUGZJSDc0ZGdWOXloTVZMRGV0ZHdYel9BQi1uc1Q4eVE?oc=5",
-   "time": "2026-12-01T06:57:03+08:00",
-   "summary": ""
-  },
-  {
-   "source": "The Straits Times",
-   "title": "Singapore to strengthen regional framework on haze when it’s ASEAN chair in 2027",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPWVBXSVY3emdXYmlWWG82UDVpdEpEMi1TWGJtdlE4aWZDeDFLM1h3anJ0NGd4NXpsWXE2TEdrc3NEVl8tSW1ObHdfX093d3BxTGZRbE1LOWRQX3BvNWc?oc=5",
-   "time": "2026-12-01T01:26:48+08:00",
    "summary": ""
   },
   {
