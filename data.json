@@ -1,30 +1,20 @@
 {
- "updated": "2026-12-02T06:00:00+08:00",
+ "updated": "2026-12-03T01:00:00+08:00",
  "psi": {
-  "west": 37,
+  "west": 51,
   "east": 45,
-  "central": 36,
-  "south": 36,
-  "north": 37
+  "central": 48,
+  "south": 43,
+  "north": 38
  },
  "pm25": {
-  "west": 6,
+  "west": 8,
   "east": 10,
-  "central": 8,
-  "south": 8,
-  "north": 8
+  "central": 10,
+  "south": 14,
+  "north": 10
  },
  "hist": [
-  {
-   "t": "2026-11-25T00:00:00+08:00",
-   "psi": {
-    "west": 39,
-    "east": 41,
-    "central": 50,
-    "south": 44,
-    "north": 42
-   }
-  },
   {
    "t": "2026-11-25T01:00:00+08:00",
    "psi": {
@@ -494,9 +484,19 @@
     "south": 36,
     "north": 37
    }
+  },
+  {
+   "t": "2026-12-03T01:00:00+08:00",
+   "psi": {
+    "west": 51,
+    "east": 45,
+    "central": 48,
+    "south": 43,
+    "north": 38
+   }
   }
  ],
- "newsUpdated": "2026-12-02T06:38:29+08:00",
+ "newsUpdated": "2026-12-03T01:51:41+08:00",
  "news": [
   {
    "source": "CNA",
@@ -507,10 +507,38 @@
    "pinned": true
   },
   {
+   "source": "The Straits Times",
+   "title": "What the 2026 haze teaches us about sustainable cities and how youths can respond",
+   "url": "https://www.straitstimes.com/singapore/what-the-2026-haze-teaches-us-about-sustainable-cities-and-how-youths-can-respond",
+   "time": "2026-12-02T22:08:00+08:00",
+   "summary": ""
+  },
+  {
    "source": "IQAir",
    "title": "Air quality and haze in Toledo",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Sa2dxX0M3Sl9TY1c0a3hYOHFGYjZRclZGb3RITzFvNnBVNDRVcTJRUVhfU3hkRVhoeUxweVFMaEFWWTlwaGRkZGZFa2pFaFh3NmhGY3pKMnYtbFRHS3NBUFFSRXljQ3EwellqS0p6alVTelRrZkhab2I5cw?oc=5",
-   "time": "2026-12-02T03:26:36+08:00",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xRktmbjZxMlJmdndyemtZb2h6ckIzOFBJUmNiMzJlYzhrTDR2Rkt0YXhiZllVUklRVkd3Mnc2enc4NzhIM1Jzd1NLTHhOanRnaW05R1V3eFV3bXlidXVDdHhDV1draDdEb0ZqX0ljU2ItWjFWSmxIRVZocTd4eVk?oc=5",
+   "time": "2026-12-02T19:54:27+08:00",
+   "summary": ""
+  },
+  {
+   "source": "Kompas.com",
+   "title": "Jokowi Spotted in Meeting with Kaesang, Ahmad Ali, Grace, PSI: We Are Working Now",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUTlvUmZXLTluYzdhZG9XOEhGYWVfY3AwTVlHcktqNVdDV0p4ZUxNS2p6TFF6a1g3TlFrOWZyWHhQT05lbWttUUZTbGl5eGJVMDNGbkltVHJwRThWNFVnbUFKWUVWZUhUdmplTWlXRkZEblVoNG1HeEF1M1REdmVyeXV2cTNxZVNCM1NLMkQxakdiS3diMTEwUDRLOGRjMThYZHdUY09iTEJkT29SUXhycDNxRDB4RVVXcXAwNjVVeWd1dTQ?oc=5",
+   "time": "2026-12-02T13:20:53+08:00",
+   "summary": ""
+  },
+  {
+   "source": "Kompas.com",
+   "title": "Lawyer Muannas Alaidid Resigns from PSI",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeHNING5vVGx2Zkh3MmhtYS01RlBlWnJmejhSd0pIZFFESXEtQ2JPVjNxRnJ6ZHdYc1BUV1lBZmlJZjNhWGo4OVdibE1HdWdsZlNPYW5ZSHFaTlljYUF4Z1BtVkhYa2U5ZHg4ZDF0aWJJZjdSaDNnbENoTzdiN2Vnam4xMmpaeHVtMm5aWUE2eHY?oc=5",
+   "time": "2026-12-02T11:22:17+08:00",
+   "summary": ""
+  },
+  {
+   "source": "The Straits Times",
+   "title": "12 days over 101 PSI: Singapore’s longest stretch of unhealthy air quality since 2015 haze",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1V0w5RG5xbjMxMEYzam5sR1FaZ3cwaGNQamNqQTlBTnR1U1puSHR5blpKVUQzSFE2SWR5bkwyWFh3ZW9YZ3FuT2pIUGFET0ZGNWdQTHk0RDVpdlNnWFE?oc=5",
+   "time": "2026-12-02T06:08:43+08:00",
    "summary": ""
   },
   {
@@ -518,13 +546,6 @@
    "title": "The Singapore connections to the Indonesian companies causing the haze",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE12LTZsQnVNSE9BeElxVzd1STh4U3VXMm1xbjRUaGtBUXkyTE56WDZZS0N4Mnd6SGZXZG5vamRrREYzOGpTYjRmelMyNnlBRkozMnVkb0xzS2x1bU82RXc?oc=5",
    "time": "2026-12-02T00:33:38+08:00",
-   "summary": ""
-  },
-  {
-   "source": "The Straits Times",
-   "title": "Companies expected to cooperate with haze investigation: Shanmugam",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMYjlTYTBQUkxYcktvSkpWUlZGWXJCQnVKWEZ6ZlV1WUl1T3B0WUJ5TTh3NUpBenZOdjV4SUlPanQ0VW5WR0VsUXF3TFNvZnFGMllpMUNpWWF5MG5VcVE?oc=5",
-   "time": "2026-12-01T22:32:06+08:00",
    "summary": ""
   },
   {
@@ -546,34 +567,6 @@
    "title": "After COP31, Asean must act on haze now",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZlhTdGJGNktzb0JyUElIZGt1cWxQaVpYRnB1bmIxYmtSTWNTYmNoUXBBSUZmLWhPYmdtNS1nOExOeGxHRWcxVWhoM0tjYUFnd00yRVFDNFhKM0tKeEQ4UG5IX0htdDdySUFjVU9xNlZGc19vcExpWk9xM3BBYk9WYWozcndoWThUNFUzZW53?oc=5",
    "time": "2026-12-01T13:00:00+08:00",
-   "summary": ""
-  },
-  {
-   "source": "The Straits Times",
-   "title": "Why this year’s haze in Singapore could be as bad as 2015",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsX2l1MDV6LU5lbWJYbW96WXdkV3o3eUczNldUZ3BFeHJXWmR4dUJtbG9Yc3NWTmUtWVJhSklSQTBKVlZGdGlPYjVoU04zaXNPaGI1UHpTZWRiT2pYQlE?oc=5",
-   "time": "2026-12-01T07:31:18+08:00",
-   "summary": ""
-  },
-  {
-   "source": "Thailand Business News",
-   "title": "Thailand Passes Clean Air Act as Haze Costs Reach Nearly 4% of GDP",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYzVkZm94WVNNVEJ0LUh3T2M3MFd0UFhRUUF5RVRWNlpJZzFId1BnYlZHejVrNmdUeU1PQXNzMks0Z2JCSTZ2bU5yV29nX21vTkVfYzdIczlWajlBNWdNd0toRzRMdU12aXRhSWEzVmpaQVI5VVpHVGE3VjVKTzYwTkpIbmVlQ3Q0NDdhOUxGenBpLVlDb0s0eHVvV0pMMXhFYmpGaTFOa3pmRVRqUl9SVjVIYmljQWQ4Q19fMk9BSk8?oc=5",
-   "time": "2026-11-30T19:12:35+08:00",
-   "summary": ""
-  },
-  {
-   "source": "The Edge Malaysia",
-   "title": "Opinion: When problems cross borders: What haze can teach us about governing AI",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5NWFNrTzk2bERxc3NZenJpQUdseTlTcG9TQ19qbkJNbFhmNEVlWHVkWlEtUkwyeC1EZ1hOYTFla01SS0ZuQXMtbzREcUwyS0xw?oc=5",
-   "time": "2026-11-30T13:45:18+08:00",
-   "summary": ""
-  },
-  {
-   "source": "The Sun Malaysia",
-   "title": "ASEAN must act proactively on haze, says Mohamad Hasan",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBNZmc3a3Jma3d2S1Yydmh0dC11NDRlUUpScnZtWXBnZlZ0TUp3UkpGbFhvLUNPQmRTOEdqM242YTlMaXphWVgteGxiYUFTR1Q0Q2w0ZEdwaGN2UUJzUDl0eE9qODAzckFLS0RZRURTaFQtQ2M3WVItMUJuMVk?oc=5",
-   "time": "2026-11-30T10:51:28+08:00",
    "summary": ""
   }
  ]
