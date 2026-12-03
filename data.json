@@ -1,30 +1,20 @@
 {
- "updated": "2026-12-03T01:00:00+08:00",
+ "updated": "2026-12-04T03:00:00+08:00",
  "psi": {
-  "west": 51,
-  "east": 45,
-  "central": 48,
-  "south": 43,
-  "north": 38
+  "west": 42,
+  "east": 30,
+  "central": 44,
+  "south": 40,
+  "north": 36
  },
  "pm25": {
-  "west": 8,
-  "east": 10,
-  "central": 10,
-  "south": 14,
-  "north": 10
+  "west": 7,
+  "east": 6,
+  "central": 8,
+  "south": 9,
+  "north": 11
  },
  "hist": [
-  {
-   "t": "2026-11-25T01:00:00+08:00",
-   "psi": {
-    "west": 38,
-    "east": 40,
-    "central": 49,
-    "south": 43,
-    "north": 41
-   }
-  },
   {
    "t": "2026-11-25T02:00:00+08:00",
    "psi": {
@@ -494,9 +484,19 @@
     "south": 43,
     "north": 38
    }
+  },
+  {
+   "t": "2026-12-04T03:00:00+08:00",
+   "psi": {
+    "west": 42,
+    "east": 30,
+    "central": 44,
+    "south": 40,
+    "north": 36
+   }
   }
  ],
- "newsUpdated": "2026-12-03T01:51:41+08:00",
+ "newsUpdated": "2026-12-04T03:20:17+08:00",
  "news": [
   {
    "source": "CNA",
@@ -505,6 +505,76 @@
    "time": "",
    "summary": "Added by the page owner. Open the article for CNA's full report.",
    "pinned": true
+  },
+  {
+   "source": "The Straits Times",
+   "title": "Singapore to strengthen regional framework on haze when it’s ASEAN chair in 2027",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPWVBXSVY3emdXYmlWWG82UDVpdEpEMi1TWGJtdlE4aWZDeDFLM1h3anJ0NGd4NXpsWXE2TEdrc3NEVl8tSW1ObHdfX093d3BxTGZRbE1LOWRQX3BvNWc?oc=5",
+   "time": "2026-12-03T23:36:25+08:00",
+   "summary": ""
+  },
+  {
+   "source": "Kompas.com",
+   "title": "PSI Suggested to Leave Solo Dynasty After Many Members Depart",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeGpHalNHaHBQd2hTMnRzeENFRDVOcVNBbWdtSXZHT2V2Vm1GM0hnVnU4UjExVWFVbWJ0SDR6c1B0Q1M3cWJYWlNnUzZTbmtzR0JHdXNhX0d5VmduTWQ3SllFSlM5bEZmTnY4RGlsbkR0R3pmUEFEQWlzZjRPRjYtTnRVNktoNGpxSkpvUC1SZVZJUHJsMVZPMEU3UXFhaGwzV1lDWDBTM0RNaWZvWkE?oc=5",
+   "time": "2026-12-03T22:55:06+08:00",
+   "summary": ""
+  },
+  {
+   "source": "NST Online",
+   "title": "Asean deadlock stalls Malaysia's push for haze ministers' meeting",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZDlaaE5YR1dwRWpleERwRW85MFBBMkpmcVBGenVFSWF1VHgxS0s2eFVkYzZ0dGoxWnB6V2dZNG1tYjVpeFJMb0FWb2NRaFRIQV9pMTc4a0NVZHNScW1qY0labkx1Y2pPZ3M1QWN2OFpDSkIxS2RUOXAwTkFvb1I2cVBvQnBmSzM0cW80ckV1OE9fal9EU1VtLXJvSTNsN0ZlRzBLdGFUUV8yNVJNTFBXM2o1V2fSAbQBQVVfeXFMUGQ5WmhOWEdXcEVqZXhEcEVvOTBQQTJKZnFQRnp1RUlhdVR4MUtLNnhVZGM2dHRqMVpweldnWTRtbWI1aXhSTG9BVm9jUWhUSEFfaTE3OGtDVWRzUnFtamNJWm5MdWNqT2dzNUFjdjhaQ0pCMUtkVDlwME5Bb29SNnFQb0JwZkszNHFvNHJFdThPX2pfRFNVbS1yb0kzbDdGZUcwS3RhVFFfMjVSTUxQVzNqNVdn?oc=5",
+   "time": "2026-12-03T15:23:32+08:00",
+   "summary": ""
+  },
+  {
+   "source": "Tempo.co English",
+   "title": "Fact Check: Did Prabowo Warn the Public to Be Wary of PSI?",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbHBuTVdsV1d5T19BSTJhTzEyMExUY3pPY1BuVUx1akhFVEp0V090WURPT2VEUG53QmIwQU14RWdYWmYzcGJxWlRPeHlkRkt4QkFpMVJrR3BiXzcyTnR2ZHlweUVFQ3JHYmNDalNEd0JSQk9XcmZ5Zzk1RGJQRzRudm1neUZ3ZnV0OFc0SGZfTk9wR0k?oc=5",
+   "time": "2026-12-03T12:56:27+08:00",
+   "summary": ""
+  },
+  {
+   "source": "Newswav",
+   "title": "Senators to raise haze, internet stability, KWAP losses in Dewan Negara today",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPamtCMHlGQmtiYUVkaTE4VHRkZ0thc19SdFN4Y3RKcF9mcnFZOEFDeEtnc1RBSWtqdHdBQXFwMWJSdjRnbG1UYWs2SFhEUVRVSEhuazhJOEZPc1kyOEdkd0QwQlc2U1Z2NmJEbUxqSjl4Q2R4N0t6elQ2T2c0dUo0UjdhS2tKQkFNRVdYRzhnWWRoWGJidjRuRF8zckdTYi1iNGxNVlZWbmNQSW9GUThuVy1zT2tYajA?oc=5",
+   "time": "2026-12-03T11:50:13+08:00",
+   "summary": ""
+  },
+  {
+   "source": "Newswav",
+   "title": "Haze, Internet stability among Dewan Negara focus today",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUDh1aWd3ZDFVdndzYUNUbjAwXzdYQnpSVkU4SjN6ZzVDZmQ2dXhsNlFfaWFvY3VabTZpTFY5TUZRS0ZONmU5YXFpeTAzand0VFBvTlcyYnFZLXY4SjFXYWZZWnZaNDctSU92eFRkMlFiOHUydFJLb3VTdXlsV0dJQVNnZzFYSklyMzVCVWVIUm1hZDIzQTZ1VkREUQ?oc=5",
+   "time": "2026-12-03T10:02:09+08:00",
+   "summary": ""
+  },
+  {
+   "source": "The Straits Times",
+   "title": "Why this year’s haze in Singapore could be as bad as 2015",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsX2l1MDV6LU5lbWJYbW96WXdkV3o3eUczNldUZ3BFeHJXWmR4dUJtbG9Yc3NWTmUtWVJhSklSQTBKVlZGdGlPYjVoU04zaXNPaGI1UHpTZWRiT2pYQlE?oc=5",
+   "time": "2026-12-03T09:21:02+08:00",
+   "summary": ""
+  },
+  {
+   "source": "The Business Times",
+   "title": "Haze prevention in South-east Asia: What banks and businesses can do",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUTBuQ1QxWDQ1d0JsRllHMkhHM2twU3MxaXhtTDhrVVVfVkJWZXE4c1FGdWFWRVplSEJNTTN5V29mSWM5eC1pOFc2eTdqQkFJeU5ZRVV0b1R2YjR0RFloazRLSmpjWFM4di1LVXRNdFFNSnNpcnIwbmR2RFMtTjBnV3RHeUZ3eXFacjhkZ3F3Smc3RzgyME9DanlfVkYxYkNpaHVtRXZsTTE0QQ?oc=5",
+   "time": "2026-12-03T05:00:00+08:00",
+   "summary": ""
+  },
+  {
+   "source": "NST Online",
+   "title": "Anwar welcomes Indonesia's commitment to tackling transboundary haze",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SRXlJbzlZTXl0eVo3M1lqRzM0UFdkZEk0eXN5Qks0X2o3eHA3SjF0WURtZ1ozUlFveFB3LTZrbkZtTnBZMHBZdldjTnBEODJhdGIxNVpYazV1V25wYTVpTGNaT18tR28zdjJyYk5xeW9oUW84RlpmaUFCXzhxb0E?oc=5",
+   "time": "2026-12-03T01:55:28+08:00",
+   "summary": ""
+  },
+  {
+   "source": "GitHub",
+   "title": "Ultrasound Haze Removal with Structured Noise Diffusion: Architecture, Benchmarks, and Video Limits",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQam5RVGhobU1WeXVMbTlTaFdQcldQTjJlT1dObW1SQ2pRaEpCeWdNblZ3RGlNSjBESUlFeC1CUVYtVXQxU3JsSXRPVUY4bjQ2Y09MOGRjNUFaN1d5elc5bXdJQTM1bE5wUDJJM1V4Z1Y3VV91SkluSzBaVUVPMWQtVi0xeVBrZ0lpLWgw?oc=5",
+   "time": "2026-12-03T00:00:00+08:00",
+   "summary": ""
   },
   {
    "source": "The Straits Times",
@@ -525,48 +595,6 @@
    "title": "Jokowi Spotted in Meeting with Kaesang, Ahmad Ali, Grace, PSI: We Are Working Now",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUTlvUmZXLTluYzdhZG9XOEhGYWVfY3AwTVlHcktqNVdDV0p4ZUxNS2p6TFF6a1g3TlFrOWZyWHhQT05lbWttUUZTbGl5eGJVMDNGbkltVHJwRThWNFVnbUFKWUVWZUhUdmplTWlXRkZEblVoNG1HeEF1M1REdmVyeXV2cTNxZVNCM1NLMkQxakdiS3diMTEwUDRLOGRjMThYZHdUY09iTEJkT29SUXhycDNxRDB4RVVXcXAwNjVVeWd1dTQ?oc=5",
    "time": "2026-12-02T13:20:53+08:00",
-   "summary": ""
-  },
-  {
-   "source": "Kompas.com",
-   "title": "Lawyer Muannas Alaidid Resigns from PSI",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeHNING5vVGx2Zkh3MmhtYS01RlBlWnJmejhSd0pIZFFESXEtQ2JPVjNxRnJ6ZHdYc1BUV1lBZmlJZjNhWGo4OVdibE1HdWdsZlNPYW5ZSHFaTlljYUF4Z1BtVkhYa2U5ZHg4ZDF0aWJJZjdSaDNnbENoTzdiN2Vnam4xMmpaeHVtMm5aWUE2eHY?oc=5",
-   "time": "2026-12-02T11:22:17+08:00",
-   "summary": ""
-  },
-  {
-   "source": "The Straits Times",
-   "title": "12 days over 101 PSI: Singapore’s longest stretch of unhealthy air quality since 2015 haze",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1V0w5RG5xbjMxMEYzam5sR1FaZ3cwaGNQamNqQTlBTnR1U1puSHR5blpKVUQzSFE2SWR5bkwyWFh3ZW9YZ3FuT2pIUGFET0ZGNWdQTHk0RDVpdlNnWFE?oc=5",
-   "time": "2026-12-02T06:08:43+08:00",
-   "summary": ""
-  },
-  {
-   "source": "The Straits Times",
-   "title": "The Singapore connections to the Indonesian companies causing the haze",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE12LTZsQnVNSE9BeElxVzd1STh4U3VXMm1xbjRUaGtBUXkyTE56WDZZS0N4Mnd6SGZXZG5vamRrREYzOGpTYjRmelMyNnlBRkozMnVkb0xzS2x1bU82RXc?oc=5",
-   "time": "2026-12-02T00:33:38+08:00",
-   "summary": ""
-  },
-  {
-   "source": "IQAir",
-   "title": "Air quality and haze in Padangbatung",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNT2NqdHh0TWJqQlhORHdOOGZyRmJoc0pFNlFMT0JKelBmVHhGeU5oZXZ5X1ZwU2pBOFo5bDlsRk1ReXpiRUhzY21WazQ3S0xYRWk2LWdCZ01aVkFlNUdIOV92Sy1GZjB1X2ZNUDRlSzlXcXZMRF9TeUFVSnNIaHd4RzZR?oc=5",
-   "time": "2026-12-01T21:29:12+08:00",
-   "summary": ""
-  },
-  {
-   "source": "The Sun Malaysia",
-   "title": "Malaysia seeks stronger ASEAN haze response, sustainable funding, says Mohamad Hasan",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeXlraHE1M1IyMW5wVzRMNDZoa1NDTmZnajJpSXI1TDlpYVlLSGVWTlQyc2VsR0l1czF0SVk1MEhPUzNKWXNxOVltYmxhMnhWTnJ1MDVkTk10TmItWHE2QV9nY1B4WDNiVXBaZF9nU2QwQUpjOXlWNzlsTm1iLWoxM0FMbzFZc3Y1Y2tpLTZWSkxYMkJNUXlLQU5WZ29ueTlKNmxFX3dwTXJuRGFvUHlYWENKZV9nVnM0R1BBNHNnQzFUb2VnaWdB?oc=5",
-   "time": "2026-12-01T13:58:52+08:00",
-   "summary": ""
-  },
-  {
-   "source": "The Business Times",
-   "title": "After COP31, Asean must act on haze now",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZlhTdGJGNktzb0JyUElIZGt1cWxQaVpYRnB1bmIxYmtSTWNTYmNoUXBBSUZmLWhPYmdtNS1nOExOeGxHRWcxVWhoM0tjYUFnd00yRVFDNFhKM0tKeEQ4UG5IX0htdDdySUFjVU9xNlZGc19vcExpWk9xM3BBYk9WYWozcndoWThUNFUzZW53?oc=5",
-   "time": "2026-12-01T13:00:00+08:00",
    "summary": ""
   }
  ]
