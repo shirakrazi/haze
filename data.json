@@ -1,30 +1,20 @@
 {
- "updated": "2026-12-04T03:00:00+08:00",
+ "updated": "2026-12-04T17:00:00+08:00",
  "psi": {
-  "west": 42,
+  "west": 33,
   "east": 30,
-  "central": 44,
-  "south": 40,
-  "north": 36
+  "central": 39,
+  "south": 31,
+  "north": 32
  },
  "pm25": {
-  "west": 7,
-  "east": 6,
-  "central": 8,
-  "south": 9,
-  "north": 11
+  "west": 9,
+  "east": 5,
+  "central": 11,
+  "south": 11,
+  "north": 5
  },
  "hist": [
-  {
-   "t": "2026-11-25T02:00:00+08:00",
-   "psi": {
-    "west": 37,
-    "east": 38,
-    "central": 47,
-    "south": 43,
-    "north": 39
-   }
-  },
   {
    "t": "2026-11-25T03:00:00+08:00",
    "psi": {
@@ -494,9 +484,19 @@
     "south": 40,
     "north": 36
    }
+  },
+  {
+   "t": "2026-12-04T17:00:00+08:00",
+   "psi": {
+    "west": 33,
+    "east": 30,
+    "central": 39,
+    "south": 31,
+    "north": 32
+   }
   }
  ],
- "newsUpdated": "2026-12-04T03:20:17+08:00",
+ "newsUpdated": "2026-12-04T17:58:00+08:00",
  "news": [
   {
    "source": "CNA",
@@ -507,10 +507,59 @@
    "pinned": true
   },
   {
+   "source": "Kompas.com",
+   "title": "Cadres Falling Away While Building Strength: What’s Next for PSI?",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMGZzVTh0ZkxGSUJlRlYwczRGYWZMZy1aSHBtc0M2TUlrZ1lTSVNvOW1UVnFRajdELUdaNUJmemNCZkhpNHRpYmIxUlNZWk12aEM5cEF0VTJ3TlpreW9lUDQ2MTNnd3pIZ3RNb3JGUUpNUmc3UEtVRjVhaXN2VmxfMFl6U1NMVEFvU0FESXRBRU1ub2xSYk41Nnd3ZlVjeTczcTJ1WHRQRW5NNGVZTVM4?oc=5",
+   "time": "2026-12-04T14:36:13+08:00",
+   "summary": ""
+  },
+  {
+   "source": "Kompas.com",
+   "title": "PSI Cadres Resign: Between the Battle of Figures and Limited Actualization Space",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTE9zeHA3NV91SnIwTVQ0YnVLRmV2RlpfQlE2R01yek5nWDdtQXpJZlp2TVo3N2gxNnBPd2pqT3E4SXpLMDBHdTdzeDBUQkF2aUx4VGRBa195aWtkRVduQ3FaZEcxbnRfbGpXVnJJSlNlSTE3UTZPb2F0S0VtR21SbE8yaVZSQmNTOEpnZW1VSXRXSmZMQnF4cXpxbEl0VG8yZWlySUk2ZnNoNW9PSHhpb180RVhnVTRKNEUtV2hJZGswcnZE?oc=5",
+   "time": "2026-12-04T14:31:13+08:00",
+   "summary": ""
+  },
+  {
+   "source": "联合早报",
+   "title": "Purple Parade postponed by haze to be held on 13 March next year",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSllJRW5NVEZ3b1c0OWxlMENtM19aQnQ5ZWhacXlXRko0ODlTRHpidGtSQnJPX1NfYXVpTEVjNHZ0WmxCWFJzUnJVVGRLUklFcWF0VTZ4elkzb29RR2R5SVhiV0RaejhYRHF6cTA4RDBZVTIxRGhXdTdqRkF5eDBGdVFXMkV6cXhfS01CLWdpX2stSkJFTVhocGt3U1F0VS1h?oc=5",
+   "time": "2026-12-04T13:36:28+08:00",
+   "summary": ""
+  },
+  {
+   "source": "The Jakarta Post",
+   "title": "The haze reminds businesses that we all want to be well",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQMEw4OVJqY2w1eVlkMjA4ZDBVRG95N29qNk55bVkzckpfNkZ4c3o3Z29vdW84LU0yTHVPcDYzSHd1R05CNmYzU1llVUYwWm1GcGc4Zk1HdUUxOVFxUUFkcWFnUnhjUll0M0N5VDFud2dlWm1tdHAwTXhDMDFkRFh6YS15LTRISEJGWWZTbVNyVHF6OV9ncGNFa1h4RThxMHFGUEpDSG1CbGQ2emx4dFh4UEhvdEhSRzUzdzZQYnFUZEV4eVFvb21KaWdPVkRKazBuQ3dVYl82a2ljZFUyenlhSHNB?oc=5",
+   "time": "2026-12-04T12:11:12+08:00",
+   "summary": ""
+  },
+  {
    "source": "The Straits Times",
-   "title": "Singapore to strengthen regional framework on haze when it’s ASEAN chair in 2027",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPWVBXSVY3emdXYmlWWG82UDVpdEpEMi1TWGJtdlE4aWZDeDFLM1h3anJ0NGd4NXpsWXE2TEdrc3NEVl8tSW1ObHdfX093d3BxTGZRbE1LOWRQX3BvNWc?oc=5",
-   "time": "2026-12-03T23:36:25+08:00",
+   "title": "NEA issues notices to 3 more companies in Indonesia over fires contributing to haze",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QRTlXdFpnNjFCWFpNaFJ6WEdwMXJ3SEdTY05mdF9HS0d2SEdhcXdZYXkycTBaQ1JGQm56a05KVlRRaXZTR1BGYmZ2cHdGOFZZYmZlOFhxNURUNC1rNWc?oc=5",
+   "time": "2026-12-04T11:11:32+08:00",
+   "summary": ""
+  },
+  {
+   "source": "The Straits Times",
+   "title": "Haze situation in Singapore worsens as east and west regions reach unhealthy PSI levels",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE52WHZEZWtPSU5lWV9LcjRWekhmcVN6Zmd3WXZBRnllT2tSdkpiOV9ZaTF1RnBvUGJXWV8tQnVZRmF6bjFEVDdFS2Z6UEkxcXNNMFA1MVkyRG9Qa2dsdnc?oc=5",
+   "time": "2026-12-04T09:18:09+08:00",
+   "summary": ""
+  },
+  {
+   "source": "The Straits Times",
+   "title": "The Purple Parade set to return in March 2027 after haze rained on 2026 edition",
+   "url": "https://www.straitstimes.com/singapore/the-purple-parade-set-to-return-in-march-2027-after-haze-rained-on-2026-edition",
+   "time": "2026-12-04T08:08:00+08:00",
+   "summary": ""
+  },
+  {
+   "source": "IQAir",
+   "title": "Air quality and haze in Tapintengah",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcXE1M1dWb3hlYVV4NGh4eVQwcWxiU1BxRVkwNHZGanRnTjVNenBsTmRUVXpDS1VyNTc1TXBFeGszOG9yeVFRQ3VHTDBIZzBJc1QtRkhHam84SjZGR1RGekltRUs4cFBiMHh1bGpWblh6YjFYUjdnV2ltMUc3amxOSg?oc=5",
+   "time": "2026-12-04T06:25:45+08:00",
    "summary": ""
   },
   {
@@ -546,55 +595,6 @@
    "title": "Haze, Internet stability among Dewan Negara focus today",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUDh1aWd3ZDFVdndzYUNUbjAwXzdYQnpSVkU4SjN6ZzVDZmQ2dXhsNlFfaWFvY3VabTZpTFY5TUZRS0ZONmU5YXFpeTAzand0VFBvTlcyYnFZLXY4SjFXYWZZWnZaNDctSU92eFRkMlFiOHUydFJLb3VTdXlsV0dJQVNnZzFYSklyMzVCVWVIUm1hZDIzQTZ1VkREUQ?oc=5",
    "time": "2026-12-03T10:02:09+08:00",
-   "summary": ""
-  },
-  {
-   "source": "The Straits Times",
-   "title": "Why this year’s haze in Singapore could be as bad as 2015",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsX2l1MDV6LU5lbWJYbW96WXdkV3o3eUczNldUZ3BFeHJXWmR4dUJtbG9Yc3NWTmUtWVJhSklSQTBKVlZGdGlPYjVoU04zaXNPaGI1UHpTZWRiT2pYQlE?oc=5",
-   "time": "2026-12-03T09:21:02+08:00",
-   "summary": ""
-  },
-  {
-   "source": "The Business Times",
-   "title": "Haze prevention in South-east Asia: What banks and businesses can do",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUTBuQ1QxWDQ1d0JsRllHMkhHM2twU3MxaXhtTDhrVVVfVkJWZXE4c1FGdWFWRVplSEJNTTN5V29mSWM5eC1pOFc2eTdqQkFJeU5ZRVV0b1R2YjR0RFloazRLSmpjWFM4di1LVXRNdFFNSnNpcnIwbmR2RFMtTjBnV3RHeUZ3eXFacjhkZ3F3Smc3RzgyME9DanlfVkYxYkNpaHVtRXZsTTE0QQ?oc=5",
-   "time": "2026-12-03T05:00:00+08:00",
-   "summary": ""
-  },
-  {
-   "source": "NST Online",
-   "title": "Anwar welcomes Indonesia's commitment to tackling transboundary haze",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SRXlJbzlZTXl0eVo3M1lqRzM0UFdkZEk0eXN5Qks0X2o3eHA3SjF0WURtZ1ozUlFveFB3LTZrbkZtTnBZMHBZdldjTnBEODJhdGIxNVpYazV1V25wYTVpTGNaT18tR28zdjJyYk5xeW9oUW84RlpmaUFCXzhxb0E?oc=5",
-   "time": "2026-12-03T01:55:28+08:00",
-   "summary": ""
-  },
-  {
-   "source": "GitHub",
-   "title": "Ultrasound Haze Removal with Structured Noise Diffusion: Architecture, Benchmarks, and Video Limits",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQam5RVGhobU1WeXVMbTlTaFdQcldQTjJlT1dObW1SQ2pRaEpCeWdNblZ3RGlNSjBESUlFeC1CUVYtVXQxU3JsSXRPVUY4bjQ2Y09MOGRjNUFaN1d5elc5bXdJQTM1bE5wUDJJM1V4Z1Y3VV91SkluSzBaVUVPMWQtVi0xeVBrZ0lpLWgw?oc=5",
-   "time": "2026-12-03T00:00:00+08:00",
-   "summary": ""
-  },
-  {
-   "source": "The Straits Times",
-   "title": "What the 2026 haze teaches us about sustainable cities and how youths can respond",
-   "url": "https://www.straitstimes.com/singapore/what-the-2026-haze-teaches-us-about-sustainable-cities-and-how-youths-can-respond",
-   "time": "2026-12-02T22:08:00+08:00",
-   "summary": ""
-  },
-  {
-   "source": "IQAir",
-   "title": "Air quality and haze in Toledo",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xRktmbjZxMlJmdndyemtZb2h6ckIzOFBJUmNiMzJlYzhrTDR2Rkt0YXhiZllVUklRVkd3Mnc2enc4NzhIM1Jzd1NLTHhOanRnaW05R1V3eFV3bXlidXVDdHhDV1draDdEb0ZqX0ljU2ItWjFWSmxIRVZocTd4eVk?oc=5",
-   "time": "2026-12-02T19:54:27+08:00",
-   "summary": ""
-  },
-  {
-   "source": "Kompas.com",
-   "title": "Jokowi Spotted in Meeting with Kaesang, Ahmad Ali, Grace, PSI: We Are Working Now",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUTlvUmZXLTluYzdhZG9XOEhGYWVfY3AwTVlHcktqNVdDV0p4ZUxNS2p6TFF6a1g3TlFrOWZyWHhQT05lbWttUUZTbGl5eGJVMDNGbkltVHJwRThWNFVnbUFKWUVWZUhUdmplTWlXRkZEblVoNG1HeEF1M1REdmVyeXV2cTNxZVNCM1NLMkQxakdiS3diMTEwUDRLOGRjMThYZHdUY09iTEJkT29SUXhycDNxRDB4RVVXcXAwNjVVeWd1dTQ?oc=5",
-   "time": "2026-12-02T13:20:53+08:00",
    "summary": ""
   }
  ]
