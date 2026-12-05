@@ -1,30 +1,20 @@
 {
- "updated": "2026-12-05T09:00:00+08:00",
+ "updated": "2026-12-05T17:00:00+08:00",
  "psi": {
-  "west": 43,
-  "east": 53,
-  "central": 55,
-  "south": 51,
+  "west": 49,
+  "east": 56,
+  "central": 58,
+  "south": 55,
   "north": 53
  },
  "pm25": {
-  "west": 4,
-  "east": 17,
-  "central": 26,
-  "south": 26,
-  "north": 14
+  "west": 26,
+  "east": 18,
+  "central": 21,
+  "south": 17,
+  "north": 8
  },
  "hist": [
-  {
-   "t": "2026-11-25T05:00:00+08:00",
-   "psi": {
-    "west": 37,
-    "east": 37,
-    "central": 48,
-    "south": 43,
-    "north": 39
-   }
-  },
   {
    "t": "2026-11-25T06:00:00+08:00",
    "psi": {
@@ -494,9 +484,19 @@
     "south": 51,
     "north": 53
    }
+  },
+  {
+   "t": "2026-12-05T17:00:00+08:00",
+   "psi": {
+    "west": 49,
+    "east": 56,
+    "central": 58,
+    "south": 55,
+    "north": 53
+   }
   }
  ],
- "newsUpdated": "2026-12-05T09:23:36+08:00",
+ "newsUpdated": "2026-12-05T17:33:11+08:00",
  "news": [
   {
    "source": "CNA",
@@ -505,6 +505,20 @@
    "time": "",
    "summary": "Added by the page owner. Open the article for CNA's full report.",
    "pinned": true
+  },
+  {
+   "source": "Manila Standard",
+   "title": "Singapore to toughen haze law",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeUstRk1jcUtPenJvd1U4NlhUend3aGQ1QmdMdWl1MUt5eVlMUmZJalczeEZ4UWU5bjFraTNvVU56aWRLMTQ4QXZUd1VXcmtXUVhScDRTenVoeVpQYWx4Ul9xSjRnaVJOMG9uNjE5MU9qOFJCZF9nMS1sd3l4UzB6Smw1N3VOQU1NcUE?oc=5",
+   "time": "2026-12-05T16:34:47+08:00",
+   "summary": ""
+  },
+  {
+   "source": "The Straits Times",
+   "title": "Singapore haze law: Amendments will be made at next Parliament sitting",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mYWNkaDU3aGd6b2tySXJCVFpucXV0TnpPLXRnU2p2RUxqVHI3RVVhNXp4aG1iYktGR2ZObElQTWtvNnhfV1dvOERxeGg3M2VVS1FNU0lPd3lRUDBRX0E?oc=5",
+   "time": "2026-12-05T10:03:14+08:00",
+   "summary": ""
   },
   {
    "source": "The Malaysian Reserve",
@@ -563,9 +577,9 @@
    "summary": ""
   },
   {
-   "source": "The Straits Times",
+   "source": "Yahoo News Singapore",
    "title": "The Purple Parade set to return in March 2027 after haze rained on 2026 edition",
-   "url": "https://www.straitstimes.com/singapore/the-purple-parade-set-to-return-in-march-2027-after-haze-rained-on-2026-edition",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9uSzJ6cFJyakNLYWRqdC0yWWV2YWFRWWhvSlFBTTV4QzhvNnBGcy1GbXhRbFAxbDE1ZkZJcktlX19TZHIyZ0tLVnJxMjVMbE9tRE01Z2RXUkNVa09sTEMyMU5YLWxhNFV3UDhHU01XNGc2WjV1LVZCR0tPSQ?oc=5",
    "time": "2026-12-04T08:08:00+08:00",
    "summary": ""
   },
@@ -581,20 +595,6 @@
    "title": "PSI Suggested to Leave Solo Dynasty After Many Members Depart",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeGpHalNHaHBQd2hTMnRzeENFRDVOcVNBbWdtSXZHT2V2Vm1GM0hnVnU4UjExVWFVbWJ0SDR6c1B0Q1M3cWJYWlNnUzZTbmtzR0JHdXNhX0d5VmduTWQ3SllFSlM5bEZmTnY4RGlsbkR0R3pmUEFEQWlzZjRPRjYtTnRVNktoNGpxSkpvUC1SZVZJUHJsMVZPMEU3UXFhaGwzV1lDWDBTM0RNaWZvWkE?oc=5",
    "time": "2026-12-03T22:55:06+08:00",
-   "summary": ""
-  },
-  {
-   "source": "NST Online",
-   "title": "Asean deadlock stalls Malaysia's push for haze ministers' meeting",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZDlaaE5YR1dwRWpleERwRW85MFBBMkpmcVBGenVFSWF1VHgxS0s2eFVkYzZ0dGoxWnB6V2dZNG1tYjVpeFJMb0FWb2NRaFRIQV9pMTc4a0NVZHNScW1qY0labkx1Y2pPZ3M1QWN2OFpDSkIxS2RUOXAwTkFvb1I2cVBvQnBmSzM0cW80ckV1OE9fal9EU1VtLXJvSTNsN0ZlRzBLdGFUUV8yNVJNTFBXM2o1V2fSAbQBQVVfeXFMUGQ5WmhOWEdXcEVqZXhEcEVvOTBQQTJKZnFQRnp1RUlhdVR4MUtLNnhVZGM2dHRqMVpweldnWTRtbWI1aXhSTG9BVm9jUWhUSEFfaTE3OGtDVWRzUnFtamNJWm5MdWNqT2dzNUFjdjhaQ0pCMUtkVDlwME5Bb29SNnFQb0JwZkszNHFvNHJFdThPX2pfRFNVbS1yb0kzbDdGZUcwS3RhVFFfMjVSTUxQVzNqNVdn?oc=5",
-   "time": "2026-12-03T15:23:32+08:00",
-   "summary": ""
-  },
-  {
-   "source": "Tempo.co English",
-   "title": "Fact Check: Did Prabowo Warn the Public to Be Wary of PSI?",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbHBuTVdsV1d5T19BSTJhTzEyMExUY3pPY1BuVUx1akhFVEp0V090WURPT2VEUG53QmIwQU14RWdYWmYzcGJxWlRPeHlkRkt4QkFpMVJrR3BiXzcyTnR2ZHlweUVFQ3JHYmNDalNEd0JSQk9XcmZ5Zzk1RGJQRzRudm1neUZ3ZnV0OFc0SGZfTk9wR0k?oc=5",
-   "time": "2026-12-03T12:56:27+08:00",
    "summary": ""
   }
  ]
