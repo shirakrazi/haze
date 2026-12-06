@@ -1,30 +1,20 @@
 {
- "updated": "2026-12-06T08:00:00+08:00",
+ "updated": "2026-12-06T15:00:00+08:00",
  "psi": {
   "west": 52,
-  "east": 52,
+  "east": 49,
   "central": 54,
-  "south": 52,
-  "north": 42
+  "south": 47,
+  "north": 45
  },
  "pm25": {
-  "west": 8,
-  "east": 9,
-  "central": 9,
-  "south": 5,
-  "north": 9
+  "west": 21,
+  "east": 7,
+  "central": 11,
+  "south": 8,
+  "north": 12
  },
  "hist": [
-  {
-   "t": "2026-11-25T08:00:00+08:00",
-   "psi": {
-    "west": 37,
-    "east": 38,
-    "central": 51,
-    "south": 44,
-    "north": 44
-   }
-  },
   {
    "t": "2026-11-25T09:00:00+08:00",
    "psi": {
@@ -494,9 +484,19 @@
     "south": 52,
     "north": 42
    }
+  },
+  {
+   "t": "2026-12-06T15:00:00+08:00",
+   "psi": {
+    "west": 52,
+    "east": 49,
+    "central": 54,
+    "south": 47,
+    "north": 45
+   }
   }
  ],
- "newsUpdated": "2026-12-06T08:25:19+08:00",
+ "newsUpdated": "2026-12-06T15:58:31+08:00",
  "news": [
   {
    "source": "CNA",
@@ -567,34 +567,6 @@
    "title": "TSH units agree to land inspections in Singapore haze probe",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZDJXbWx2V0ZBTm5nNVg2RGttREEyVHpyUElUVTBMQXZtV0RacnJfR29JTWdVYmoyWlR0TXROd3hxUHJEbW90YmdEeE83VWNlZlliSmhBTzBLMFZUSXdVU2puRnB3OHdDQWJfMUMyM3ZxMjQ2eVJ3THdLbkEzZF9ZM2ZPdmdmLWh4XzN1SS1KX1B6RW5ZbTQ5Z3h2aUU5eXNrOXd5TnpR?oc=5",
    "time": "2026-12-04T18:58:27+08:00",
-   "summary": ""
-  },
-  {
-   "source": "Kompas.com",
-   "title": "Cadres Falling Away While Building Strength: What’s Next for PSI?",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMGZzVTh0ZkxGSUJlRlYwczRGYWZMZy1aSHBtc0M2TUlrZ1lTSVNvOW1UVnFRajdELUdaNUJmemNCZkhpNHRpYmIxUlNZWk12aEM5cEF0VTJ3TlpreW9lUDQ2MTNnd3pIZ3RNb3JGUUpNUmc3UEtVRjVhaXN2VmxfMFl6U1NMVEFvU0FESXRBRU1ub2xSYk41Nnd3ZlVjeTczcTJ1WHRQRW5NNGVZTVM4?oc=5",
-   "time": "2026-12-04T14:36:13+08:00",
-   "summary": ""
-  },
-  {
-   "source": "Kompas.com",
-   "title": "PSI Cadres Resign: Between the Battle of Figures and Limited Actualization Space",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTE9zeHA3NV91SnIwTVQ0YnVLRmV2RlpfQlE2R01yek5nWDdtQXpJZlp2TVo3N2gxNnBPd2pqT3E4SXpLMDBHdTdzeDBUQkF2aUx4VGRBa195aWtkRVduQ3FaZEcxbnRfbGpXVnJJSlNlSTE3UTZPb2F0S0VtR21SbE8yaVZSQmNTOEpnZW1VSXRXSmZMQnF4cXpxbEl0VG8yZWlySUk2ZnNoNW9PSHhpb180RVhnVTRKNEUtV2hJZGswcnZE?oc=5",
-   "time": "2026-12-04T14:31:13+08:00",
-   "summary": ""
-  },
-  {
-   "source": "联合早报",
-   "title": "Purple Parade postponed by haze to be held on 13 March next year",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSllJRW5NVEZ3b1c0OWxlMENtM19aQnQ5ZWhacXlXRko0ODlTRHpidGtSQnJPX1NfYXVpTEVjNHZ0WmxCWFJzUnJVVGRLUklFcWF0VTZ4elkzb29RR2R5SVhiV0RaejhYRHF6cTA4RDBZVTIxRGhXdTdqRkF5eDBGdVFXMkV6cXhfS01CLWdpX2stSkJFTVhocGt3U1F0VS1h?oc=5",
-   "time": "2026-12-04T13:36:28+08:00",
-   "summary": ""
-  },
-  {
-   "source": "The Jakarta Post",
-   "title": "The haze reminds businesses that we all want to be well",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQMEw4OVJqY2w1eVlkMjA4ZDBVRG95N29qNk55bVkzckpfNkZ4c3o3Z29vdW84LU0yTHVPcDYzSHd1R05CNmYzU1llVUYwWm1GcGc4Zk1HdUUxOVFxUUFkcWFnUnhjUll0M0N5VDFud2dlWm1tdHAwTXhDMDFkRFh6YS15LTRISEJGWWZTbVNyVHF6OV9ncGNFa1h4RThxMHFGUEpDSG1CbGQ2emx4dFh4UEhvdEhSRzUzdzZQYnFUZEV4eVFvb21KaWdPVkRKazBuQ3dVYl82a2ljZFUyenlhSHNB?oc=5",
-   "time": "2026-12-04T12:11:12+08:00",
    "summary": ""
   }
  ]
