@@ -1,30 +1,20 @@
 {
- "updated": "2026-12-06T15:00:00+08:00",
+ "updated": "2026-12-07T00:00:00+08:00",
  "psi": {
-  "west": 52,
-  "east": 49,
-  "central": 54,
-  "south": 47,
-  "north": 45
+  "west": 53,
+  "east": 46,
+  "central": 49,
+  "south": 42,
+  "north": 42
  },
  "pm25": {
   "west": 21,
-  "east": 7,
-  "central": 11,
-  "south": 8,
-  "north": 12
+  "east": 17,
+  "central": 18,
+  "south": 12,
+  "north": 10
  },
  "hist": [
-  {
-   "t": "2026-11-25T09:00:00+08:00",
-   "psi": {
-    "west": 37,
-    "east": 39,
-    "central": 51,
-    "south": 44,
-    "north": 46
-   }
-  },
   {
    "t": "2026-11-25T10:00:00+08:00",
    "psi": {
@@ -494,9 +484,19 @@
     "south": 47,
     "north": 45
    }
+  },
+  {
+   "t": "2026-12-07T00:00:00+08:00",
+   "psi": {
+    "west": 53,
+    "east": 46,
+    "central": 49,
+    "south": 42,
+    "north": 42
+   }
   }
  ],
- "newsUpdated": "2026-12-06T15:58:31+08:00",
+ "newsUpdated": "2026-12-07T00:49:17+08:00",
  "news": [
   {
    "source": "CNA",
@@ -505,6 +505,41 @@
    "time": "",
    "summary": "Added by the page owner. Open the article for CNA's full report.",
    "pinned": true
+  },
+  {
+   "source": "The Straits Times",
+   "title": "Singapore to strengthen regional framework on haze when it’s ASEAN chair in 2027",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPWVBXSVY3emdXYmlWWG82UDVpdEpEMi1TWGJtdlE4aWZDeDFLM1h3anJ0NGd4NXpsWXE2TEdrc3NEVl8tSW1ObHdfX093d3BxTGZRbE1LOWRQX3BvNWc?oc=5",
+   "time": "2026-12-06T19:16:53+08:00",
+   "summary": ""
+  },
+  {
+   "source": "The Straits Times",
+   "title": "12 days over 101 PSI: Singapore’s longest stretch of unhealthy air quality since 2015 haze",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1V0w5RG5xbjMxMEYzam5sR1FaZ3cwaGNQamNqQTlBTnR1U1puSHR5blpKVUQzSFE2SWR5bkwyWFh3ZW9YZ3FuT2pIUGFET0ZGNWdQTHk0RDVpdlNnWFE?oc=5",
+   "time": "2026-12-06T13:22:35+08:00",
+   "summary": ""
+  },
+  {
+   "source": "BusinessToday Malaysia",
+   "title": "Singapore Appoints Independent Assessor To Evaluate TSH Subsidiary Haze Matter",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOT0U0RXNWMG5BRUQ0UmQzblgtVnB1WnVZMWZDdGRLUjRZSlRIeThYVGp2TkJzdXE4VFRJRFJBcndaVHZydVVjZWUwTTJZaWUwdmVORS1RVGdQcEl3b284Zm1rR3FnNVBGek9VOWxwZFlxUnVPWGRhX1VJMDh4T1Nya1RBM1UzOUM1TFRHSU1qY1ZBcnpsVFF3eGt2TGlONmh1dnJhU0h3Q2FhckFKaXNzLXRNVnJxU09KZEZ1SVA0Yk0?oc=5",
+   "time": "2026-12-06T09:48:00+08:00",
+   "summary": ""
+  },
+  {
+   "source": "The Straits Times",
+   "title": "Companies expected to cooperate with haze investigation: Shanmugam",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMYjlTYTBQUkxYcktvSkpWUlZGWXJCQnVKWEZ6ZlV1WUl1T3B0WUJ5TTh3NUpBenZOdjV4SUlPanQ0VW5WR0VsUXF3TFNvZnFGMllpMUNpWWF5MG5VcVE?oc=5",
+   "time": "2026-12-06T08:29:37+08:00",
+   "summary": ""
+  },
+  {
+   "source": "CNA",
+   "title": "CNA938 Rewind - #HazeHealth: Rainy days may seem to result in \"cleaner\" air, but it's not a haze silver bullet",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNRVNYaEh0NnFMdkhSMGJtWGxsMjhoWVJuRlBxM2U1ZU1YTldjVjgtRFZteGxUNEF6S2lUdXBUcU5nOXl3S2pHTWdUbUtibHN4dkZ2NnNhUXdJeUx6N1d4bDliSUVZQXpBOWxlQnA2d3pHQ0pPQ0Q2QnVMZ0ZYTzFtM0gycEczZkY1aFg3bEdDajFDSUJ4eVEycWYwcGtaU1JyTDFkVzg2bEV0UU1SajllQk9sYjlQVktZRlB2NkxZQkgzZV8zenVXMEg2MG1WdWU0QVMybW9tbnNCcVRTcGFPSnkwUHlJRlFrNW1KN1FrMl9lcmFaTzVRbE5UYi0tYVVJYjJJ?oc=5",
+   "time": "2026-12-06T07:45:42+08:00",
+   "summary": ""
   },
   {
    "source": "Yahoo Finance Australia",
@@ -528,45 +563,10 @@
    "summary": ""
   },
   {
-   "source": "The Straits Times",
-   "title": "The Singapore connections to the Indonesian companies causing the haze",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE12LTZsQnVNSE9BeElxVzd1STh4U3VXMm1xbjRUaGtBUXkyTE56WDZZS0N4Mnd6SGZXZG5vamRrREYzOGpTYjRmelMyNnlBRkozMnVkb0xzS2x1bU82RXc?oc=5",
-   "time": "2026-12-05T19:16:36+08:00",
-   "summary": ""
-  },
-  {
-   "source": "The Straits Times",
-   "title": "NEA issues notices to 3 more companies in Indonesia over fires contributing to haze",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QRTlXdFpnNjFCWFpNaFJ6WEdwMXJ3SEdTY05mdF9HS0d2SEdhcXdZYXkycTBaQ1JGQm56a05KVlRRaXZTR1BGYmZ2cHdGOFZZYmZlOFhxNURUNC1rNWc?oc=5",
-   "time": "2026-12-05T17:22:39+08:00",
-   "summary": ""
-  },
-  {
    "source": "Manila Standard",
    "title": "Singapore to toughen haze law",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeUstRk1jcUtPenJvd1U4NlhUend3aGQ1QmdMdWl1MUt5eVlMUmZJalczeEZ4UWU5bjFraTNvVU56aWRLMTQ4QXZUd1VXcmtXUVhScDRTenVoeVpQYWx4Ul9xSjRnaVJOMG9uNjE5MU9qOFJCZF9nMS1sd3l4UzB6Smw1N3VOQU1NcUE?oc=5",
    "time": "2026-12-05T16:34:47+08:00",
-   "summary": ""
-  },
-  {
-   "source": "The Straits Times",
-   "title": "Singapore haze law: Amendments will be made at next Parliament sitting",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mYWNkaDU3aGd6b2tySXJCVFpucXV0TnpPLXRnU2p2RUxqVHI3RVVhNXp4aG1iYktGR2ZObElQTWtvNnhfV1dvOERxeGg3M2VVS1FNU0lPd3lRUDBRX0E?oc=5",
-   "time": "2026-12-05T10:03:14+08:00",
-   "summary": ""
-  },
-  {
-   "source": "Brazil Energy Insight",
-   "title": "Weatherford Expands Petrobras Subsea Deal with 10,000-Psi Systems",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNFhBNmpxSjY4VEprUm9aQlRYem9vSDFRZ2M1Q1NFVnlSOHVrdXN1T3VHdktyR2lKa0ZiUmo4ckJKX1ZBQ3ZXdTE0RWQ4aTB5dzREazJuT3lIb2JFRTU1R0RLM1BkZXQ2aHhzbXF0LUJScVRkQ1B0RVV1VTI5dFlGY083WGNiQ3dEYjU4akpMZHVHcklMYUVBdFlNQ0tuQVQycllyQ3AyZUtZemFz?oc=5",
-   "time": "2026-12-04T22:09:53+08:00",
-   "summary": ""
-  },
-  {
-   "source": "The Malaysian Reserve",
-   "title": "TSH units agree to land inspections in Singapore haze probe",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZDJXbWx2V0ZBTm5nNVg2RGttREEyVHpyUElUVTBMQXZtV0RacnJfR29JTWdVYmoyWlR0TXROd3hxUHJEbW90YmdEeE83VWNlZlliSmhBTzBLMFZUSXdVU2puRnB3OHdDQWJfMUMyM3ZxMjQ2eVJ3THdLbkEzZF9ZM2ZPdmdmLWh4XzN1SS1KX1B6RW5ZbTQ5Z3h2aUU5eXNrOXd5TnpR?oc=5",
-   "time": "2026-12-04T18:58:27+08:00",
    "summary": ""
   }
  ]
