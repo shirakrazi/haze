@@ -1,30 +1,20 @@
 {
- "updated": "2026-12-07T07:00:00+08:00",
+ "updated": "2026-12-07T12:00:00+08:00",
  "psi": {
-  "west": 55,
-  "east": 51,
+  "west": 56,
+  "east": 52,
   "central": 52,
-  "south": 45,
+  "south": 42,
   "north": 41
  },
  "pm25": {
-  "west": 16,
-  "east": 14,
-  "central": 17,
-  "south": 10,
-  "north": 14
+  "west": 14,
+  "east": 6,
+  "central": 8,
+  "south": 5,
+  "north": 9
  },
  "hist": [
-  {
-   "t": "2026-11-25T11:00:00+08:00",
-   "psi": {
-    "west": 36,
-    "east": 40,
-    "central": 51,
-    "south": 43,
-    "north": 49
-   }
-  },
   {
    "t": "2026-11-25T12:00:00+08:00",
    "psi": {
@@ -494,9 +484,19 @@
     "south": 45,
     "north": 41
    }
+  },
+  {
+   "t": "2026-12-07T12:00:00+08:00",
+   "psi": {
+    "west": 56,
+    "east": 52,
+    "central": 52,
+    "south": 42,
+    "north": 41
+   }
   }
  ],
- "newsUpdated": "2026-12-07T07:04:53+08:00",
+ "newsUpdated": "2026-12-07T12:15:56+08:00",
  "news": [
   {
    "source": "CNA",
@@ -511,6 +511,13 @@
    "title": "The Singapore connections to the Indonesian companies causing the haze",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE12LTZsQnVNSE9BeElxVzd1STh4U3VXMm1xbjRUaGtBUXkyTE56WDZZS0N4Mnd6SGZXZG5vamRrREYzOGpTYjRmelMyNnlBRkozMnVkb0xzS2x1bU82RXc?oc=5",
    "time": "2026-12-07T04:38:49+08:00",
+   "summary": ""
+  },
+  {
+   "source": "EWTN Great Britain",
+   "title": "In hot, hazy Singapore, the Catholic Church asks how its buildings can last",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQUw3dC1FbHM2RERKYVV4TjVxQWJoOEFrVkQtVmNjc21kX3RqeDNDaC1VdXVPa1JyWGNGU1dtS3phdnkyLXU2Z1JNV2pPT1hreVBIanNObTZPZ0pBdjJETVJCeEQ5MVhpQjRkRWc2a3FwYms2SWdEVkl3eFBmUTVDS1FBdVU1UXFWVkRuS3E5aUhPOVl3eEg1ZnFvMGRKd0NNQ21r?oc=5",
+   "time": "2026-12-07T00:31:57+08:00",
    "summary": ""
   },
   {
@@ -532,6 +539,13 @@
    "title": "Singapore Appoints Independent Assessor To Evaluate TSH Subsidiary Haze Matter",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOT0U0RXNWMG5BRUQ0UmQzblgtVnB1WnVZMWZDdGRLUjRZSlRIeThYVGp2TkJzdXE4VFRJRFJBcndaVHZydVVjZWUwTTJZaWUwdmVORS1RVGdQcEl3b284Zm1rR3FnNVBGek9VOWxwZFlxUnVPWGRhX1VJMDh4T1Nya1RBM1UzOUM1TFRHSU1qY1ZBcnpsVFF3eGt2TGlONmh1dnJhU0h3Q2FhckFKaXNzLXRNVnJxU09KZEZ1SVA0Yk0?oc=5",
    "time": "2026-12-06T09:48:00+08:00",
+   "summary": ""
+  },
+  {
+   "source": "The Jakarta Post",
+   "title": "Jokowi under pressure amid treason scandal, PSI exodus",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNzFZdFRQTS1DRnZ3Z05LLTB6NGw0dWZRYjAwaDYxdG5YdzVqTGphVG03VnM3ZlhobGZDTU1NdnM4a3NfbGExcmZvUlVpbU1sQ3ItUTZHNmVoVnJLTVpZWE9qTVFTNkZnOVl3Sk9pMldNU0pRcDY3WEVjb3lTZUw5X0dDUC12Qk01WkVLTnZiT29yT2ZJSjRrTWxXRlZmZE5BRHhleW92ZDE?oc=5",
+   "time": "2026-12-06T09:19:46+08:00",
    "summary": ""
   },
   {
