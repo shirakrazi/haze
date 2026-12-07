@@ -1,30 +1,20 @@
 {
- "updated": "2026-12-07T12:00:00+08:00",
+ "updated": "2026-12-07T23:00:00+08:00",
  "psi": {
-  "west": 56,
+  "west": 55,
   "east": 52,
   "central": 52,
-  "south": 42,
-  "north": 41
+  "south": 40,
+  "north": 40
  },
  "pm25": {
-  "west": 14,
-  "east": 6,
-  "central": 8,
+  "west": 19,
+  "east": 18,
+  "central": 18,
   "south": 5,
-  "north": 9
+  "north": 11
  },
  "hist": [
-  {
-   "t": "2026-11-25T12:00:00+08:00",
-   "psi": {
-    "west": 36,
-    "east": 39,
-    "central": 51,
-    "south": 43,
-    "north": 51
-   }
-  },
   {
    "t": "2026-11-25T13:00:00+08:00",
    "psi": {
@@ -494,9 +484,19 @@
     "south": 42,
     "north": 41
    }
+  },
+  {
+   "t": "2026-12-07T23:00:00+08:00",
+   "psi": {
+    "west": 55,
+    "east": 52,
+    "central": 52,
+    "south": 40,
+    "north": 40
+   }
   }
  ],
- "newsUpdated": "2026-12-07T12:15:56+08:00",
+ "newsUpdated": "2026-12-07T23:26:32+08:00",
  "news": [
   {
    "source": "CNA",
@@ -505,6 +505,34 @@
    "time": "",
    "summary": "Added by the page owner. Open the article for CNA's full report.",
    "pinned": true
+  },
+  {
+   "source": "Kompas.com",
+   "title": "PSI Explains Reasons for Not Attending Meeting of Prabowo Coalition Secretary Generals",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdGJvYVFhUnF6ekNiM010OEJ4aHBIckhGVl9IVFM3MWVRX1VfQTJFbjVUdnBZbTJZa3pXengzaEVoOTVURm10aVo1QWp1djFyTVRybFNRdFR4QVVGYl9OMzJuLVl1SHBTRndScG9zSXdxeEJabkxrMU05U0FKMnFscnNoUjlfQXZPTEpKeDZ3b3VEYk9hWDN5M0xlSUJraDBuYzZHWWtUNHUyT3pvbGxLZFR1ZWpWaWJHdk1KVGI4dzNlUQ?oc=5",
+   "time": "2026-12-07T20:17:05+08:00",
+   "summary": ""
+  },
+  {
+   "source": "The Straits Times",
+   "title": "Companies expected to cooperate with haze investigation: Shanmugam",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMYjlTYTBQUkxYcktvSkpWUlZGWXJCQnVKWEZ6ZlV1WUl1T3B0WUJ5TTh3NUpBenZOdjV4SUlPanQ0VW5WR0VsUXF3TFNvZnFGMllpMUNpWWF5MG5VcVE?oc=5",
+   "time": "2026-12-07T19:36:52+08:00",
+   "summary": ""
+  },
+  {
+   "source": "Kompas.com",
+   "title": "PSI Excluded from the Meeting of the Coalition for Advanced Indonesia Secretary Generals, Says Gerindra",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbGNzQW9BMkJVWUx4ZUdBSzN4bjYxZjcwMkUzMktjbFlycDNCckZfUk5BMnRLQm4xV2h0anBJTmFhTHZMc1ZYZTlRWFZqVndfQ1RvOWc5bUpzU0JwZ0F2Zk9qT3MwNEhoSnA3b3d0a0VGY2UwaE1OQkVhWE1xVTFwaHY4UERqSk1BOGFrY2tHdHJDb1NiUzk0em5oaEVfSHdObVhZNGF0SjJSc0VINHJYajBiSnVrODRNbzF1MFdPSXVGNTF2?oc=5",
+   "time": "2026-12-07T14:42:59+08:00",
+   "summary": ""
+  },
+  {
+   "source": "The Star",
+   "title": "Jokowi under pressure amid treason scandal, PSI exodus",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYUh4NEw3MWFtOXNiMWd3LTA3U2ZKdmVKYWRUTGpxa1ROQm82aFNrbDFWdVVHcmh5cXoweEVzcDRBcDA1Vjc3WGR5WEZwZThXa0I2cjRlQmVtWllXNzM4RTFneENjT3BxNE51eE9vSFl0ZGwtb0tEX1VlOWJGOWdaZzFheXVocnZUbWV2SXlFTWpja0xCLXNXN2NQRklmWDFrQVM2NGlzSWkwVzdaWTJYcUc1cnJWak0?oc=5",
+   "time": "2026-12-07T13:47:00+08:00",
+   "summary": ""
   },
   {
    "source": "The Straits Times",
@@ -528,24 +556,10 @@
    "summary": ""
   },
   {
-   "source": "The Straits Times",
-   "title": "12 days over 101 PSI: Singapore’s longest stretch of unhealthy air quality since 2015 haze",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1V0w5RG5xbjMxMEYzam5sR1FaZ3cwaGNQamNqQTlBTnR1U1puSHR5blpKVUQzSFE2SWR5bkwyWFh3ZW9YZ3FuT2pIUGFET0ZGNWdQTHk0RDVpdlNnWFE?oc=5",
-   "time": "2026-12-06T13:22:35+08:00",
-   "summary": ""
-  },
-  {
    "source": "BusinessToday Malaysia",
    "title": "Singapore Appoints Independent Assessor To Evaluate TSH Subsidiary Haze Matter",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOT0U0RXNWMG5BRUQ0UmQzblgtVnB1WnVZMWZDdGRLUjRZSlRIeThYVGp2TkJzdXE4VFRJRFJBcndaVHZydVVjZWUwTTJZaWUwdmVORS1RVGdQcEl3b284Zm1rR3FnNVBGek9VOWxwZFlxUnVPWGRhX1VJMDh4T1Nya1RBM1UzOUM1TFRHSU1qY1ZBcnpsVFF3eGt2TGlONmh1dnJhU0h3Q2FhckFKaXNzLXRNVnJxU09KZEZ1SVA0Yk0?oc=5",
    "time": "2026-12-06T09:48:00+08:00",
-   "summary": ""
-  },
-  {
-   "source": "The Jakarta Post",
-   "title": "Jokowi under pressure amid treason scandal, PSI exodus",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNzFZdFRQTS1DRnZ3Z05LLTB6NGw0dWZRYjAwaDYxdG5YdzVqTGphVG03VnM3ZlhobGZDTU1NdnM4a3NfbGExcmZvUlVpbU1sQ3ItUTZHNmVoVnJLTVpZWE9qTVFTNkZnOVl3Sk9pMldNU0pRcDY3WEVjb3lTZUw5X0dDUC12Qk01WkVLTnZiT29yT2ZJSjRrTWxXRlZmZE5BRHhleW92ZDE?oc=5",
-   "time": "2026-12-06T09:19:46+08:00",
    "summary": ""
   },
   {
@@ -574,13 +588,6 @@
    "title": "CNA938 Rewind - Singapore's haze law: Can companies behind Indonesia's fires be held accountable?",
    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNSzlPZm1DSEVLSjIxakR4SDhYemNHbm1teWJaUEtWSGR3blBUN0NtaDI5U0hrN3AtMFpGYkhvQkNobXVONDhpWDJQdzdFNjd5UW5GOFNsOTNIYTVDZE1iZVdlbk5iQ0ZvaDNuYjluMkJFUDRHVGsyT3JacWxzTVBPejVVNTJyTFJfV0lwWWZfajN4MUJzSHEwMEhXRlVCYk9EVnhURG9CZ3FxSjBvaUNxeWh3Qmh2VTNZRlRNY3BEZVQ0dDdnd29fd1dISTRrb3hPaHNfZVFVM3dBeFFpcU1pY3EyYVY5V2o0RlVSSEd6dmdQaVNQWFBKRFBUajVOWDI5?oc=5",
    "time": "2026-12-06T00:18:56+08:00",
-   "summary": ""
-  },
-  {
-   "source": "Manila Standard",
-   "title": "Singapore to toughen haze law",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeUstRk1jcUtPenJvd1U4NlhUend3aGQ1QmdMdWl1MUt5eVlMUmZJalczeEZ4UWU5bjFraTNvVU56aWRLMTQ4QXZUd1VXcmtXUVhScDRTenVoeVpQYWx4Ul9xSjRnaVJOMG9uNjE5MU9qOFJCZF9nMS1sd3l4UzB6Smw1N3VOQU1NcUE?oc=5",
-   "time": "2026-12-05T16:34:47+08:00",
    "summary": ""
   }
  ]
