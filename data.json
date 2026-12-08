@@ -1,30 +1,20 @@
 {
- "updated": "2026-12-08T12:00:00+08:00",
+ "updated": "2026-12-08T23:00:00+08:00",
  "psi": {
   "west": 57,
-  "east": 49,
-  "central": 55,
-  "south": 39,
-  "north": 45
+  "east": 42,
+  "central": 56,
+  "south": 40,
+  "north": 47
  },
  "pm25": {
-  "west": 13,
-  "east": 6,
-  "central": 13,
-  "south": 6,
-  "north": 5
+  "west": 21,
+  "east": 8,
+  "central": 16,
+  "south": 14,
+  "north": 19
  },
  "hist": [
-  {
-   "t": "2026-11-25T14:00:00+08:00",
-   "psi": {
-    "west": 36,
-    "east": 38,
-    "central": 51,
-    "south": 39,
-    "north": 52
-   }
-  },
   {
    "t": "2026-11-25T15:00:00+08:00",
    "psi": {
@@ -494,9 +484,19 @@
     "south": 39,
     "north": 45
    }
+  },
+  {
+   "t": "2026-12-08T23:00:00+08:00",
+   "psi": {
+    "west": 57,
+    "east": 42,
+    "central": 56,
+    "south": 40,
+    "north": 47
+   }
   }
  ],
- "newsUpdated": "2026-12-08T12:32:49+08:00",
+ "newsUpdated": "2026-12-08T23:50:21+08:00",
  "news": [
   {
    "source": "CNA",
@@ -505,6 +505,41 @@
    "time": "",
    "summary": "Added by the page owner. Open the article for CNA's full report.",
    "pinned": true
+  },
+  {
+   "source": "IQAir",
+   "title": "Air quality and haze in Pasirgeleng",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5RZUtjZlNtS0sxNGVHREtKR1gxZDllNkcxQ2gwUldDVmNnNDMyVmNyRFd4dnNoUl9SVmhObWUzamdlS2FxZmJUeVhMS01SQ1huVnNaeDVrLVNDXzhQbUNOLVlfa0h2NGIyS3FyOWZscUx1d0E?oc=5",
+   "time": "2026-12-08T23:18:10+08:00",
+   "summary": ""
+  },
+  {
+   "source": "JurnalPost",
+   "title": "From Transboundary Haze to Respiratory Illness: Addressing the Root Causes and Solutions for Forest Fires in Indonesia",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWmFabDRWbE9qSHJ2NGtJeXJsSWoySjFXckVpRjUzNUd0TEVoaW05alRnUkk1VmlsNENXTHZrV0JJUmk3SXdIcVF3QTNXa1B0QU5wRGZiOVkzcUxPOHBZaDl6XzB3dzdZV1pPU1lZY2h6Ul9NWTEzS0tVemxkWXN4d0Y3NHRCQm5zZ0dIOW0za19FaVlZTlJMRi1IVjlZTWE2?oc=5",
+   "time": "2026-12-08T20:46:07+08:00",
+   "summary": ""
+  },
+  {
+   "source": "IQAir",
+   "title": "Air quality and haze in Sukamara",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcWRyS2NELVRVYUxLTzZGQk51RkN5QXVmMWNyaVZKelB4Xzh5MFFpNzJkNDhONjhBRVNHdUN3dWo2eWdjOS0zcVV0czEwd2JSamRlc3NaOEhxTTNJX1g3R21VYlJ3Z1ZRUjFGODcxS01GVXZnWmVrUkFtTFY0SWdpcnBOaw?oc=5",
+   "time": "2026-12-08T19:39:10+08:00",
+   "summary": ""
+  },
+  {
+   "source": "Explained PH",
+   "title": "Over 40 areas in Luzon, Visayas experience haze from Indonesia fires",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa1dBb0FuNmxNRGM4Z2pNTm13bjE3R0hJTzdsREZWbUJfeGlSaHFoWjNxV1RVZDZsRXl4blVvS3NiWGJEZVUydlZQLVltYkZ1Yy1JaXlOQ1haZ3ptUjFoeXo2dkFXb2hiaWFTcTRmZmVKX202VHNlNEVlOEQ1TXpkWE9zbEI2djU0TDNqNUN0Nk1lbTA?oc=5",
+   "time": "2026-12-08T18:49:26+08:00",
+   "summary": ""
+  },
+  {
+   "source": "Singapore Business Review",
+   "title": "Golden Agri-Resources unit responds to NEA, affirms cooperation in haze probe",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcWU0NzlPSjZoMFViNDB2cHhxaklYYjNqMWdwUkZ6bFQwZE1jaEFXRUJ5Uy1wRUNLcHVRalZ2MHpIVnZMa0FpZVFJZWdCU0FhSkxRdHlLZ29oUE80d2ZDdDE2eV85S01nc1lwY1dwWjFUeFVGbzFHUjlLVTBhdVVuOUpsQmtoeVJxcWFjLTB5djZQdlpvajFTNFJrTEpEUQ?oc=5",
+   "time": "2026-12-08T10:53:49+08:00",
+   "summary": ""
   },
   {
    "source": "Kompas.com",
@@ -560,13 +595,6 @@
    "title": "Jokowi under pressure amid treason scandal, PSI exodus",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYUh4NEw3MWFtOXNiMWd3LTA3U2ZKdmVKYWRUTGpxa1ROQm82aFNrbDFWdVVHcmh5cXoweEVzcDRBcDA1Vjc3WGR5WEZwZThXa0I2cjRlQmVtWllXNzM4RTFneENjT3BxNE51eE9vSFl0ZGwtb0tEX1VlOWJGOWdaZzFheXVocnZUbWV2SXlFTWpja0xCLXNXN2NQRklmWDFrQVM2NGlzSWkwVzdaWTJYcUc1cnJWak0?oc=5",
    "time": "2026-12-07T13:47:00+08:00",
-   "summary": ""
-  },
-  {
-   "source": "The Straits Times",
-   "title": "The Singapore connections to the Indonesian companies causing the haze",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE12LTZsQnVNSE9BeElxVzd1STh4U3VXMm1xbjRUaGtBUXkyTE56WDZZS0N4Mnd6SGZXZG5vamRrREYzOGpTYjRmelMyNnlBRkozMnVkb0xzS2x1bU82RXc?oc=5",
-   "time": "2026-12-07T04:38:49+08:00",
    "summary": ""
   }
  ]
