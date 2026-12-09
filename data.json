@@ -1,30 +1,20 @@
 {
- "updated": "2026-12-09T09:00:00+08:00",
+ "updated": "2026-12-09T21:00:00+08:00",
  "psi": {
-  "west": 56,
-  "east": 40,
-  "central": 56,
-  "south": 40,
-  "north": 48
+  "west": 55,
+  "east": 41,
+  "central": 54,
+  "south": 42,
+  "north": 51
  },
  "pm25": {
-  "west": 14,
-  "east": 13,
-  "central": 22,
-  "south": 14,
-  "north": 18
+  "west": 8,
+  "east": 7,
+  "central": 10,
+  "south": 5,
+  "north": 12
  },
  "hist": [
-  {
-   "t": "2026-11-25T16:00:00+08:00",
-   "psi": {
-    "west": 37,
-    "east": 35,
-    "central": 49,
-    "south": 36,
-    "north": 52
-   }
-  },
   {
    "t": "2026-11-25T17:00:00+08:00",
    "psi": {
@@ -494,9 +484,19 @@
     "south": 40,
     "north": 48
    }
+  },
+  {
+   "t": "2026-12-09T21:00:00+08:00",
+   "psi": {
+    "west": 55,
+    "east": 41,
+    "central": 54,
+    "south": 42,
+    "north": 51
+   }
   }
  ],
- "newsUpdated": "2026-12-09T09:39:47+08:00",
+ "newsUpdated": "2026-12-09T21:40:32+08:00",
  "news": [
   {
    "source": "CNA",
@@ -507,10 +507,52 @@
    "pinned": true
   },
   {
+   "source": "Wisevoter",
+   "title": "Singapore Requires TSH Resources Subsidiaries to Submit Further Documents in Haze Pollution Probe",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV3VHYkd5NEg4cUlHWi1vN2sxR2VsNFNxV3RiUlBYc2RsclBkRjhyc3c1WnlVRGpGeW1Ra0c2RU8xeUM5bDlRMXJ4Q2tMd0NHRENpZ1hUY1dEaW5CSFBTd3BDVmNPTXdfam9NQXVVRDk4cEU4R1d3TW1qOGE2SkFlcEU3bzNsNWFlcENv?oc=5",
+   "time": "2026-12-09T19:58:00+08:00",
+   "summary": ""
+  },
+  {
+   "source": "Traders Union",
+   "title": "TSH Resources must submit additional documents in Singapore cross-border haze investigation",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeExXVDBEOVR6VTBqTk5jR1duZURCUXl5cFZoVzUtMXg3Tzl6MVJFcm5CZzBMQ2YtNTROcUVjaldKZGs1dHgxOVZtWlVEUTh4NUQ0NUNPVWhfYm9KLS1nSVhGcFA4T0lWNlB2bHRuRVVvU3FQZVpxOUtrTDZLNU1sMUN6eVB1M0JadXVZdTNkZmhlbjBrY3kxM0NrYXlSdFE?oc=5",
+   "time": "2026-12-09T19:56:46+08:00",
+   "summary": ""
+  },
+  {
+   "source": "The Edge Malaysia",
+   "title": "TSH Resources units required to submit further documentation to Singapore's NEA in transboundary haze probe",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE05Mm50UXE4VUg5QkVYcXAya2pPZ25hd3prbEx4UkFyTnpocjB2NUlwNS1KMEM5LU5YMmFUZU9jWWtNNXc2TXJHVGVkdWZlTHJU?oc=5",
+   "time": "2026-12-09T19:42:23+08:00",
+   "summary": ""
+  },
+  {
+   "source": "CONAN Daily",
+   "title": "Psi Scott’s MGI All Stars 2nd Edition scores revealed",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYnFIYkx2alNuM3VJU1ZWRVk2QmRaTGpLa1ZFa0I1MXg3MVZtWXQtYWU4ZGpaUTdwd2Y5ZVlJZ0hnaUZ0UUdMWFJvMkNrd09Tb1NUWEx4OHZ0a2NPaEpkRHpORFU1RThUWWJBcVNDSUZUME94R2VBWF9UbUx3Ui03TGh4UXY2VlVJQnladVBLV2w?oc=5",
+   "time": "2026-12-09T18:11:15+08:00",
+   "summary": ""
+  },
+  {
+   "source": "BusinessToday Malaysia",
+   "title": "Singapore Issues Fresh Notices To TSH Resources Over Transboundary Haze Investigation",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZHMtSnJ4aFJ1RXZ5VDR4WkxXOXVXWFAzVlB6MkNHQ3dPWDZEUTFHa3ZuRk5hSkp5UHJkYUUzVnB1Rm91ZFlGLW5kTTNSN09SZk0tWTVJS2oxSjJ6eXI5REhGS3doUWNzWjhtTlVMNmsxRGVJY29FenplRGpxaDRiWEhpMnEwN2tjZVlIc3J6U2xTdTRBbEpsR3g5YW56Tm4tcWw5V1l3X0ZBQUxhQWU3LUNZTHdQMmFTbHpXNEFHLVRmWEx3YjNrU1hn?oc=5",
+   "time": "2026-12-09T17:42:54+08:00",
+   "summary": ""
+  },
+  {
    "source": "IQAir",
    "title": "Air quality and haze in Sukamara",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcE55d0ZvVi1Jd0VUVFFZaGg2VmhwaENCbzFYYlktSDdPN1ZsNzdVenFBZjdqai1kRFZHQVpEbFZDaFk5ZmlrQjBuTGp5OHJQMXhJaDBqeWZpMEhfNTRPOE9taWU0S2xETVg4SHBIbXJTOG45UWJqSDljUmtlV3dkZmxMOA?oc=5",
-   "time": "2026-12-09T04:43:32+08:00",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kUTFnM0pkREkyZFo0cjRZTmZSbjlNbDNqUXB2Snl3dFp4eDVoSVhGTnk5bHNYVHVxR1NnaUtjbGlOQzEydzhhOXo5bUN3YzROalQ2eFliMnRYNmJCWUNTNWh1TEFjdTcxYmZnRzl3TzdzRzJIQVB2NE9sTl9SSTQ?oc=5",
+   "time": "2026-12-09T17:20:32+08:00",
+   "summary": ""
+  },
+  {
+   "source": "IQAir",
+   "title": "Sukamara Air Quality Index (AQI), Haze and Indonesia Air Pollution",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOblJiVVJVd1FXNVI1SkFycFhfWTQyLTNpaldaSllPc2dXM0Z5MHpIN1A5VzJRSV9QNWc2RnZsLUJDUGtCWXBrSXVIeU1ndVdYY2RyNHdtLU9JeDdxYnpwVzlSSUY5dlRsNzJJdnM3ZUxwZU03VkpPQWs2emw0dWEwX2V3Zw?oc=5",
+   "time": "2026-12-09T17:02:33+08:00",
    "summary": ""
   },
   {
@@ -553,48 +595,6 @@
    "title": "Grace Fu: Singapore ready to assist with Indonesia over haze-causing forest fires",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1PZXpGaE81emI5TGRLa1dFQjhMSUEyYjEyZy02S3lSWTVSakRObE9IOUhtdnp0V0JpUUVPOTByUGZJSDc0ZGdWOXloTVZMRGV0ZHdYel9BQi1uc1Q4eVE?oc=5",
    "time": "2026-12-08T01:47:35+08:00",
-   "summary": ""
-  },
-  {
-   "source": "TipRanks",
-   "title": "Golden Agri-Resources Responds to Further NEA Haze Notice",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdFRTeEtlV3NsbkthLXd2emxCeGE0XzlzUEwzTFJLeWV6Y3ljM0ozQlBjdDRyOVg2VG9CZ2w1ejhSOWtnVkd4c3RjendMUWU1MU1DbUdfaDNoeFlJOEdvUS11Yk1UVENtczVfUk1IdGowRzNRNTlIRl9Kb2U5QVR5ai01MWZmdG1jWGNydFlHdFkzNDZ6TVVvY2NqWXlQeVVkR3lvUDVBWFRzQUhFeFE?oc=5",
-   "time": "2026-12-08T01:32:18+08:00",
-   "summary": ""
-  },
-  {
-   "source": "Catholic Star Herald",
-   "title": "In hot, hazy Singapore, the Catholic Church asks how its buildings can last",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcFZ3NEF2ZHlsTE5lYVQtcmRrc08tejRqQ3B4ems5ZFIzaTRzd3NTMEl4a19NZGoydFFtTGNLbzUtRXZsWWR5R1JJS3BKT1BDM3VNOFJqREYyRGxqM2RacGt4eVZCMVVPQTk3RWZpUnAwVmNKdWY0SFRQdW11TVhQSTAzZmdtTzhsbXhVUW01aG11Wk1kcFVjdDVrSElVc1YwY0RvUmJIMng?oc=5",
-   "time": "2026-12-08T01:07:04+08:00",
-   "summary": ""
-  },
-  {
-   "source": "Kompas.com",
-   "title": "PSI Explains Reasons for Not Attending Meeting of Prabowo Coalition Secretary Generals",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdGJvYVFhUnF6ekNiM010OEJ4aHBIckhGVl9IVFM3MWVRX1VfQTJFbjVUdnBZbTJZa3pXengzaEVoOTVURm10aVo1QWp1djFyTVRybFNRdFR4QVVGYl9OMzJuLVl1SHBTRndScG9zSXdxeEJabkxrMU05U0FKMnFscnNoUjlfQXZPTEpKeDZ3b3VEYk9hWDN5M0xlSUJraDBuYzZHWWtUNHUyT3pvbGxLZFR1ZWpWaWJHdk1KVGI4dzNlUQ?oc=5",
-   "time": "2026-12-07T20:17:05+08:00",
-   "summary": ""
-  },
-  {
-   "source": "The Straits Times",
-   "title": "Companies expected to cooperate with haze investigation: Shanmugam",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMYjlTYTBQUkxYcktvSkpWUlZGWXJCQnVKWEZ6ZlV1WUl1T3B0WUJ5TTh3NUpBenZOdjV4SUlPanQ0VW5WR0VsUXF3TFNvZnFGMllpMUNpWWF5MG5VcVE?oc=5",
-   "time": "2026-12-07T19:36:52+08:00",
-   "summary": ""
-  },
-  {
-   "source": "Kompas.com",
-   "title": "PSI Excluded from the Meeting of the Coalition for Advanced Indonesia Secretary Generals, Says Gerindra",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbGNzQW9BMkJVWUx4ZUdBSzN4bjYxZjcwMkUzMktjbFlycDNCckZfUk5BMnRLQm4xV2h0anBJTmFhTHZMc1ZYZTlRWFZqVndfQ1RvOWc5bUpzU0JwZ0F2Zk9qT3MwNEhoSnA3b3d0a0VGY2UwaE1OQkVhWE1xVTFwaHY4UERqSk1BOGFrY2tHdHJDb1NiUzk0em5oaEVfSHdObVhZNGF0SjJSc0VINHJYajBiSnVrODRNbzF1MFdPSXVGNTF2?oc=5",
-   "time": "2026-12-07T14:42:59+08:00",
-   "summary": ""
-  },
-  {
-   "source": "The Star",
-   "title": "Jokowi under pressure amid treason scandal, PSI exodus",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYUh4NEw3MWFtOXNiMWd3LTA3U2ZKdmVKYWRUTGpxa1ROQm82aFNrbDFWdVVHcmh5cXoweEVzcDRBcDA1Vjc3WGR5WEZwZThXa0I2cjRlQmVtWllXNzM4RTFneENjT3BxNE51eE9vSFl0ZGwtb0tEX1VlOWJGOWdaZzFheXVocnZUbWV2SXlFTWpja0xCLXNXN2NQRklmWDFrQVM2NGlzSWkwVzdaWTJYcUc1cnJWak0?oc=5",
-   "time": "2026-12-07T13:47:00+08:00",
    "summary": ""
   }
  ]
