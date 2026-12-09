@@ -1,30 +1,20 @@
 {
- "updated": "2026-12-08T23:00:00+08:00",
+ "updated": "2026-12-09T09:00:00+08:00",
  "psi": {
-  "west": 57,
-  "east": 42,
+  "west": 56,
+  "east": 40,
   "central": 56,
   "south": 40,
-  "north": 47
+  "north": 48
  },
  "pm25": {
-  "west": 21,
-  "east": 8,
-  "central": 16,
+  "west": 14,
+  "east": 13,
+  "central": 22,
   "south": 14,
-  "north": 19
+  "north": 18
  },
  "hist": [
-  {
-   "t": "2026-11-25T15:00:00+08:00",
-   "psi": {
-    "west": 36,
-    "east": 36,
-    "central": 50,
-    "south": 38,
-    "north": 52
-   }
-  },
   {
    "t": "2026-11-25T16:00:00+08:00",
    "psi": {
@@ -494,9 +484,19 @@
     "south": 40,
     "north": 47
    }
+  },
+  {
+   "t": "2026-12-09T09:00:00+08:00",
+   "psi": {
+    "west": 56,
+    "east": 40,
+    "central": 56,
+    "south": 40,
+    "north": 48
+   }
   }
  ],
- "newsUpdated": "2026-12-08T23:50:21+08:00",
+ "newsUpdated": "2026-12-09T09:39:47+08:00",
  "news": [
   {
    "source": "CNA",
@@ -505,6 +505,13 @@
    "time": "",
    "summary": "Added by the page owner. Open the article for CNA's full report.",
    "pinned": true
+  },
+  {
+   "source": "IQAir",
+   "title": "Air quality and haze in Sukamara",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcE55d0ZvVi1Jd0VUVFFZaGg2VmhwaENCbzFYYlktSDdPN1ZsNzdVenFBZjdqai1kRFZHQVpEbFZDaFk5ZmlrQjBuTGp5OHJQMXhJaDBqeWZpMEhfNTRPOE9taWU0S2xETVg4SHBIbXJTOG45UWJqSDljUmtlV3dkZmxMOA?oc=5",
+   "time": "2026-12-09T04:43:32+08:00",
+   "summary": ""
   },
   {
    "source": "IQAir",
@@ -518,13 +525,6 @@
    "title": "From Transboundary Haze to Respiratory Illness: Addressing the Root Causes and Solutions for Forest Fires in Indonesia",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWmFabDRWbE9qSHJ2NGtJeXJsSWoySjFXckVpRjUzNUd0TEVoaW05alRnUkk1VmlsNENXTHZrV0JJUmk3SXdIcVF3QTNXa1B0QU5wRGZiOVkzcUxPOHBZaDl6XzB3dzdZV1pPU1lZY2h6Ul9NWTEzS0tVemxkWXN4d0Y3NHRCQm5zZ0dIOW0za19FaVlZTlJMRi1IVjlZTWE2?oc=5",
    "time": "2026-12-08T20:46:07+08:00",
-   "summary": ""
-  },
-  {
-   "source": "IQAir",
-   "title": "Air quality and haze in Sukamara",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcWRyS2NELVRVYUxLTzZGQk51RkN5QXVmMWNyaVZKelB4Xzh5MFFpNzJkNDhONjhBRVNHdUN3dWo2eWdjOS0zcVV0czEwd2JSamRlc3NaOEhxTTNJX1g3R21VYlJ3Z1ZRUjFGODcxS01GVXZnWmVrUkFtTFY0SWdpcnBOaw?oc=5",
-   "time": "2026-12-08T19:39:10+08:00",
    "summary": ""
   },
   {
