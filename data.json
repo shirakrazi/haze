@@ -1,30 +1,20 @@
 {
- "updated": "2026-12-11T04:00:00+08:00",
+ "updated": "2026-12-11T18:00:00+08:00",
  "psi": {
-  "west": 42,
-  "east": 43,
-  "central": 43,
-  "south": 32,
-  "north": 43
+  "west": 48,
+  "east": 49,
+  "central": 52,
+  "south": 43,
+  "north": 52
  },
  "pm25": {
-  "west": 15,
-  "east": 19,
-  "central": 18,
-  "south": 11,
-  "north": 13
+  "west": 6,
+  "east": 10,
+  "central": 6,
+  "south": 6,
+  "north": 8
  },
  "hist": [
-  {
-   "t": "2026-11-25T19:00:00+08:00",
-   "psi": {
-    "west": 31,
-    "east": 38,
-    "central": 45,
-    "south": 34,
-    "north": 52
-   }
-  },
   {
    "t": "2026-11-25T20:00:00+08:00",
    "psi": {
@@ -494,9 +484,19 @@
     "south": 32,
     "north": 43
    }
+  },
+  {
+   "t": "2026-12-11T18:00:00+08:00",
+   "psi": {
+    "west": 48,
+    "east": 49,
+    "central": 52,
+    "south": 43,
+    "north": 52
+   }
   }
  ],
- "newsUpdated": "2026-12-11T04:15:38+08:00",
+ "newsUpdated": "2026-12-11T18:16:31+08:00",
  "news": [
   {
    "source": "CNA",
@@ -505,6 +505,55 @@
    "time": "",
    "summary": "Added by the page owner. Open the article for CNA's full report.",
    "pinned": true
+  },
+  {
+   "source": "The Straits Times",
+   "title": "Haze situation in Singapore worsens as east and west regions reach unhealthy PSI levels",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE52WHZEZWtPSU5lWV9LcjRWekhmcVN6Zmd3WXZBRnllT2tSdkpiOV9ZaTF1RnBvUGJXWV8tQnVZRmF6bjFEVDdFS2Z6UEkxcXNNMFA1MVkyRG9Qa2dsdnc?oc=5",
+   "time": "2026-12-11T10:44:41+08:00",
+   "summary": ""
+  },
+  {
+   "source": "The Online Citizen",
+   "title": "Bumitama and Golden Agri disclose NEA haze probes as agency presses for outstanding Indonesian records",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbldxRC1oTUx1bWhJX1dNU1VrZzV6MkREdjNaLUx6ZE1aYktIRW5WLTY3bjk1VjV6eU9vdE8yenM0LXJDMXZzMW4yVGtIRlRTUzBJYUQwRmdkZDlTNjh3V3ZVczR2bXQ1cHZHei0wWG95dTRMZ2Y5UEVCamRQWl9xcmlOUmdaSDNOOUJFZE1pYS1BQXVkcjB0VXFzWkxMMUNGb29uaXRvNUpIZ0tWdGVRUWl2Si1sQzR6akNjNTc4d3FGVEJMNVNyMEZmenBIM2FNQ1d4Yl82WUdzQ195SzRheg?oc=5",
+   "time": "2026-12-11T10:20:30+08:00",
+   "summary": ""
+  },
+  {
+   "source": "The Sun Malaysia",
+   "title": "18,451 haze-related illnesses recorded in Selangor – Exco",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOFliLVlGaXZVRXBUbXRoQnFmeU5paS1UeWtyQVFmMGZMdndZQnFhVl85OE1yTy1NQXUtNW1COUg0dFNMVVFKNTVkMF8xWUxGTVFoQ21RUWZ4X3hXd3dGWkx2RTVYUzRLS3luRGx0czZYTDdEd0lXdk9ocE41VDlJTjJwQlBFMzg4eFp4d3Vuc0RsS1FuMEN4OEZ4VDNLTEc5YjNXMTZONWotUQ?oc=5",
+   "time": "2026-12-11T10:06:02+08:00",
+   "summary": ""
+  },
+  {
+   "source": "Singapore Business Review",
+   "title": "NEA orders Bumitama to hand over missing haze documents",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWWxEODlLWjVCU0UyTkJ0dU90QWVLQUxlRXVZcXRGQ2FicTJrcUd2ZHE0YmZpX3NOVzkxNjRyNzBncmpBYjNsYjlSa295S2tscUlkQ05VQVFDXzJHMTAwVHdjRGJZUlBOLXJ6aUI4NU9peEVwRk1LdE9QY1BVWGhPNmhB?oc=5",
+   "time": "2026-12-11T09:30:58+08:00",
+   "summary": ""
+  },
+  {
+   "source": "TipRanks",
+   "title": "Bumitama Receives Further NEA Notice Over Haze Investigation",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU3JSWDJzR0J0QlJEZHh6cmZ5Yi1KUVFKUm1rTHBYeWg2aGZ4T3ExV3VVbU84TUgwMlktbFRoclVkeW5Gc2daMXlrQ3FMY2RLLVpkaGRLT1JhLWFvcDdwVkpfTGxTMXNsajQ1ak9YbU5JckFzdHJoMjdwY1kxazBrbFRXS2ZTczRoemNnaWJaSnBWTERvLTdSdVFvU1NzV2t3cEN2aDNKdTUwcWE4VGNhei13?oc=5",
+   "time": "2026-12-11T07:41:39+08:00",
+   "summary": ""
+  },
+  {
+   "source": "Awani International",
+   "title": "ASEAN to discuss tackling transboundary haze ahead of summit, Malaysia says",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSGVXWDExT1pQUjM3MDV6TWpDcVNLU04xWVJLUzJjckhtMlRnZ25Vd1JLbWFsTDljYTNBUW5Sd002NzdGTGljbHFtR0RQZDlEQV9kUU9vOTI0ZWJqTmRyWUdkQkk2aHZndUJ1TjN1SHhNRmM2eUVPZzhEbWFWamh6NXFQXzl1cmtLRFVlUHNoZ0E0akFvcmRRNU5pX2lSQUFrdlVFVm1mamZiY3dWWGJIcTdwSFRDMm1f?oc=5",
+   "time": "2026-12-11T07:22:27+08:00",
+   "summary": ""
+  },
+  {
+   "source": "Malay Mail",
+   "title": "Indonesia wildfires scorch 3.5 million hectares in 11 months, fuel haze across region, says satellite monitor",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPTU1kV1lmZ0xjdGNVc09iR1VHT3RMWUxNTGRvMFZ2TEhSYUJEV2RJVlIxdld2YUlyRFVfbTI1VmtqT2c4WFB6OGpHUHJFN2I4WENIUlpObG85bEFvRjBVQ0ZrQlNwVm9nS2xLdGFVVVcyZUZWUzVNd0ZUX3NFVnR0ay1FUV9Zenk3UUEyLTNtaHF0QVBLb0ZJZXhubnBIa3hKaDdqUXJvT2FCRmNnbUgzcmY3b3JpbDNVN3c5X093RHgwOV9nSXRVMUlOV0h1UzV1Zl9EQlJNSWtBZW9vMFIwdlJjbVVTRU9nZk5yXy1rYW9ORUHSAfgBQVVfeXFMTUJhNGJ4ZlZMT2Jhczh5dkdtV1lPd1RiRUx2dGhLbko4Y2R1RTdoaTlXVWVqamhRanRtcnUtbGRpNmRLLTBSU2k5UXB5NlJuOWMxd3Z6S3ZFdElXTTJ4Tzd6cDJ5TXdLbG5RZGlsclBiZFNRUVVRbWRtUVhNLTJmeVdDMFJ6MTlWWVREZHlvbGRhckpQXzNkdThxazhZY3l3UkRXNVNoTGlmX0hLOFBLLWRIRFVpcjhTRVItSV9HMWhyczRDM29faDZVVDFEWW1fOTRva1loUmpDUmF2M0dETWZIT2dtVDZQZl92Q2toeURrbVh6QUZtSGQ?oc=5",
+   "time": "2026-12-11T07:04:14+08:00",
+   "summary": ""
   },
   {
    "source": "The Straits Times",
@@ -546,55 +595,6 @@
    "title": "Haze and rain cut durian harvests, but sellers expect sufficient supplies",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdUlYT0VXVXUybkhIQzQ3LUNwSEJXNk1iMFB6QlhLbTRxcXhKWUlIOEVKbWw4UlFKdDlxblR1bG96ZUVyZUtXdjVtSFh5M1J4RTh1TUZ2VGRXNDk4ZFVFV1JYbDRRWVlHc2hxZFFrdENobjRxdFNyWDNES1lzc2hoQlB5RENLUnpXb2M3WTdaYU91alRHYjRYNzV3NHlCU2VUaTRFTmxlLXN0Z3RqcnV3c0VHc2hFbUk2U1FaYUg0aEs3cnp5M1FmZmJoMlhadw?oc=5",
    "time": "2026-12-10T14:50:46+08:00",
-   "summary": ""
-  },
-  {
-   "source": "The Vibes",
-   "title": "Indonesia wildfires scorch 3.5m hectares, surpassing 2019 record amid regional haze crisis",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMWVOXzNzWE9JSHQ4T2pNLTVjT2RFZ05acVpNMkxoRkFqYUhicG1rRFREX2NJUmdqOW15T0p2azluYkRnTXVBSkM3OVNncEN4QkFnWHV3SENwMTVmM3RaNzFvZkxWX1cwaXFzeFZrTV92cEo4TGp6OXc0RUtrU0Y1QVRlRUotNE5xVWszbUYyUkcyYV9zZ0Z3UVUtckdWSzBScUhRN0kxWUt4RWlHZHFDOGxYRjNsekVaa2hNRGJ5ZFJTU05BTnd2RkVEQlUwWW5oMG9PeU9LX3lZVTA?oc=5",
-   "time": "2026-12-10T14:23:00+08:00",
-   "summary": ""
-  },
-  {
-   "source": "The Straits Times",
-   "title": "‘Haze’ tops Singaporeans’ 2026 Google searches",
-   "url": "https://www.straitstimes.com/singapore/haze-tops-singaporeans-2026-web-searches-google",
-   "time": "2026-12-10T14:00:00+08:00",
-   "summary": ""
-  },
-  {
-   "source": "Borneo Post",
-   "title": "NEA sets Dec 18 deadline for TSH units in haze probe",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTWtodElIS3FWdUxaM3FWNHRMNkdpNkl0LVlYUTRBS0ZGeXpjSmJNQmZtUGVtNEg2SlZaUmlBMHlBUE9WXy1XaVBWZ1Zham5RQTc5UjU0N0xfYnc5ZEs1SlpZWHVqS0tfMDJpM2t6TWpOUWE4TUdTOVQ0UWthVkJTUU1CRkQtRWZxR2FJSE0wR2FDVlloT29KX1Rn?oc=5",
-   "time": "2026-12-10T13:54:04+08:00",
-   "summary": ""
-  },
-  {
-   "source": "AsiaOne.com",
-   "title": "Singapore’s top 2026 Google searches revealed: Haze, FIFA World Cup, Disney Cruise, Digital News",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTkdLSWhLLVN4Wkl2Zmd0TmUxV0ppeU5CdG5YSGZST2lyRS1xUUY0R2hVdmswcGhwNExlRVN5Zm5zNVdyMjg5eXhqcWRYZ05CWmpSSngtUWh3VzZja2MwSFlGRXI4bDZ0clFjYXlITWh2QmtRelE2UlRYWDR4eXpOaFVJVkY3ZGZWREE?oc=5",
-   "time": "2026-12-10T07:30:00+08:00",
-   "summary": ""
-  },
-  {
-   "source": "联合早报",
-   "title": "Google’s Year in Search: ‘Haze’ tops three Singapore lists, including local news",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYUYyN19oX1FpNjVkeDlaVmZMOTBVM1VhSGdVME90R3lOOFJBRWE1MDRremZtbERoajRmMWlfVDNHTWFqdTJOVEp2eXVfNHJwWEtzSzVfeEFnbVJMNFM3cnVuUWpzaXpvbU43QUhLMWZ4eEl6SG5jNG9RNk8zWXhoMzZvLWxJdXF6V3VmWWRWdUVMQTNVcF9XNVh2RHlydWdZMlZwa191aDdEMVpiZmwxUEZZcm01S3M?oc=5",
-   "time": "2026-12-10T07:03:46+08:00",
-   "summary": ""
-  },
-  {
-   "source": "PPC Land",
-   "title": "Haze tops three of Singapore's Google search lists for 2026",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcWIydjRTM3V0d0liZVkxeWxzS2ZzYnZsU0ctZXdNc3hPSEFvRXRYczBpYWNGREotZUsxZVQtVGxEMGViZWlaSFZ1UVY3SGhGTlV5a25nXzBZMEZNUWR6M283ektUdi1yejR4SUJhbVE4ZHcxTDJwbmR1S1hnVW4xaDF3?oc=5",
-   "time": "2026-12-10T03:47:21+08:00",
-   "summary": ""
-  },
-  {
-   "source": "Yahoo Finance Singapore",
-   "title": "PSI X3 Short GR (PSI3S.LS) Seasonal returns chart - Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJYkh6SVJiSVlTQjIxa010M3lQZGQtdUNZRmlNTElmZFRfbXByYUN3dW4yTkRWTzV6LXJKV3lOMjVza256VGZ5SnRiQi1CeDFoVVctMHNOaXBIYUljUTE3cVlsM3F3VUk?oc=5",
-   "time": "2026-12-10T01:34:32+08:00",
    "summary": ""
   }
  ]
