@@ -1,30 +1,20 @@
 {
- "updated": "2026-12-12T11:00:00+08:00",
+ "updated": "2026-12-12T23:00:00+08:00",
  "psi": {
-  "west": 45,
-  "east": 35,
-  "central": 40,
-  "south": 36,
-  "north": 32
+  "west": 41,
+  "east": 33,
+  "central": 38,
+  "south": 34,
+  "north": 29
  },
  "pm25": {
-  "west": 13,
-  "east": 7,
-  "central": 9,
-  "south": 15,
-  "north": 6
+  "west": 7,
+  "east": 6,
+  "central": 12,
+  "south": 9,
+  "north": 7
  },
  "hist": [
-  {
-   "t": "2026-11-25T21:00:00+08:00",
-   "psi": {
-    "west": 28,
-    "east": 39,
-    "central": 42,
-    "south": 32,
-    "north": 51
-   }
-  },
   {
    "t": "2026-11-25T22:00:00+08:00",
    "psi": {
@@ -494,9 +484,19 @@
     "south": 36,
     "north": 32
    }
+  },
+  {
+   "t": "2026-12-12T23:00:00+08:00",
+   "psi": {
+    "west": 41,
+    "east": 33,
+    "central": 38,
+    "south": 34,
+    "north": 29
+   }
   }
  ],
- "newsUpdated": "2026-12-12T11:25:06+08:00",
+ "newsUpdated": "2026-12-13T02:44:41+08:00",
  "news": [
   {
    "source": "CNA",
@@ -507,17 +507,24 @@
    "pinned": true
   },
   {
-   "source": "Yahoo",
-   "title": "Singapore seeks more documents from 10 firms over haze-linked investigations",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVWhrRFBhSTc2UTlTb1dmR0UzNlB2OUNvbmZ0SGQtMm9xV0JpNGJBeHF4UGFQb01zME94Nkg4elJ1cVJWbEdzQi11MEloYi1GRFByeFJmNmFYNm1KUXdESlJxbFN2aHluMS0tVkdkdm9TTl92eS1XTVNRa21vWTZyRkwwNlA2T3c?oc=5",
-   "time": "2026-12-12T09:48:00+08:00",
+   "source": "IQAir",
+   "title": "Air quality and haze in Sukamara",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWktaeUtqeFpDM2F0eHNucHJxREFRbmd2ekJ6LURVQzZJRE5YblpGdXBUd0tiMVp3X3ZKNmxmajVNaE9GWE9Va1hPc0R5M21kZF9ubkZqNGRRbTR6dVdybXFDN3k4aXdqWTNyY25abGRTYkJCZGlYbGdGNTE1bko4cy10TQ?oc=5",
+   "time": "2026-12-13T00:00:21+08:00",
    "summary": ""
   },
   {
-   "source": "IQAir",
-   "title": "Air quality and haze in Sukamara",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UU3dkQkFQOXRxcktTdW1ndHRGWC1RLUJIN1VQSnpjdFBtd3ptSlVfbk83bm80TXM1c29ubkh3TnBpbXZDS0JiUmdURzNiVWoxUlZLc2VxeHdrLXYwMlJUM0cxUkxaQWd6QjljNlFtclVCR1FDcVktUUxHYWNreU0?oc=5",
-   "time": "2026-12-12T08:42:41+08:00",
+   "source": "Inside Climate News",
+   "title": "El Niño Stoked Haze in Southeast Asia. Humans Lit the Match.",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1tVm93aTVJcndBU09YZGhuNXYyQmtiU1hFdVctVXBaR2ZlSkduU0FCZ2lGRHZicVdEQlNNbUE2RVlkbzUzMFlYZ0Jmc2RDckVGeUIwUm1KcG5Zbk1qM0N5VDRRaE9fZEJ4cHMtT0hwX2xlOXVhVGxCWW5sNzI?oc=5",
+   "time": "2026-12-12T18:00:00+08:00",
+   "summary": ""
+  },
+  {
+   "source": "Malay Mail",
+   "title": "Singapore seeks more documents from 10 firms over haze-linked investigations",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWmlLZjRaTlBaUlVDZ2V4bjZ4cloxdlphYVh3TlZyamRLUm5uaW83ZU9ySE9ITmR3WTVoNzdYWnNHMlJ6aHZxUUtnZTFFNmN4MGtibnRLMHpJenNzcXlxaTFheGxQcERaUndocGw4SEU0WlVxOFYwZTh5MmlqUWhhb1V6YnJHV2ZDTnlYV2syd1hMSXQzeERiaGt0WmNPOGYxdXd4eDJnNHl4YXBValo0VlVWeFJuSHctTmg5OW9Xc0N0b2l3NmplTWlEcWdKdTNU0gHWAUFVX3lxTE5fU3ZnS0haU2w1aXJudE5zUDRYODhvbVpPVWVYWTFYRmdxSTBjTWUwS2RhWlFkUDVhdmJQd1g3b0lMTjd3WjJXOE1Ld244dm5abG1SdW9yaFV0UFRkVW1aWG9UdDF1cVpTTGFfbjJhbVI1ZFhhMlhmNWxqY0JwT0NkQVpTVkkxanRYbnJhTnB2OTFEZXh5Vl9OQVB2NjJGcTBGNFR2UDdSNXJrTFgxeGExNWFhbkswS2ZTMG04OVBqVlFhVHdrR2lhV2ZlbWFVaHZ4UF9HMVE?oc=5",
+   "time": "2026-12-12T09:55:53+08:00",
    "summary": ""
   },
   {
@@ -539,6 +546,13 @@
    "title": "‘Haze’ tops Singaporeans’ 2026 web searches",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5scnhveG5DTm9UTS13RG1mMGV5aV9mQVZjWDl1Tjg3eGxuWXhlM2plX29XZTRUaU1xVzl0Vk5raldxWmV6T09mX3lPb0ZmaC1IX3pRdFVmOEwzSVYyUUhBMmVpMnc2TzZxbTNMZE1MMEV2cXFweFRLeUVTVQ?oc=5",
    "time": "2026-12-11T18:40:08+08:00",
+   "summary": ""
+  },
+  {
+   "source": "Magzter",
+   "title": "‘Haze’ tops Singaporeans’ Google searches for 2026 | The Straits Times - newspaper",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUU9oS3BqOHNzVV9FWWlDNFRYTVdpOE9IRXQ3NEdtVTdKLUFOaVJ4d0NtUGE0Ri10WmJ3VHhTeHZnaGJOWkRudnA0cHZyVkNPVVlYR2kxZmpTVklIdjl2X05ETEUyQjR5NjlTUXBhWnFFSWNraWg1eWV4aGpNSExYS0FDYnFibkJZcmFfRWNPMlpWVTR2WFcyNkpidi01a0F5VFNWLWFMN05nclU?oc=5",
+   "time": "2026-12-11T12:07:31+08:00",
    "summary": ""
   },
   {
@@ -581,20 +595,6 @@
    "title": "ASEAN to discuss tackling transboundary haze ahead of summit, Malaysia says",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSGVXWDExT1pQUjM3MDV6TWpDcVNLU04xWVJLUzJjckhtMlRnZ25Vd1JLbWFsTDljYTNBUW5Sd002NzdGTGljbHFtR0RQZDlEQV9kUU9vOTI0ZWJqTmRyWUdkQkk2aHZndUJ1TjN1SHhNRmM2eUVPZzhEbWFWamh6NXFQXzl1cmtLRFVlUHNoZ0E0akFvcmRRNU5pX2lSQUFrdlVFVm1mamZiY3dWWGJIcTdwSFRDMm1f?oc=5",
    "time": "2026-12-11T07:22:27+08:00",
-   "summary": ""
-  },
-  {
-   "source": "Malay Mail",
-   "title": "Indonesia wildfires scorch 3.5 million hectares in 11 months, fuel haze across region, says satellite monitor",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPTU1kV1lmZ0xjdGNVc09iR1VHT3RMWUxNTGRvMFZ2TEhSYUJEV2RJVlIxdld2YUlyRFVfbTI1VmtqT2c4WFB6OGpHUHJFN2I4WENIUlpObG85bEFvRjBVQ0ZrQlNwVm9nS2xLdGFVVVcyZUZWUzVNd0ZUX3NFVnR0ay1FUV9Zenk3UUEyLTNtaHF0QVBLb0ZJZXhubnBIa3hKaDdqUXJvT2FCRmNnbUgzcmY3b3JpbDNVN3c5X093RHgwOV9nSXRVMUlOV0h1UzV1Zl9EQlJNSWtBZW9vMFIwdlJjbVVTRU9nZk5yXy1rYW9ORUHSAfgBQVVfeXFMTUJhNGJ4ZlZMT2Jhczh5dkdtV1lPd1RiRUx2dGhLbko4Y2R1RTdoaTlXVWVqamhRanRtcnUtbGRpNmRLLTBSU2k5UXB5NlJuOWMxd3Z6S3ZFdElXTTJ4Tzd6cDJ5TXdLbG5RZGlsclBiZFNRUVVRbWRtUVhNLTJmeVdDMFJ6MTlWWVREZHlvbGRhckpQXzNkdThxazhZY3l3UkRXNVNoTGlmX0hLOFBLLWRIRFVpcjhTRVItSV9HMWhyczRDM29faDZVVDFEWW1fOTRva1loUmpDUmF2M0dETWZIT2dtVDZQZl92Q2toeURrbVh6QUZtSGQ?oc=5",
-   "time": "2026-12-11T07:04:14+08:00",
-   "summary": ""
-  },
-  {
-   "source": "The Straits Times",
-   "title": "Singapore haze law: Amendments will be made at next Parliament sitting",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mYWNkaDU3aGd6b2tySXJCVFpucXV0TnpPLXRnU2p2RUxqVHI3RVVhNXp4aG1iYktGR2ZObElQTWtvNnhfV1dvOERxeGg3M2VVS1FNU0lPd3lRUDBRX0E?oc=5",
-   "time": "2026-12-11T02:08:40+08:00",
    "summary": ""
   }
  ]
