@@ -1,30 +1,20 @@
 {
- "updated": "2026-12-11T18:00:00+08:00",
+ "updated": "2026-12-12T11:00:00+08:00",
  "psi": {
-  "west": 48,
-  "east": 49,
-  "central": 52,
-  "south": 43,
-  "north": 52
+  "west": 45,
+  "east": 35,
+  "central": 40,
+  "south": 36,
+  "north": 32
  },
  "pm25": {
-  "west": 6,
-  "east": 10,
-  "central": 6,
-  "south": 6,
-  "north": 8
+  "west": 13,
+  "east": 7,
+  "central": 9,
+  "south": 15,
+  "north": 6
  },
  "hist": [
-  {
-   "t": "2026-11-25T20:00:00+08:00",
-   "psi": {
-    "west": 30,
-    "east": 38,
-    "central": 43,
-    "south": 34,
-    "north": 52
-   }
-  },
   {
    "t": "2026-11-25T21:00:00+08:00",
    "psi": {
@@ -494,9 +484,19 @@
     "south": 43,
     "north": 52
    }
+  },
+  {
+   "t": "2026-12-12T11:00:00+08:00",
+   "psi": {
+    "west": 45,
+    "east": 35,
+    "central": 40,
+    "south": 36,
+    "north": 32
+   }
   }
  ],
- "newsUpdated": "2026-12-11T18:16:31+08:00",
+ "newsUpdated": "2026-12-12T11:25:06+08:00",
  "news": [
   {
    "source": "CNA",
@@ -505,6 +505,41 @@
    "time": "",
    "summary": "Added by the page owner. Open the article for CNA's full report.",
    "pinned": true
+  },
+  {
+   "source": "Yahoo",
+   "title": "Singapore seeks more documents from 10 firms over haze-linked investigations",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVWhrRFBhSTc2UTlTb1dmR0UzNlB2OUNvbmZ0SGQtMm9xV0JpNGJBeHF4UGFQb01zME94Nkg4elJ1cVJWbEdzQi11MEloYi1GRFByeFJmNmFYNm1KUXdESlJxbFN2aHluMS0tVkdkdm9TTl92eS1XTVNRa21vWTZyRkwwNlA2T3c?oc=5",
+   "time": "2026-12-12T09:48:00+08:00",
+   "summary": ""
+  },
+  {
+   "source": "IQAir",
+   "title": "Air quality and haze in Sukamara",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UU3dkQkFQOXRxcktTdW1ndHRGWC1RLUJIN1VQSnpjdFBtd3ptSlVfbk83bm80TXM1c29ubkh3TnBpbXZDS0JiUmdURzNiVWoxUlZLc2VxeHdrLXYwMlJUM0cxUkxaQWd6QjljNlFtclVCR1FDcVktUUxHYWNreU0?oc=5",
+   "time": "2026-12-12T08:42:41+08:00",
+   "summary": ""
+  },
+  {
+   "source": "The Straits Times",
+   "title": "NEA issues fresh notices to 10 Singapore-based companies under haze law",
+   "url": "https://www.straitstimes.com/singapore/environment/nea-issues-fresh-notices-to-10-singapore-based-companies-under-haze-law",
+   "time": "2026-12-11T21:25:00+08:00",
+   "summary": ""
+  },
+  {
+   "source": "Arab News",
+   "title": "In Indonesia, youth-led ‘haze shelters’ offer relief during severe toxic smog crisis",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUFZLRFpJd3BrUS1fV0NCZHEtbmhXTnNXdEdvcGY3blV2STBRQkdJR2dVcXM0ZzhwTVhPZmsxSXFnNFFTRXdXRzU1YjN5OG41WWo3YTBCZ1NlQTRRVHUxTHRJbHVPbHFzSGhTZHR6aWIybnNMSEV6cGd5UldHZ0w2MGVLNHozdnVHbzVSMVBfQkdEMW85cGZvY0xYZjQzdkgwMk9IWFNCcG5wdExSTExrajAyaFJXVE1RbjF1Rg?oc=5",
+   "time": "2026-12-11T19:26:40+08:00",
+   "summary": ""
+  },
+  {
+   "source": "Borneo Bulletin",
+   "title": "‘Haze’ tops Singaporeans’ 2026 web searches",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5scnhveG5DTm9UTS13RG1mMGV5aV9mQVZjWDl1Tjg3eGxuWXhlM2plX29XZTRUaU1xVzl0Vk5raldxWmV6T09mX3lPb0ZmaC1IX3pRdFVmOEwzSVYyUUhBMmVpMnc2TzZxbTNMZE1MMEV2cXFweFRLeUVTVQ?oc=5",
+   "time": "2026-12-11T18:40:08+08:00",
+   "summary": ""
   },
   {
    "source": "The Straits Times",
@@ -560,41 +595,6 @@
    "title": "Singapore haze law: Amendments will be made at next Parliament sitting",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mYWNkaDU3aGd6b2tySXJCVFpucXV0TnpPLXRnU2p2RUxqVHI3RVVhNXp4aG1iYktGR2ZObElQTWtvNnhfV1dvOERxeGg3M2VVS1FNU0lPd3lRUDBRX0E?oc=5",
    "time": "2026-12-11T02:08:40+08:00",
-   "summary": ""
-  },
-  {
-   "source": "CNA",
-   "title": "Palm oil producers Bumitama Agri, Golden Agri say NEA is probing them over possible haze-related offences",
-   "url": "https://www.channelnewsasia.com/singapore/nea-haze-offence-bumitama-agri-golden-agri-6706001",
-   "time": "2026-12-10T22:10:21+08:00",
-   "summary": ""
-  },
-  {
-   "source": "Latest news from Azerbaijan",
-   "title": "Haze ranks among Singapore’s most searched topics in Google’s 2026 review",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcjNPdktXcVpUekIyNVpSTnI0MjBaX3FtUjR0NEx1Zno2OC1yQXZ3NXNlZm9RY2pwMGdxVVd6dGRuSk9VYk5nVWxrQjRyUEx5N0FsdWRhaF9hSFNnVVNtd2hWU21mN01rLVN5a2FtVy1UU2FfR0pkTnB5bXNyc3M1MkxuQS1fS1lOT0ktNmxWR05raUIwdU1V?oc=5",
-   "time": "2026-12-10T22:03:47+08:00",
-   "summary": ""
-  },
-  {
-   "source": "联合早报",
-   "title": "NEA investigating whether Bumitama Agri breached haze laws",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeU5LNlc0Zjl4aGhVNHdtMU0zZXBHUkRGNkxCQ1Fma1RDLUJ4MWdpNnpXWXE5WXBYUUk5cUd1dk1YcEdVTHMyR3lSQUxuZHVxN2UtaFB4N0RJQjRRME9XQlg3bFh0YVlnbzlzYU9WSE1vczB4Y2Q0TTg0c0xjcktCMG1WVVF5YkdqUlY2SXMwSDV1TFBrbFhEX3BaUDk5UlItUTloZUZ2SW0?oc=5",
-   "time": "2026-12-10T22:00:06+08:00",
-   "summary": ""
-  },
-  {
-   "source": "The Straits Times",
-   "title": "NEA investigating Bumitama Agri for possible haze-related offences",
-   "url": "https://www.straitstimes.com/singapore/nea-investigating-bumitama-agri-for-possible-haze-related-offences",
-   "time": "2026-12-10T20:31:00+08:00",
-   "summary": ""
-  },
-  {
-   "source": "联合早报",
-   "title": "Haze and rain cut durian harvests, but sellers expect sufficient supplies",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdUlYT0VXVXUybkhIQzQ3LUNwSEJXNk1iMFB6QlhLbTRxcXhKWUlIOEVKbWw4UlFKdDlxblR1bG96ZUVyZUtXdjVtSFh5M1J4RTh1TUZ2VGRXNDk4ZFVFV1JYbDRRWVlHc2hxZFFrdENobjRxdFNyWDNES1lzc2hoQlB5RENLUnpXb2M3WTdaYU91alRHYjRYNzV3NHlCU2VUaTRFTmxlLXN0Z3RqcnV3c0VHc2hFbUk2U1FaYUg0aEs3cnp5M1FmZmJoMlhadw?oc=5",
-   "time": "2026-12-10T14:50:46+08:00",
    "summary": ""
   }
  ]
