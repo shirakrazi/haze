@@ -1,30 +1,20 @@
 {
- "updated": "2026-12-13T15:00:00+08:00",
+ "updated": "2026-12-14T07:00:00+08:00",
  "psi": {
-  "west": 40,
-  "east": 37,
-  "central": 39,
-  "south": 32,
-  "north": 32
+  "west": 43,
+  "east": 34,
+  "central": 37,
+  "south": 28,
+  "north": 31
  },
  "pm25": {
-  "west": 6,
-  "east": 3,
-  "central": 6,
-  "south": 8,
-  "north": 4
+  "west": 12,
+  "east": 5,
+  "central": 9,
+  "south": 7,
+  "north": 8
  },
  "hist": [
-  {
-   "t": "2026-11-25T23:00:00+08:00",
-   "psi": {
-    "west": 26,
-    "east": 39,
-    "central": 42,
-    "south": 30,
-    "north": 49
-   }
-  },
   {
    "t": "2026-11-26T01:00:00+08:00",
    "psi": {
@@ -494,9 +484,19 @@
     "south": 32,
     "north": 32
    }
+  },
+  {
+   "t": "2026-12-14T07:00:00+08:00",
+   "psi": {
+    "west": 43,
+    "east": 34,
+    "central": 37,
+    "south": 28,
+    "north": 31
+   }
   }
  ],
- "newsUpdated": "2026-12-13T15:45:07+08:00",
+ "newsUpdated": "2026-12-14T07:09:59+08:00",
  "news": [
   {
    "source": "CNA",
@@ -507,6 +507,34 @@
    "pinned": true
   },
   {
+   "source": "TipRanks",
+   "title": "First Resources Receives Further Notice in Haze Pollution Investigation",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdmdaTTB1c1E2bnd6RE51ajVoTUl5TGt2NkZVY2d2WV96dnpkWlN0a3Jkd2tKa0pVQzRfaHhTMkl5MWpaWFZfQ2RWTjB0SWlsZ1RUWW5taGxWdC14Y0ViS0VUYm1FNVdVb0ZWSnd3ZUtpb2M1bGgtVlh0a0s2Z1ltLWhDS3Q0dWdtTzV6a0NRdloxTmdlbldXLVRfZzhLaDlXMnFZQllsZDJlZWZma21rTk9uQ3pnRWQ4a0xmdXNrVFo?oc=5",
+   "time": "2026-12-13T22:14:09+08:00",
+   "summary": ""
+  },
+  {
+   "source": "Wisevoter",
+   "title": "Asia's Data Center Boom Faces Heat, Haze and Drought Risks as El Niño Looms",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZSkRNUWk3OWZId2k4b2JScmYxZEoxSEhQNzE5RDBnU0pXV2pJRTVQdjU2R1lEM1B5ZG54d2pOUkh1RHpBSncxRlo0eDZqTG9Gc09XWHJvcG14TGQwbHJJYi0zMS1CMVN4bTYwVjRMa2t5QWJPcWphSHk5TWFCa3c?oc=5",
+   "time": "2026-12-13T19:10:00+08:00",
+   "summary": ""
+  },
+  {
+   "source": "联合早报",
+   "title": "Wilmar must submit outstanding haze probe documents to NEA; thought assessor would pass them on",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQ2VCNDF5a1lJZEhvdGp5WDlfY3drUm82Vl9aWm42TTEyTXpDSkxxRFV3NXQtNk9WOUZTLW9sMUNqTWN2NjVSUXdVeTcxZjVzNnU2TG5wLWNsbzZiWG1RcVBwdWhJWFJIZG1hcnpmMzR0N1U5N1JyNFIwQ1VlMk5DQVNucG1uelp2ZFdlR25JUjM1bTNzVzdGRllBamNXdDg2cGhHRWhPQWlBNVFpUVFnU20wNlZjcTN0SE9VbUVRLXpXa0YtZXVZSktNdGNiMlBN?oc=5",
+   "time": "2026-12-13T18:04:38+08:00",
+   "summary": ""
+  },
+  {
+   "source": "TipRanks",
+   "title": "Wilmar Responds to NEA Follow-Up Request for Haze Investigation Documents",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRlBpSkUzNThpMFJyd2E3ZExjcGxLTzFVRnhsUVFDZkM5dW8zckhUSGoxbkNmVzJ0ZlBkUEpLcnJtYXFfMS03VWJndXYtOUR3eXNtbTI3TzNqODNrd01XVWF2N0RtUEd1VmhwSnAwbHRucmJ0WFZOTTdGRFgzZ1lnbm02NkphdDByQmF3YmZXNlRYQm5aM0daWUJabkFCNFV4emJiX0JrZ2NWd2NuVGlJWFRzLXNZc0lXQ0hIb1JNb2ZUV2s?oc=5",
+   "time": "2026-12-13T17:52:22+08:00",
+   "summary": ""
+  },
+  {
    "source": "Loopliner",
    "title": "Rain, Haze and Ramadan Set Kuala Lumpur's Clubbing Calendar",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaDJ3QllOVV94OXE3Unk3VUVZVW9xQXRaT3VwMFBxSC0yTDZoMjJSa3I0Z1M3YUY3ajB3Vy1VQl9jTXJuY0h4NUhzNm5EOGJ1T2VLVXM2T1lITjZTQWZaYkZic1RQM1RxRUxhOUstM3o4UDFTVDBsVWhYaUJ1THBIUnUwN3d3QQ?oc=5",
@@ -514,10 +542,24 @@
    "summary": ""
   },
   {
+   "source": "The Straits Times",
+   "title": "Bangkok calls for two days of working from home as air quality remains unhealthy",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTGNrUlFIZXI1cWh2SDdaTHBidHVod2ZVR0VBd2otempCa1htZ3lYdklzMXdVUGhuNm9QLXV2VGhGVW9EQ0tOMjd0dmxSbnFlS19LakxSTlVqbnBrbHFvQVJBRklBYXZZYmpfemgtUWhhV0tHRjJ6ZkZSZmM1Mmg1Q1hxcFhQUjFRYWdBTnJvMjJwTkFLOHBFSTQyMGk3SUNlTjBxb3h2dHFELVlyV3BtNUhGOEhYU2NEbGg3QUdyNA?oc=5",
+   "time": "2026-12-13T11:58:00+08:00",
+   "summary": ""
+  },
+  {
    "source": "IQAir",
    "title": "Air quality and haze in Sukamara",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SN3NiTk5ibmp4cGxQOTBmZTN1QXV0c0pmOEJVNENuLUgySW9NbC1oanRrb1h3YVo3RzJYZzl3bWZZTEdfNXkwYTlLRnAxWnRfNWVwRGxmd2RoclE0QXlWVUxTXzRNVS1iTVc5TWRLS25qTG9WeG1QcFJCZVR6VFE?oc=5",
    "time": "2026-12-13T09:54:08+08:00",
+   "summary": ""
+  },
+  {
+   "source": "DW.com",
+   "title": "Indonesia forest fires spew smoggy haze over Malaysia, Singapore",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMHZxRE83OENLbVlCM093SFF3Q1ZMRjNfNzNjc0NTOXVieWhZQ3NKX2lsd1ZBOUNPRzlOVjlyeXM4bURiYXdKOEIybzRpbkRnNVdzcW5GYWpIcjBST1Axc3lYUC02OTJLSlFPN3h2Ujc5VUJKd0dfTGFEaXRndU5qc1ZjaXFFaDJlWHBmN3ZVYy1oMVl2emE4SDRoZmo?oc=5",
+   "time": "2026-12-13T09:01:39+08:00",
    "summary": ""
   },
   {
@@ -535,38 +577,17 @@
    "summary": ""
   },
   {
+   "source": "https://www.tabla.com.sg/",
+   "title": "NEA Issues Fresh Notices to 10 Singapore-Based Companies Under Haze Law",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaUdibzFwSkRScy1hekpUNVRLN0RtUVl3ajduYnZKTEFnMHluWXlIbzdlVVl5Q3d0Y0xLdXpLSmt5MTVSN184Nk1oeHJCXzlzdVUwV21hWlFYS3QwZzBhLXZaOExiYVhiNUNVOV9KRWtLWld1WDJEVmdtQWFvaDVVSTZob004RXNWelNRSk14a19XNVFydjdYRzJtV2Jxek44d1g0Y1hTa0tzWUY0?oc=5",
+   "time": "2026-12-12T11:34:41+08:00",
+   "summary": ""
+  },
+  {
    "source": "Malay Mail",
    "title": "Singapore seeks more documents from 10 firms over haze-linked investigations",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWmlLZjRaTlBaUlVDZ2V4bjZ4cloxdlphYVh3TlZyamRLUm5uaW83ZU9ySE9ITmR3WTVoNzdYWnNHMlJ6aHZxUUtnZTFFNmN4MGtibnRLMHpJenNzcXlxaTFheGxQcERaUndocGw4SEU0WlVxOFYwZTh5MmlqUWhhb1V6YnJHV2ZDTnlYV2syd1hMSXQzeERiaGt0WmNPOGYxdXd4eDJnNHl4YXBValo0VlVWeFJuSHctTmg5OW9Xc0N0b2l3NmplTWlEcWdKdTNU0gHWAUFVX3lxTE5fU3ZnS0haU2w1aXJudE5zUDRYODhvbVpPVWVYWTFYRmdxSTBjTWUwS2RhWlFkUDVhdmJQd1g3b0lMTjd3WjJXOE1Ld244dm5abG1SdW9yaFV0UFRkVW1aWG9UdDF1cVpTTGFfbjJhbVI1ZFhhMlhmNWxqY0JwT0NkQVpTVkkxanRYbnJhTnB2OTFEZXh5Vl9OQVB2NjJGcTBGNFR2UDdSNXJrTFgxeGExNWFhbkswS2ZTMG04OVBqVlFhVHdrR2lhV2ZlbWFVaHZ4UF9HMVE?oc=5",
    "time": "2026-12-12T09:55:53+08:00",
-   "summary": ""
-  },
-  {
-   "source": "The Straits Times",
-   "title": "NEA issues fresh notices to 10 Singapore-based companies under haze law",
-   "url": "https://www.straitstimes.com/singapore/environment/nea-issues-fresh-notices-to-10-singapore-based-companies-under-haze-law",
-   "time": "2026-12-11T21:25:00+08:00",
-   "summary": ""
-  },
-  {
-   "source": "Arab News",
-   "title": "In Indonesia, youth-led ‘haze shelters’ offer relief during severe toxic smog crisis",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUFZLRFpJd3BrUS1fV0NCZHEtbmhXTnNXdEdvcGY3blV2STBRQkdJR2dVcXM0ZzhwTVhPZmsxSXFnNFFTRXdXRzU1YjN5OG41WWo3YTBCZ1NlQTRRVHUxTHRJbHVPbHFzSGhTZHR6aWIybnNMSEV6cGd5UldHZ0w2MGVLNHozdnVHbzVSMVBfQkdEMW85cGZvY0xYZjQzdkgwMk9IWFNCcG5wdExSTExrajAyaFJXVE1RbjF1Rg?oc=5",
-   "time": "2026-12-11T19:26:40+08:00",
-   "summary": ""
-  },
-  {
-   "source": "Borneo Bulletin",
-   "title": "‘Haze’ tops Singaporeans’ 2026 web searches",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5scnhveG5DTm9UTS13RG1mMGV5aV9mQVZjWDl1Tjg3eGxuWXhlM2plX29XZTRUaU1xVzl0Vk5raldxWmV6T09mX3lPb0ZmaC1IX3pRdFVmOEwzSVYyUUhBMmVpMnc2TzZxbTNMZE1MMEV2cXFweFRLeUVTVQ?oc=5",
-   "time": "2026-12-11T18:40:08+08:00",
-   "summary": ""
-  },
-  {
-   "source": "Thai PBS World",
-   "title": "PCD maps out measures to tackle forest fires, haze and PM2.5",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBLYUg4Zlk3cERMZXB4N1Nva2dsMmR4UHNKbW9kUS1pWklodTl6bmwwVVlPVUdGTzBBZXZvclZNVE9qR3ZCUWlyUHhCb3ZJaFlaSGJNbm5DSHA?oc=5",
-   "time": "2026-12-11T18:02:48+08:00",
    "summary": ""
   }
  ]
