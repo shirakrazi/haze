@@ -1,30 +1,20 @@
 {
- "updated": "2026-12-14T07:00:00+08:00",
+ "updated": "2026-12-14T18:00:00+08:00",
  "psi": {
-  "west": 43,
-  "east": 34,
-  "central": 37,
-  "south": 28,
-  "north": 31
+  "west": 40,
+  "east": 37,
+  "central": 38,
+  "south": 29,
+  "north": 32
  },
  "pm25": {
-  "west": 12,
-  "east": 5,
-  "central": 9,
-  "south": 7,
-  "north": 8
+  "west": 6,
+  "east": 2,
+  "central": 8,
+  "south": 6,
+  "north": 5
  },
  "hist": [
-  {
-   "t": "2026-11-26T01:00:00+08:00",
-   "psi": {
-    "west": 27,
-    "east": 41,
-    "central": 43,
-    "south": 30,
-    "north": 51
-   }
-  },
   {
    "t": "2026-11-26T02:00:00+08:00",
    "psi": {
@@ -494,9 +484,19 @@
     "south": 28,
     "north": 31
    }
+  },
+  {
+   "t": "2026-12-14T18:00:00+08:00",
+   "psi": {
+    "west": 40,
+    "east": 37,
+    "central": 38,
+    "south": 29,
+    "north": 32
+   }
   }
  ],
- "newsUpdated": "2026-12-14T07:09:59+08:00",
+ "newsUpdated": "2026-12-14T18:44:00+08:00",
  "news": [
   {
    "source": "CNA",
@@ -505,6 +505,34 @@
    "time": "",
    "summary": "Added by the page owner. Open the article for CNA's full report.",
    "pinned": true
+  },
+  {
+   "source": "Kompas.com",
+   "title": "The Career of Manotar Tampubolon, Former PSI Candidate Who Reported Allegations of a Fake Degree Against Constitutional Judge",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbjZEcG5oemhpZzlPVGVOU2xqNThZTjVTaTJOam5rM0VfZnhleVM1ODdxMkxzaFlPOVNEMnpfVG1aQnI2V0NpWVY3T2pJdzBTcVdNOGMtZl9PNmItenNkamhxUWFfRVVTRVVPTE5mbFp2ZnRMRXJSZXhHRmd1ZXVhUGVkZFJYXzBNbThvSHlfUFJhYzN6RXBJeHEtS1A0b050aFMwQkdFQUdyN2JJWmJ3QzBqcWE1VW85aURjN05xYzdlaWF0QlhTNngxWGhxX3FDclRmVw?oc=5",
+   "time": "2026-12-14T13:17:10+08:00",
+   "summary": ""
+  },
+  {
+   "source": "Kompas.com",
+   "title": "Former PSI Candidate Reports Alleged Fake Degree of Constitutional Judge Arsul Sani to MKMK",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ0tZYXBiWDFWekVaRnhrWV9CRk1rRE1NdlpnWUxSYWZ3d3NFWFkzNjJNalFBWUxQbE1HRERmZFZaT3FmaVhFeUdVRW1sazV3cFZZMnJlR1IxSzNCdUlXOHRmbEs2OU00U2ZtTVVKTTlzYWI0b28zbERPbWpEcmlCMkdLSk9pVHExcVZNTkNSbDkxcGhsQ3dVUkN6WG5MaHJlaUp4UFRnczlnQUh4M2J4X2Y3bUhVeVVYMWVHSDRRcXZYaEE?oc=5",
+   "time": "2026-12-14T12:42:08+08:00",
+   "summary": ""
+  },
+  {
+   "source": "联合早报",
+   "title": "Three firms ordered to submit documents for NEA haze probe; Wilmar shares rise over 2%",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMXhVV0xncy00Tl9za0tLTG1sN1BTOGs2T3BYN0p4QnRMODlJVVNQVXFuWjdYUzk3WG5uZXotelZyVGlzOFlXTXZLdEloUWdzNEoxUGxSaENQVzdxRTlWX2VtYlZhaTZoV3c3aEFzWFpHb0hYYkdRMzhCZElGaEt6SENDaHRFRmdyQTRSTXdzUHk3amt0X1JkWU9Kcktzd08zM3FydFVVZExFOWp4Y19fNEJmaTJRNEczQVZYdkFVLVFXUQ?oc=5",
+   "time": "2026-12-14T11:27:26+08:00",
+   "summary": ""
+  },
+  {
+   "source": "www.marketscreener.com",
+   "title": "Wilmar International to Submit Outstanding Documents to Singapore's NEA in Haze Probe",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxON2R0bHJ0WjUyRDM5TGFHV2YtTk96cEJwVjJfeE54a2dMQW9YMEdlN0kyNWs0NDlvaG4zbVN0OWdvZ3RZZEJfRHY1RFdtTExtNkZ3Y05aTG4ySjlGTGlnejd3LVZ0ZVFDdGNFeFhIOXBxRVp3dHgxZnBFZVZyRW9hTmI3c19TMnBLY2FLZHpnX3dZUXl4RlcyYUpxWWNzcGVMNFlFSVhIdTdoQ3JIMTVMNkxDbjNTUUoxanJadEdCdnF0UEQzYl9KekNiQnM1RXV2dE9uag?oc=5",
+   "time": "2026-12-14T10:54:14+08:00",
+   "summary": ""
   },
   {
    "source": "TipRanks",
@@ -560,34 +588,6 @@
    "title": "Indonesia forest fires spew smoggy haze over Malaysia, Singapore",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMHZxRE83OENLbVlCM093SFF3Q1ZMRjNfNzNjc0NTOXVieWhZQ3NKX2lsd1ZBOUNPRzlOVjlyeXM4bURiYXdKOEIybzRpbkRnNVdzcW5GYWpIcjBST1Axc3lYUC02OTJLSlFPN3h2Ujc5VUJKd0dfTGFEaXRndU5qc1ZjaXFFaDJlWHBmN3ZVYy1oMVl2emE4SDRoZmo?oc=5",
    "time": "2026-12-13T09:01:39+08:00",
-   "summary": ""
-  },
-  {
-   "source": "UMY",
-   "title": "Professor UMY Proposed Solution to ASEAN Haze Dispute",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1UYWlGcXBlU2U4QUJlbk5yME9zMmN5a0M1azJ1cHhheVMwSWhLWjVvNExFU1BLVzQyRkZtcWJLalFpX0xFa0JBT2xBRlBNbUM4REhQb0duMHc1RXQ3TkpwbDl3?oc=5",
-   "time": "2026-12-12T18:44:00+08:00",
-   "summary": ""
-  },
-  {
-   "source": "Inside Climate News",
-   "title": "El Niño Stoked Haze in Southeast Asia. Humans Lit the Match.",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1tVm93aTVJcndBU09YZGhuNXYyQmtiU1hFdVctVXBaR2ZlSkduU0FCZ2lGRHZicVdEQlNNbUE2RVlkbzUzMFlYZ0Jmc2RDckVGeUIwUm1KcG5Zbk1qM0N5VDRRaE9fZEJ4cHMtT0hwX2xlOXVhVGxCWW5sNzI?oc=5",
-   "time": "2026-12-12T18:00:00+08:00",
-   "summary": ""
-  },
-  {
-   "source": "https://www.tabla.com.sg/",
-   "title": "NEA Issues Fresh Notices to 10 Singapore-Based Companies Under Haze Law",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaUdibzFwSkRScy1hekpUNVRLN0RtUVl3ajduYnZKTEFnMHluWXlIbzdlVVl5Q3d0Y0xLdXpLSmt5MTVSN184Nk1oeHJCXzlzdVUwV21hWlFYS3QwZzBhLXZaOExiYVhiNUNVOV9KRWtLWld1WDJEVmdtQWFvaDVVSTZob004RXNWelNRSk14a19XNVFydjdYRzJtV2Jxek44d1g0Y1hTa0tzWUY0?oc=5",
-   "time": "2026-12-12T11:34:41+08:00",
-   "summary": ""
-  },
-  {
-   "source": "Malay Mail",
-   "title": "Singapore seeks more documents from 10 firms over haze-linked investigations",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWmlLZjRaTlBaUlVDZ2V4bjZ4cloxdlphYVh3TlZyamRLUm5uaW83ZU9ySE9ITmR3WTVoNzdYWnNHMlJ6aHZxUUtnZTFFNmN4MGtibnRLMHpJenNzcXlxaTFheGxQcERaUndocGw4SEU0WlVxOFYwZTh5MmlqUWhhb1V6YnJHV2ZDTnlYV2syd1hMSXQzeERiaGt0WmNPOGYxdXd4eDJnNHl4YXBValo0VlVWeFJuSHctTmg5OW9Xc0N0b2l3NmplTWlEcWdKdTNU0gHWAUFVX3lxTE5fU3ZnS0haU2w1aXJudE5zUDRYODhvbVpPVWVYWTFYRmdxSTBjTWUwS2RhWlFkUDVhdmJQd1g3b0lMTjd3WjJXOE1Ld244dm5abG1SdW9yaFV0UFRkVW1aWG9UdDF1cVpTTGFfbjJhbVI1ZFhhMlhmNWxqY0JwT0NkQVpTVkkxanRYbnJhTnB2OTFEZXh5Vl9OQVB2NjJGcTBGNFR2UDdSNXJrTFgxeGExNWFhbkswS2ZTMG04OVBqVlFhVHdrR2lhV2ZlbWFVaHZ4UF9HMVE?oc=5",
-   "time": "2026-12-12T09:55:53+08:00",
    "summary": ""
   }
  ]
