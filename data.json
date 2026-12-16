@@ -1,30 +1,20 @@
 {
- "updated": "2026-12-16T11:00:00+08:00",
+ "updated": "2026-12-16T22:00:00+08:00",
  "psi": {
-  "west": 38,
-  "east": 34,
-  "central": 41,
-  "south": 33,
-  "north": 30
+  "west": 31,
+  "east": 37,
+  "central": 37,
+  "south": 34,
+  "north": 33
  },
  "pm25": {
-  "west": 14,
-  "east": 5,
-  "central": 10,
-  "south": 13,
-  "north": 4
+  "west": 8,
+  "east": 12,
+  "central": 9,
+  "south": 11,
+  "north": 8
  },
  "hist": [
-  {
-   "t": "2026-11-26T04:00:00+08:00",
-   "psi": {
-    "west": 28,
-    "east": 42,
-    "central": 41,
-    "south": 29,
-    "north": 52
-   }
-  },
   {
    "t": "2026-11-26T05:00:00+08:00",
    "psi": {
@@ -494,9 +484,19 @@
     "south": 33,
     "north": 30
    }
+  },
+  {
+   "t": "2026-12-16T22:00:00+08:00",
+   "psi": {
+    "west": 31,
+    "east": 37,
+    "central": 37,
+    "south": 34,
+    "north": 33
+   }
   }
  ],
- "newsUpdated": "2026-12-16T11:29:03+08:00",
+ "newsUpdated": "2026-12-16T22:43:41+08:00",
  "news": [
   {
    "source": "CNA",
@@ -505,6 +505,20 @@
    "time": "",
    "summary": "Added by the page owner. Open the article for CNA's full report.",
    "pinned": true
+  },
+  {
+   "source": "The Edge Malaysia",
+   "title": "Transboundary haze and the inconvenient elephant in the room",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE90UWVHRjlVMjA4TDZTVm1obkEwRDlYWVZBVmhlV0tvVDJ2VmJVT3ZQTHVpMmFnMGtHbkFEWW5ZOEk3WHlRZXZ6WFBseHhaeEhp?oc=5",
+   "time": "2026-12-16T19:37:56+08:00",
+   "summary": ""
+  },
+  {
+   "source": "Singapore Business Review",
+   "title": "Haze rules force real-time manpower changes in Singapore",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMW9pRnduRTN4WjZJTmMtRi1nMXN2cmwwTHc4czRlLXBVUW5MR2J4SUFZQmpvdk1xUEFtZXlpeTNZdDhkMGozMnNVTmkyajVNV0lVY3ZlelFiZFFMc1FjX0hyMG1ScmxfTzBrNVVwWW1KTlhzZDByRWV5a3haN2dobzNkQl8zSlB6X3c?oc=5",
+   "time": "2026-12-16T16:35:11+08:00",
+   "summary": ""
   },
   {
    "source": "Copernicus Atmosphere",
@@ -532,27 +546,6 @@
    "title": "12 days over 101 PSI: Singapore’s longest stretch of unhealthy air quality since 2015 haze",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1V0w5RG5xbjMxMEYzam5sR1FaZ3cwaGNQamNqQTlBTnR1U1puSHR5blpKVUQzSFE2SWR5bkwyWFh3ZW9YZ3FuT2pIUGFET0ZGNWdQTHk0RDVpdlNnWFE?oc=5",
    "time": "2026-12-15T02:24:48+08:00",
-   "summary": ""
-  },
-  {
-   "source": "Greenpeace",
-   "title": "A victory for the people: a historic Supreme Court ruling holding companies accountable for chronic haze",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQaVNjNHEwb3FSTDZzUlJmQUY4UHJVXzZZUjA2bllQbFBuRzBtYXRFLVRoZ09vdVd0Zk8waXoxUEM2Ym5hQ0Z3LUxpVi1CRm5YdmJQQmU3TDkzV3FqdGtaOGs2OVZTTFJxMDZ5cEx2NTRjemQyNWxOMXRxWTJnRWM5WDFiSlJQbzU0blotS29SQ3o3V25Gb3BCN0duS2toUTVlU2RKWlRmbk5sbmszc05sbVd1aDcwdmU1YlFlWTVBX212VEZSalRDUnhGeDlUQUtHc0tCbUpSdGlUSG5hdjd6U3dNdmw2X0lxekVsS2hR?oc=5",
-   "time": "2026-12-14T14:32:05+08:00",
-   "summary": ""
-  },
-  {
-   "source": "Kompas.com",
-   "title": "The Career of Manotar Tampubolon, Former PSI Candidate Who Reported Allegations of a Fake Degree Against Constitutional Judge",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbjZEcG5oemhpZzlPVGVOU2xqNThZTjVTaTJOam5rM0VfZnhleVM1ODdxMkxzaFlPOVNEMnpfVG1aQnI2V0NpWVY3T2pJdzBTcVdNOGMtZl9PNmItenNkamhxUWFfRVVTRVVPTE5mbFp2ZnRMRXJSZXhHRmd1ZXVhUGVkZFJYXzBNbThvSHlfUFJhYzN6RXBJeHEtS1A0b050aFMwQkdFQUdyN2JJWmJ3QzBqcWE1VW85aURjN05xYzdlaWF0QlhTNngxWGhxX3FDclRmVw?oc=5",
-   "time": "2026-12-14T13:17:10+08:00",
-   "summary": ""
-  },
-  {
-   "source": "Kompas.com",
-   "title": "Former PSI Candidate Reports Alleged Fake Degree of Constitutional Judge Arsul Sani to MKMK",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ0tZYXBiWDFWekVaRnhrWV9CRk1rRE1NdlpnWUxSYWZ3d3NFWFkzNjJNalFBWUxQbE1HRERmZFZaT3FmaVhFeUdVRW1sazV3cFZZMnJlR1IxSzNCdUlXOHRmbEs2OU00U2ZtTVVKTTlzYWI0b28zbERPbWpEcmlCMkdLSk9pVHExcVZNTkNSbDkxcGhsQ3dVUkN6WG5MaHJlaUp4UFRnczlnQUh4M2J4X2Y3bUhVeVVYMWVHSDRRcXZYaEE?oc=5",
-   "time": "2026-12-14T12:42:08+08:00",
    "summary": ""
   }
  ]
