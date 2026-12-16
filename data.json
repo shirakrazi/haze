@@ -1,30 +1,20 @@
 {
- "updated": "2026-12-15T15:00:00+08:00",
+ "updated": "2026-12-16T11:00:00+08:00",
  "psi": {
   "west": 38,
-  "east": 37,
-  "central": 42,
-  "south": 34,
+  "east": 34,
+  "central": 41,
+  "south": 33,
   "north": 30
  },
  "pm25": {
-  "west": 6,
+  "west": 14,
   "east": 5,
-  "central": 8,
-  "south": 5,
-  "north": 7
+  "central": 10,
+  "south": 13,
+  "north": 4
  },
  "hist": [
-  {
-   "t": "2026-11-26T03:00:00+08:00",
-   "psi": {
-    "west": 28,
-    "east": 42,
-    "central": 42,
-    "south": 30,
-    "north": 52
-   }
-  },
   {
    "t": "2026-11-26T04:00:00+08:00",
    "psi": {
@@ -494,9 +484,19 @@
     "south": 34,
     "north": 30
    }
+  },
+  {
+   "t": "2026-12-16T11:00:00+08:00",
+   "psi": {
+    "west": 38,
+    "east": 34,
+    "central": 41,
+    "south": 33,
+    "north": 30
+   }
   }
  ],
- "newsUpdated": "2026-12-15T15:58:15+08:00",
+ "newsUpdated": "2026-12-16T11:29:03+08:00",
  "news": [
   {
    "source": "CNA",
@@ -505,6 +505,41 @@
    "time": "",
    "summary": "Added by the page owner. Open the article for CNA's full report.",
    "pinned": true
+  },
+  {
+   "source": "Copernicus Atmosphere",
+   "title": "Global wildfires in 2026: From Patagonia’s January fires to Southeast Asia’s El Niño haze",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOemNZM3ZOcnJnVGRZcWdTSE9BVXBiTk9DZ1RRbl9YT1owT0R2dXpUUlVSZUdvYUkyUFFVOVp0NWE2Z2x3U2JIb1FObmJoSThYWUlyVHh2TEExVFJkYlR4cXIzbEZpbVBDeVY3ZEdZOThXbElHcXJTN3pHUXRVcHFlcmVfVUkzdzlicHBsR1ZMdnQ4OUhzWk94SUpvRUFmQmpTcXduUEF2SXV2Sncz?oc=5",
+   "time": "2026-12-16T11:04:25+08:00",
+   "summary": ""
+  },
+  {
+   "source": "TipRanks",
+   "title": "Singapore NEA Issues Further Notices in Haze-Pollution Investigation",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdnJOU091ZVEwSzhIOE80d1BYMjhzT1B6NDhodWRPcHpwZW1mS0pWRF9HSndiejdjMXNSSk43Uy1yOG1UUlFsc2JGcXdTMGsyeXRlamhzcTJoOVVNSFhFTGFnZ3AyZlhhYldSRkRtRW1FcXBYSjdTRDZGTXo0MnRnYUxqMmg3X05wTTNySnBZcTVFVHVuLTN0Z0lsazVUNzZFcnU3MElQV3ZsbWdVMkNfd3lHYkRyTHlsalNjTw?oc=5",
+   "time": "2026-12-15T06:54:38+08:00",
+   "summary": ""
+  },
+  {
+   "source": "New Age BD",
+   "title": "Singapore puts seven Indonesian firms on notice over toxic haze",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9kQXdmcngwUFhQQ3hYWnV6UE1PZTNwNVRKZXY3YlJQX3VmbVk0SWY5Wkt0blR2M19FNEowVVVxZ1laMVE5WDFQVTNuWmtsOW1qZFNVYzdCVXVaVVNfVGxEb0RNbkpxQWFsc2lDUndKMTk5MEJ6Unhz?oc=5",
+   "time": "2026-12-15T03:48:00+08:00",
+   "summary": ""
+  },
+  {
+   "source": "The Straits Times",
+   "title": "12 days over 101 PSI: Singapore’s longest stretch of unhealthy air quality since 2015 haze",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1V0w5RG5xbjMxMEYzam5sR1FaZ3cwaGNQamNqQTlBTnR1U1puSHR5blpKVUQzSFE2SWR5bkwyWFh3ZW9YZ3FuT2pIUGFET0ZGNWdQTHk0RDVpdlNnWFE?oc=5",
+   "time": "2026-12-15T02:24:48+08:00",
+   "summary": ""
+  },
+  {
+   "source": "Greenpeace",
+   "title": "A victory for the people: a historic Supreme Court ruling holding companies accountable for chronic haze",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQaVNjNHEwb3FSTDZzUlJmQUY4UHJVXzZZUjA2bllQbFBuRzBtYXRFLVRoZ09vdVd0Zk8waXoxUEM2Ym5hQ0Z3LUxpVi1CRm5YdmJQQmU3TDkzV3FqdGtaOGs2OVZTTFJxMDZ5cEx2NTRjemQyNWxOMXRxWTJnRWM5WDFiSlJQbzU0blotS29SQ3o3V25Gb3BCN0duS2toUTVlU2RKWlRmbk5sbmszc05sbVd1aDcwdmU1YlFlWTVBX212VEZSalRDUnhGeDlUQUtHc0tCbUpSdGlUSG5hdjd6U3dNdmw2X0lxekVsS2hR?oc=5",
+   "time": "2026-12-14T14:32:05+08:00",
+   "summary": ""
   },
   {
    "source": "Kompas.com",
@@ -518,48 +553,6 @@
    "title": "Former PSI Candidate Reports Alleged Fake Degree of Constitutional Judge Arsul Sani to MKMK",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ0tZYXBiWDFWekVaRnhrWV9CRk1rRE1NdlpnWUxSYWZ3d3NFWFkzNjJNalFBWUxQbE1HRERmZFZaT3FmaVhFeUdVRW1sazV3cFZZMnJlR1IxSzNCdUlXOHRmbEs2OU00U2ZtTVVKTTlzYWI0b28zbERPbWpEcmlCMkdLSk9pVHExcVZNTkNSbDkxcGhsQ3dVUkN6WG5MaHJlaUp4UFRnczlnQUh4M2J4X2Y3bUhVeVVYMWVHSDRRcXZYaEE?oc=5",
    "time": "2026-12-14T12:42:08+08:00",
-   "summary": ""
-  },
-  {
-   "source": "联合早报",
-   "title": "Three firms ordered to submit documents for NEA haze probe; Wilmar shares rise over 2%",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMXhVV0xncy00Tl9za0tLTG1sN1BTOGs2T3BYN0p4QnRMODlJVVNQVXFuWjdYUzk3WG5uZXotelZyVGlzOFlXTXZLdEloUWdzNEoxUGxSaENQVzdxRTlWX2VtYlZhaTZoV3c3aEFzWFpHb0hYYkdRMzhCZElGaEt6SENDaHRFRmdyQTRSTXdzUHk3amt0X1JkWU9Kcktzd08zM3FydFVVZExFOWp4Y19fNEJmaTJRNEczQVZYdkFVLVFXUQ?oc=5",
-   "time": "2026-12-14T11:27:26+08:00",
-   "summary": ""
-  },
-  {
-   "source": "www.marketscreener.com",
-   "title": "Wilmar International to Submit Outstanding Documents to Singapore's NEA in Haze Probe",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxON2R0bHJ0WjUyRDM5TGFHV2YtTk96cEJwVjJfeE54a2dMQW9YMEdlN0kyNWs0NDlvaG4zbVN0OWdvZ3RZZEJfRHY1RFdtTExtNkZ3Y05aTG4ySjlGTGlnejd3LVZ0ZVFDdGNFeFhIOXBxRVp3dHgxZnBFZVZyRW9hTmI3c19TMnBLY2FLZHpnX3dZUXl4RlcyYUpxWWNzcGVMNFlFSVhIdTdoQ3JIMTVMNkxDbjNTUUoxanJadEdCdnF0UEQzYl9KekNiQnM1RXV2dE9uag?oc=5",
-   "time": "2026-12-14T10:54:14+08:00",
-   "summary": ""
-  },
-  {
-   "source": "TipRanks",
-   "title": "First Resources Receives Further Notice in Haze Pollution Investigation",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdmdaTTB1c1E2bnd6RE51ajVoTUl5TGt2NkZVY2d2WV96dnpkWlN0a3Jkd2tKa0pVQzRfaHhTMkl5MWpaWFZfQ2RWTjB0SWlsZ1RUWW5taGxWdC14Y0ViS0VUYm1FNVdVb0ZWSnd3ZUtpb2M1bGgtVlh0a0s2Z1ltLWhDS3Q0dWdtTzV6a0NRdloxTmdlbldXLVRfZzhLaDlXMnFZQllsZDJlZWZma21rTk9uQ3pnRWQ4a0xmdXNrVFo?oc=5",
-   "time": "2026-12-13T22:14:09+08:00",
-   "summary": ""
-  },
-  {
-   "source": "Wisevoter",
-   "title": "Asia's Data Center Boom Faces Heat, Haze and Drought Risks as El Niño Looms",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZSkRNUWk3OWZId2k4b2JScmYxZEoxSEhQNzE5RDBnU0pXV2pJRTVQdjU2R1lEM1B5ZG54d2pOUkh1RHpBSncxRlo0eDZqTG9Gc09XWHJvcG14TGQwbHJJYi0zMS1CMVN4bTYwVjRMa2t5QWJPcWphSHk5TWFCa3c?oc=5",
-   "time": "2026-12-13T19:10:00+08:00",
-   "summary": ""
-  },
-  {
-   "source": "联合早报",
-   "title": "Wilmar must submit outstanding haze probe documents to NEA; thought assessor would pass them on",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQ2VCNDF5a1lJZEhvdGp5WDlfY3drUm82Vl9aWm42TTEyTXpDSkxxRFV3NXQtNk9WOUZTLW9sMUNqTWN2NjVSUXdVeTcxZjVzNnU2TG5wLWNsbzZiWG1RcVBwdWhJWFJIZG1hcnpmMzR0N1U5N1JyNFIwQ1VlMk5DQVNucG1uelp2ZFdlR25JUjM1bTNzVzdGRllBamNXdDg2cGhHRWhPQWlBNVFpUVFnU20wNlZjcTN0SE9VbUVRLXpXa0YtZXVZSktNdGNiMlBN?oc=5",
-   "time": "2026-12-13T18:04:38+08:00",
-   "summary": ""
-  },
-  {
-   "source": "TipRanks",
-   "title": "Wilmar Responds to NEA Follow-Up Request for Haze Investigation Documents",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRlBpSkUzNThpMFJyd2E3ZExjcGxLTzFVRnhsUVFDZkM5dW8zckhUSGoxbkNmVzJ0ZlBkUEpLcnJtYXFfMS03VWJndXYtOUR3eXNtbTI3TzNqODNrd01XVWF2N0RtUEd1VmhwSnAwbHRucmJ0WFZOTTdGRFgzZ1lnbm02NkphdDByQmF3YmZXNlRYQm5aM0daWUJabkFCNFV4emJiX0JrZ2NWd2NuVGlJWFRzLXNZc0lXQ0hIb1JNb2ZUV2s?oc=5",
-   "time": "2026-12-13T17:52:22+08:00",
    "summary": ""
   }
  ]
