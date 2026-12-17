@@ -1,30 +1,20 @@
 {
- "updated": "2026-12-17T10:00:00+08:00",
+ "updated": "2026-12-17T16:00:00+08:00",
  "psi": {
-  "west": 25,
-  "east": 32,
-  "central": 30,
-  "south": 30,
-  "north": 31
+  "west": 24,
+  "east": 34,
+  "central": 28,
+  "south": 28,
+  "north": 32
  },
  "pm25": {
-  "west": 7,
-  "east": 11,
-  "central": 8,
-  "south": 6,
-  "north": 11
+  "west": 5,
+  "east": 6,
+  "central": 3,
+  "south": 5,
+  "north": 5
  },
  "hist": [
-  {
-   "t": "2026-11-26T07:00:00+08:00",
-   "psi": {
-    "west": 29,
-    "east": 42,
-    "central": 36,
-    "south": 27,
-    "north": 48
-   }
-  },
   {
    "t": "2026-11-26T09:00:00+08:00",
    "psi": {
@@ -494,9 +484,19 @@
     "south": 30,
     "north": 31
    }
+  },
+  {
+   "t": "2026-12-17T16:00:00+08:00",
+   "psi": {
+    "west": 24,
+    "east": 34,
+    "central": 28,
+    "south": 28,
+    "north": 32
+   }
   }
  ],
- "newsUpdated": "2026-12-17T10:39:52+08:00",
+ "newsUpdated": "2026-12-17T16:53:51+08:00",
  "news": [
   {
    "source": "CNA",
@@ -505,6 +505,27 @@
    "time": "",
    "summary": "Added by the page owner. Open the article for CNA's full report.",
    "pinned": true
+  },
+  {
+   "source": "Malay Mail",
+   "title": "Sabah landfill blaze that blanketed Kota Kinabalu in haze finally under control after nearly 20 hours",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOLXpSSk1DWXRsVnBKaUVsdlkyU0p4MUxISXNTNXdpX1M4TW1TX2h0clZCVjloZFBUbERfQVhsc0lqRmpHTERwdlEzVzhHMTlidXFUaHJkUTZDTUdBU1pZS3JsZ3lvZy1UbTlieThCWFlWZVJlUGpkeTlkV29oZDFFcFhTZ0dOOVFYOG5aV0hleHZsdDFJeFVuWWp2NkxkQ0djNHQ4LTlRdEtsVTF4eHZrVS1jV1RLNm0xVXgxU3BBNUpVS2tOczlwWHRIcFk5RWFCejhxdWxBekdiNy1iS2wwX2lyODJiLWJIRk93akZOTErSAfYBQVVfeXFMUGNyQzBnNS1RNUprVWZNY0xVYkczUTRGRXZrOGcxaWx6T0lmRlhwbHJkbllSTE5mRXZuMjVrQzVVdUpnTFZpRHlLQ0owbWxWay01RTlhNF9lNGlrbmgtQjZNMDJ2M2k5bEhvUE5Xa1NPc0JHaExUcnpfdE5feEZEZnhYc1F2Z3YtR05MbkR4cDhKVUUyWE5PZUl4bEpOUVV2Q3JPNmIxVUJHNExKdTU0MFhIRzNYUldHY3dpZ0R3b3pXSC1zak1PUXBrUjBydGhIelJDZ1ZyUXFSU0RJdGduekhSd1c2RjJRQ3ZqenQ3bU5wbVl4NllR?oc=5",
+   "time": "2026-12-17T16:04:05+08:00",
+   "summary": ""
+  },
+  {
+   "source": "Malay Mail",
+   "title": "Sabah landfill blaze sends thick haze across Kota Kinabalu, Tuaran and Penampang",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPblFGeVpSUmFyczZuNGRUVTdSbEpMOWtNNW1FTUl3cldidVg2Slp4UVdwTXVQREFSTlhJZzBFaG05T3BfMTByLWN5UFM2R1BhZWRrek9WM0NzQnpzVHljQnpQcVl4ekZkZzJXLVg1eWsxdTMycVp3aG5rMGNxcDFuZ0pOX1RqTzVjS1lOYzl3WnhqamdjWUg1alZHcFBmWXBjYnMtTXNJZW1RT1VsRlowWXdwNHV0bXpjM3EyMks0bUlsandiOFZNaklNWjZBMVZaRkU00gHYAUFVX3lxTE1weHE1LU9FdVNOZFN4RGpnSFlKTzJHNF94Sng1enVvQnpnRTIwX3BDUWdWNVRkSFZRNExVN2ZlcWx6Ynl3N3VWNXN0V0p0a3RYUV9xcUdxUkZWMWlDNmZlZ21sbDNINDVOdG92VWZYMEl5TGp6SXV5dnRCU1lxcloyRXhsdU9XT19pTWtaRUxEc0Y2ZENMLTZYcEx5SE5qNDBneE5KUVpxWUdoUG15VmZMTzRORk00MmtFUHdLeTJYUXV2dkdOenV0cDVqT2R4bWVmMF8zMWxCUg?oc=5",
+   "time": "2026-12-17T14:01:41+08:00",
+   "summary": ""
+  },
+  {
+   "source": "Singapore Business Review",
+   "title": "NEA orders Wilmar, First Resources, Kencana to hand over haze documents",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeUxFQklsZXNBWG1QRlFKczM5TlU3RWFuNDkxdXJDRmVTZk9UTUNMSzNBWWdDUkJfOEwwMGJfMzhhX01teUJ2QTFKN0tuR1dNUVV0TWppeHFtNVpUYnI3YURSNmJHM1R6TEtMbEdUd282MjBnaWJhN09Fd2FnUV9pd0xKRDdkYk1yTWN0azkycDdZT0tx?oc=5",
+   "time": "2026-12-17T10:00:00+08:00",
+   "summary": ""
   },
   {
    "source": "Nasdaq",
