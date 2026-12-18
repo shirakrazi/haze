@@ -1,30 +1,20 @@
 {
- "updated": "2026-12-18T23:00:00+08:00",
+ "updated": "2026-12-19T04:00:00+08:00",
  "psi": {
-  "west": 42,
+  "west": 41,
   "east": 28,
-  "central": 38,
-  "south": 26,
-  "north": 24
+  "central": 36,
+  "south": 30,
+  "north": 25
  },
  "pm25": {
-  "west": 13,
-  "east": 5,
-  "central": 10,
-  "south": 6,
-  "north": 3
+  "west": 3,
+  "east": 4,
+  "central": 5,
+  "south": 8,
+  "north": 8
  },
  "hist": [
-  {
-   "t": "2026-11-28T10:00:00+08:00",
-   "psi": {
-    "west": 39,
-    "east": 46,
-    "central": 38,
-    "south": 41,
-    "north": 36
-   }
-  },
   {
    "t": "2026-11-28T18:00:00+08:00",
    "psi": {
@@ -494,9 +484,19 @@
     "south": 26,
     "north": 24
    }
+  },
+  {
+   "t": "2026-12-19T04:00:00+08:00",
+   "psi": {
+    "west": 41,
+    "east": 28,
+    "central": 36,
+    "south": 30,
+    "north": 25
+   }
   }
  ],
- "newsUpdated": "2026-12-18T23:37:05+08:00",
+ "newsUpdated": "2026-12-19T04:05:01+08:00",
  "news": [
   {
    "source": "CNA",
@@ -505,6 +505,13 @@
    "time": "",
    "summary": "Added by the page owner. Open the article for CNA's full report.",
    "pinned": true
+  },
+  {
+   "source": "The Straits Times",
+   "title": "Singapore to strengthen transboundary haze law",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE11d0JxNlR0Z1RIM19BOGpEUWZ3RU12WkF2b3JLUGJ6YzNuTHJqWjI1OGVWOVFsTFV5NktmRjNHNWVGcjBWM25aNVNWbk1ycVJvYllESTFROENIWW5qblE?oc=5",
+   "time": "2026-12-19T00:53:50+08:00",
+   "summary": ""
   },
   {
    "source": "ILCA Sailing",
@@ -588,13 +595,6 @@
    "title": "NEA orders Wilmar, First Resources, Kencana to hand over haze documents",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeUxFQklsZXNBWG1QRlFKczM5TlU3RWFuNDkxdXJDRmVTZk9UTUNMSzNBWWdDUkJfOEwwMGJfMzhhX01teUJ2QTFKN0tuR1dNUVV0TWppeHFtNVpUYnI3YURSNmJHM1R6TEtMbEdUd282MjBnaWJhN09Fd2FnUV9pd0xKRDdkYk1yTWN0azkycDdZT0tx?oc=5",
    "time": "2026-12-17T10:00:00+08:00",
-   "summary": ""
-  },
-  {
-   "source": "Nasdaq",
-   "title": "Wednesday's ETF Movers: PSI, SILJ",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5XSGE5aTBsdFkyaG9EbDlvR1Rfb2pPcFFKbHpxU1pub0xOTFJEWWVWcUJDZGVPZEFTZzVWc25kaEZzekx6T2RWQ0NpTU54TmE2TnR6VG94MXdvdUwtNWtIYVN3d0ZQbkpyaGN0YjVROA?oc=5",
-   "time": "2026-12-17T02:59:00+08:00",
    "summary": ""
   }
  ]
