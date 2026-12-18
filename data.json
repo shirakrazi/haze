@@ -1,30 +1,20 @@
 {
- "updated": "2026-12-18T16:00:00+08:00",
+ "updated": "2026-12-18T23:00:00+08:00",
  "psi": {
-  "west": 32,
+  "west": 42,
   "east": 28,
-  "central": 36,
-  "south": 25,
-  "north": 25
+  "central": 38,
+  "south": 26,
+  "north": 24
  },
  "pm25": {
-  "west": 12,
-  "east": 7,
-  "central": 11,
-  "south": 4,
-  "north": 5
+  "west": 13,
+  "east": 5,
+  "central": 10,
+  "south": 6,
+  "north": 3
  },
  "hist": [
-  {
-   "t": "2026-11-28T03:00:00+08:00",
-   "psi": {
-    "west": 40,
-    "east": 48,
-    "central": 41,
-    "south": 45,
-    "north": 35
-   }
-  },
   {
    "t": "2026-11-28T10:00:00+08:00",
    "psi": {
@@ -494,9 +484,19 @@
     "south": 25,
     "north": 25
    }
+  },
+  {
+   "t": "2026-12-18T23:00:00+08:00",
+   "psi": {
+    "west": 42,
+    "east": 28,
+    "central": 38,
+    "south": 26,
+    "north": 24
+   }
   }
  ],
- "newsUpdated": "2026-12-18T16:49:21+08:00",
+ "newsUpdated": "2026-12-18T23:37:05+08:00",
  "news": [
   {
    "source": "CNA",
@@ -505,6 +505,27 @@
    "time": "",
    "summary": "Added by the page owner. Open the article for CNA's full report.",
    "pinned": true
+  },
+  {
+   "source": "ILCA Sailing",
+   "title": "Heat, haze, light winds and strong currents test sailors at the 6th ILCA Asian & Open Championships",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZHhRb2FnWWxLc1JBUHlZZFpTWlc0emhGVTB1UlJ2WC1RdWx3OGhCaXBoZ09kM1VWXzNUelRkcHpHTzV4MVVYem0wbW9BWXctUFhIM2lRdENFOG90eUJtTTdVRW9kbF9VT3BHSDAybExvTnRvLUNiT19HUjVYdDB4TU1oWXRvX0RZX1dtYk1lck5maHpNRHdTM2pqcG0xWUFZNWx0TUpXUmxDc0tvSFRJMnR5VnZnWG9KNTVRUQ?oc=5",
+   "time": "2026-12-18T20:17:58+08:00",
+   "summary": ""
+  },
+  {
+   "source": "www.marketscreener.com",
+   "title": "Wilmar International Submits Outstanding Documents to Singapore Regulator in Haze Law Issue",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUTZxTFBsMm1PNXpCcEJScGxUQzdDX1FVLXF2LWpzTUVuWlNMSUxlZEcwLU0zUlhMV2d2UHp6dWVXejZFTzZFTnZsVVRoUzkyeWZpUVd6MnVxeXo2VHRpZUplYVg4YkpCSzdydkFwbXZiRDl1LURHMEN0dTk2Wk5VOWhGLW45RGthTmdBMWppZzFMZzVPdVBfVy15a2dkNlY4OGU2YWtDLUdKUVNJQVNxUHFzWmtVR0J0bHhSeXZqdV8wUzQxc3ZFTkQ0VlBCWnpnTG9LVGtDeWphTkxj?oc=5",
+   "time": "2026-12-18T19:13:15+08:00",
+   "summary": ""
+  },
+  {
+   "source": "Thai PBS World",
+   "title": "PM orders governors to prepare for haze, forest fires and PM2.5 pollution",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBrZmNnRnF6WXZwQUVmemVkQkxVN0Z3cThzMHBFRUZENDIyWUpNWExFczVCQWtyNmpBdkpBWHhkM2s1ZktUQ2ZNcWJZbnYwZWlneExtazNNN20?oc=5",
+   "time": "2026-12-18T16:05:35+08:00",
+   "summary": ""
   },
   {
    "source": "Mongabay",
@@ -574,13 +595,6 @@
    "title": "Wednesday's ETF Movers: PSI, SILJ",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5XSGE5aTBsdFkyaG9EbDlvR1Rfb2pPcFFKbHpxU1pub0xOTFJEWWVWcUJDZGVPZEFTZzVWc25kaEZzekx6T2RWQ0NpTU54TmE2TnR6VG94MXdvdUwtNWtIYVN3d0ZQbkpyaGN0YjVROA?oc=5",
    "time": "2026-12-17T02:59:00+08:00",
-   "summary": ""
-  },
-  {
-   "source": "The Edge Malaysia",
-   "title": "Transboundary haze and the inconvenient elephant in the room",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE90UWVHRjlVMjA4TDZTVm1obkEwRDlYWVZBVmhlV0tvVDJ2VmJVT3ZQTHVpMmFnMGtHbkFEWW5ZOEk3WHlRZXZ6WFBseHhaeEhp?oc=5",
-   "time": "2026-12-16T19:37:56+08:00",
    "summary": ""
   }
  ]
