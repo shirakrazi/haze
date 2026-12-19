@@ -1,30 +1,20 @@
 {
- "updated": "2026-12-19T10:00:00+08:00",
+ "updated": "2026-12-19T16:00:00+08:00",
  "psi": {
-  "west": 39,
-  "east": 28,
-  "central": 33,
+  "west": 38,
+  "east": 29,
+  "central": 29,
   "south": 30,
-  "north": 27
+  "north": 26
  },
  "pm25": {
-  "west": 9,
-  "east": 10,
-  "central": 13,
-  "south": 10,
-  "north": 14
+  "west": 3,
+  "east": 7,
+  "central": 5,
+  "south": 5,
+  "north": 4
  },
  "hist": [
-  {
-   "t": "2026-11-29T07:00:00+08:00",
-   "psi": {
-    "west": 32,
-    "east": 39,
-    "central": 45,
-    "south": 35,
-    "north": 41
-   }
-  },
   {
    "t": "2026-11-29T13:00:00+08:00",
    "psi": {
@@ -494,9 +484,19 @@
     "south": 30,
     "north": 27
    }
+  },
+  {
+   "t": "2026-12-19T16:00:00+08:00",
+   "psi": {
+    "west": 38,
+    "east": 29,
+    "central": 29,
+    "south": 30,
+    "north": 26
+   }
   }
  ],
- "newsUpdated": "2026-12-19T10:41:13+08:00",
+ "newsUpdated": "2026-12-19T16:37:19+08:00",
  "news": [
   {
    "source": "CNA",
@@ -505,6 +505,20 @@
    "time": "",
    "summary": "Added by the page owner. Open the article for CNA's full report.",
    "pinned": true
+  },
+  {
+   "source": "DANAMIC",
+   "title": "Haze, World Cup, and Pursuit of Jade: What Singapore Googled in 2026",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOV2RiYjBXZGlJSTBsMmxidmhrTW9Rb3VIcE5XcjlKRUFXMzU5Yk83TDVWUmk4V1JUaW5Qbm1pUVduZVNfZ2doMnliV3ZmRWJjOGNoZG5XVTczZk9LMVNyUEV4SU02cm00R0VBRVpMdjlGdUdhd2UyLXJnLUgtaDZkSGIyOFVHZ0dLQzBFQ3gyb0NBX183Y1BVMnFyZnhpUQ?oc=5",
+   "time": "2026-12-19T14:03:23+08:00",
+   "summary": ""
+  },
+  {
+   "source": "Daily Express Malaysia",
+   "title": "Haze alert for holiday visitors to Kota Kinabalu",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcVk3S2xHYnlDQlp3U0dMN2JObnpGZTdyVkNGTDdDUHZoVXhtQVBQa3kzckpoUTlSOEVTRWF5WklEbGFDRmdESmpCdXNwY1Nsb0JsTDJLOE5UemxuRFo0OUtWbnBsc1lHUTV5c25DaHphRVhZSk1UUnFxUjRwVkNoTzRfbE1DRDdrVzRLZGxRbjdXbTJTSHprQw?oc=5",
+   "time": "2026-12-19T13:50:50+08:00",
+   "summary": ""
   },
   {
    "source": "The Straits Times",
@@ -581,20 +595,6 @@
    "title": "First Resources stock faces new NEA deadline in haze probe",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYWx5clVvN04yU0pOVjRQSXBDREZ1Y2pkQjlPbmpRcWtQdVVvWS1seDJaRWN1TzJ3TWVkNzNKOTlnNE9wSGttNFkzbXg5MGphbXFqeFlXSmlrb19QMWdYc1c2UHo1Z05EcUs1SlIxVEdPaFB3cm9GV2JmTl9Bamg5YUJtaW1CaUswUWtaT0VnSTlEamd4LWNXdW82REdnamVNUVQ5X21aNy04NGxjdFRDRTdfQlRWSEZZ?oc=5",
    "time": "2026-12-18T08:48:12+08:00",
-   "summary": ""
-  },
-  {
-   "source": "The Sun Malaysia",
-   "title": "Senators to raise haze, internet stability, KWAP losses in Dewan Negara today",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1oZFVpNGg0REVibGRkemwxQUh2MzExUnRiRnZmVFZpTjh1Q01od2pnNVZfa3VSQy15Z1VsdXlDUzZCcGJRdkI0ZFdFUkFoNEhYZGYtbGlVS01kMlkxUzRLWTBPenNQU0tLSUhzNmw1aTZGREhxR00xVkNTMmM?oc=5",
-   "time": "2026-12-17T21:05:29+08:00",
-   "summary": ""
-  },
-  {
-   "source": "Malay Mail",
-   "title": "Sabah landfill blaze that blanketed Kota Kinabalu in haze finally under control after nearly 20 hours",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOLXpSSk1DWXRsVnBKaUVsdlkyU0p4MUxISXNTNXdpX1M4TW1TX2h0clZCVjloZFBUbERfQVhsc0lqRmpHTERwdlEzVzhHMTlidXFUaHJkUTZDTUdBU1pZS3JsZ3lvZy1UbTlieThCWFlWZVJlUGpkeTlkV29oZDFFcFhTZ0dOOVFYOG5aV0hleHZsdDFJeFVuWWp2NkxkQ0djNHQ4LTlRdEtsVTF4eHZrVS1jV1RLNm0xVXgxU3BBNUpVS2tOczlwWHRIcFk5RWFCejhxdWxBekdiNy1iS2wwX2lyODJiLWJIRk93akZOTErSAfYBQVVfeXFMUGNyQzBnNS1RNUprVWZNY0xVYkczUTRGRXZrOGcxaWx6T0lmRlhwbHJkbllSTE5mRXZuMjVrQzVVdUpnTFZpRHlLQ0owbWxWay01RTlhNF9lNGlrbmgtQjZNMDJ2M2k5bEhvUE5Xa1NPc0JHaExUcnpfdE5feEZEZnhYc1F2Z3YtR05MbkR4cDhKVUUyWE5PZUl4bEpOUVV2Q3JPNmIxVUJHNExKdTU0MFhIRzNYUldHY3dpZ0R3b3pXSC1zak1PUXBrUjBydGhIelJDZ1ZyUXFSU0RJdGduekhSd1c2RjJRQ3ZqenQ3bU5wbVl4NllR?oc=5",
-   "time": "2026-12-17T16:06:49+08:00",
    "summary": ""
   }
  ]
