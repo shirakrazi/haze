@@ -1,30 +1,20 @@
 {
- "updated": "2026-12-20T13:00:00+08:00",
+ "updated": "2026-12-20T18:00:00+08:00",
  "psi": {
-  "west": 25,
-  "east": 24,
-  "central": 23,
-  "south": 29,
-  "north": 24
+  "west": 23,
+  "east": 21,
+  "central": 24,
+  "south": 27,
+  "north": 23
  },
  "pm25": {
-  "west": 3,
-  "east": 3,
+  "west": 4,
+  "east": 5,
   "central": 3,
-  "south": 6,
-  "north": 4
+  "south": 4,
+  "north": 2
  },
  "hist": [
-  {
-   "t": "2026-12-01T12:00:00+08:00",
-   "psi": {
-    "west": 51,
-    "east": 41,
-    "central": 47,
-    "south": 37,
-    "north": 41
-   }
-  },
   {
    "t": "2026-12-02T06:00:00+08:00",
    "psi": {
@@ -494,9 +484,19 @@
     "south": 29,
     "north": 24
    }
+  },
+  {
+   "t": "2026-12-20T18:00:00+08:00",
+   "psi": {
+    "west": 23,
+    "east": 21,
+    "central": 24,
+    "south": 27,
+    "north": 23
+   }
   }
  ],
- "newsUpdated": "2026-12-20T13:29:24+08:00",
+ "newsUpdated": "2026-12-20T19:00:26+08:00",
  "news": [
   {
    "source": "CNA",
@@ -505,6 +505,20 @@
    "time": "",
    "summary": "Added by the page owner. Open the article for CNA's full report.",
    "pinned": true
+  },
+  {
+   "source": "NST Online",
+   "title": "The cost of inaction: Why Malaysia must lead Asean's fight against haze",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb0J2bWVtV2NwQmJOSTJQVzBjRmFLeGFUOGJKUlQ3U09oTEJVa1BSQmhidEVXelV0d1ViM0RaQTRfN2tqSGJHbGVYdVBkVVNZdmlfUnJJWExMRE9EX0JTLWNCRGc1MDh2dDRNa0s5emRrQjFNZE1JWHptSW9DaW5FMi0tMXhsZ0VtSERiUm04YkRGY3FvLUZEWldEN2V2X3ZPREhvbkpJYlRFY1Eza3B6RUsyTWJwRHhJ0gG-AUFVX3lxTE0yaHFSTFFwS2NOVXNWYmVNVTN2SGlLSUVSVkVKdWFtS21GQktjbDlPZllGNUNEMmd0Slk0eEpEQnhxNkY2YWNNQjdsdXVpOWFkNng0NkFtSTZITjBJcGJpTzRraXZPLS1uX05zd0pua0pUUmVvLXd5c1pzU1pfSFJ1ckVicEVpaWszcmlEbGZCMGl4aVpDZDVEdlBLU0JMZVZBQlpzTXF3c2hUbTc4OFE5Ujd1LTU3VUg2VU5zVlE?oc=5",
+   "time": "2026-12-20T17:45:38+08:00",
+   "summary": ""
+  },
+  {
+   "source": "Thai PBS World",
+   "title": "Advanced technology to support the battle against wildfires, haze and PM2.5 pollution",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE11N0pZVFdWaHVhOFVtbkEwSUp5UW4xSVN0OGtkQi1LNUFSZkJlRlc2WnBaNElQbnJPNHl2WHRySWQ2a3NPWUVLd1NsRzRCMUlyTHRxSUdoTmRUeGxUdEhjcQ?oc=5",
+   "time": "2026-12-20T12:31:30+08:00",
+   "summary": ""
   },
   {
    "source": "Thailand Business News",
@@ -535,6 +549,13 @@
    "summary": ""
   },
   {
+   "source": "Daily Express Malaysia",
+   "title": "Lingering landfill smoke keeps parts of KK hazy",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZlFhU0xiZHNDRnNhS0xZamhIanN0bU9qRjJiTTNBSUt1N0J0SEIxV0Q2MC1QTkdJb3p2NE84RUc4TjIta1RmUWFpM3RzREdOdExlZ05qTWExbU14bnF4Q20wS2JrTUI1UzRSOWdvYzFwbTlOd1FRS3JRRUVva01hT1VTblhDYWFfQTYyMGlEdXpyYnlMS2p5UWY0LWhaS1kxUElTc2lxbzZ2R3JWUXBLd1lwSDB3T2hCS3FCMDBBZjF4OXhmZHpDRQ?oc=5",
+   "time": "2026-12-19T12:46:01+08:00",
+   "summary": ""
+  },
+  {
    "source": "The Straits Times",
    "title": "Singapore to strengthen transboundary haze law",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE11d0JxNlR0Z1RIM19BOGpEUWZ3RU12WkF2b3JLUGJ6YzNuTHJqWjI1OGVWOVFsTFV5NktmRjNHNWVGcjBWM25aNVNWbk1ycVJvYllESTFROENIWW5qblE?oc=5",
@@ -560,34 +581,6 @@
    "title": "Wilmar International Submits Outstanding Documents to Singapore Regulator in Haze Law Issue",
    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUTZxTFBsMm1PNXpCcEJScGxUQzdDX1FVLXF2LWpzTUVuWlNMSUxlZEcwLU0zUlhMV2d2UHp6dWVXejZFTzZFTnZsVVRoUzkyeWZpUVd6MnVxeXo2VHRpZUplYVg4YkpCSzdydkFwbXZiRDl1LURHMEN0dTk2Wk5VOWhGLW45RGthTmdBMWppZzFMZzVPdVBfVy15a2dkNlY4OGU2YWtDLUdKUVNJQVNxUHFzWmtVR0J0bHhSeXZqdV8wUzQxc3ZFTkQ0VlBCWnpnTG9LVGtDeWphTkxj?oc=5",
    "time": "2026-12-18T19:13:15+08:00",
-   "summary": ""
-  },
-  {
-   "source": "The Straits Times",
-   "title": "NEA issues notices to 3 more companies in Indonesia over fires contributing to haze",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QRTlXdFpnNjFCWFpNaFJ6WEdwMXJ3SEdTY05mdF9HS0d2SEdhcXdZYXkycTBaQ1JGQm56a05KVlRRaXZTR1BGYmZ2cHdGOFZZYmZlOFhxNURUNC1rNWc?oc=5",
-   "time": "2026-12-18T18:22:42+08:00",
-   "summary": ""
-  },
-  {
-   "source": "Thai PBS World",
-   "title": "PM orders governors to prepare for haze, forest fires and PM2.5 pollution",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBrZmNnRnF6WXZwQUVmemVkQkxVN0Z3cThzMHBFRUZENDIyWUpNWExFczVCQWtyNmpBdkpBWHhkM2s1ZktUQ2ZNcWJZbnYwZWlneExtazNNN20?oc=5",
-   "time": "2026-12-18T16:05:35+08:00",
-   "summary": ""
-  },
-  {
-   "source": "Mena FN",
-   "title": "Singapore Navigates Haze, Energy Security Challenges In 2026 Ahead Of ASEAN Helm",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTWYzWG5OZHRxM2hiSEZTTHctQmc5S2pJOUh2UUFvWXAyV0NUTEl2STNXREtmZVE1RVVWb05VTmxrSHRMcXhTakRoLVFEWlktYmE5MzR0bG03b3FmUG5uOTJRQ3ktanZ3dTBtSDM0RXBMVWxiOXZOaklTY3pfRGQxclpFZnplTmVXUTFGSlhwR2tqXzNvOVZQRDZXMU9YQnRpd0V2bFZtVG5IdW5TY2c?oc=5",
-   "time": "2026-12-18T16:05:13+08:00",
-   "summary": ""
-  },
-  {
-   "source": "The Times of India",
-   "title": "Gujarat HC finds PSI unaware of basic BNSS provisions for recording rape survivor's statement, slams him",
-   "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxOYkZQRFNsblFOUlVZTGlWZ3hmVlNZZmtrTnV4QzhfS0JjQlczbi1UeDh5bTZqZWVHaXFwRzFKVFZsY1pOM182aGFFVldhUFVfLWlfVFliR2tTLURyNjFrbmV5dmhXamd2V3UyOUEzcS1TaXFYUjgwaktGSkxmb0hTZm5BLVdGSS1JWnQ0dkF3Q0twQkNqb2FMXzNLWEc0WXRvb0FxbXZSVTZUd1VBd1QyN1BtSm1FZkxYOHhBLTVsV0dMNkxkYm02OUJfN0NEUkVfZXh3SmY5NVRCbTh2WEVoRlVVajFxSDdOLXJTQWpmazRwWmNJOHFPdnR5XzRieDM1TERTRmVfcnNWUzFhS1hTOWlveUN5a2VKWXFmLUotQ1hpUnNVVm1PTnViX0JYRjUtRzZkdllDMzhkYl9Oek1uTkdGRWFPUm1TYVRaTTgzdjBja3JIYlR6bVhtVm0zWjJtOEVNTUlYQ0J1ME43ZUdIZHU5d2NObXFMbllMazVZT1d4U0JGOE1BaG5jb3BsUdIBkwNBVV95cUxNVDBNaUYtSlRxaXNMdEI4RXZMakwya2k0U25nbkVEN1I2c1R0TVNFMjhCUi11VlBsR0NJN1FidlF4THlaZnpHZnBVLWhEYlBETm5kWGxueGt0V3lsZzA5ZmoybWJ6bzNfVmpDOG9LTWxVV2E4cGwzWGtwR3VwWWRWQVdSY2NaMDZkdXZtQWhfaXp4R25BSDR2V21nY1doMmlrZjNUOGRkQmVUeEpwZkVYdk9ONWVLWS13dlFqdUJGckV2OEVPcDJSRGhXSnI4dUZRT3N4MXA2aXpjNFJNdmMyQ0c4TENKYzl6T1JMd1NGWnNIcmZRZTZQRGZzRlBDcTBHSmw5WDFBT1BLcUFyNHZyYmhPanAzS05JZXhCRnpnM1ZJcjVPb09ZeWFMYXRVTG5aYmJYQ1lEN0FSdi0wRkhuOWhmS3ZXT0Q3dVFxNmN5SFlOVUNTV3VyN1RxMGllOHlXbXBDdWJVQlZHQUhhRkZPZk5lM0xIY2RmNDBQbWgyZklIVEtnUFo0RDNGOTNqT3hPeGJv?oc=5",
-   "time": "2026-12-18T14:14:00+08:00",
    "summary": ""
   }
  ]
