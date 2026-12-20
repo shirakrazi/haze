@@ -1,30 +1,20 @@
 {
- "updated": "2026-12-20T08:00:00+08:00",
+ "updated": "2026-12-20T13:00:00+08:00",
  "psi": {
-  "west": 26,
-  "east": 27,
-  "central": 26,
-  "south": 31,
-  "north": 28
+  "west": 25,
+  "east": 24,
+  "central": 23,
+  "south": 29,
+  "north": 24
  },
  "pm25": {
-  "west": 5,
-  "east": 5,
-  "central": 4,
-  "south": 10,
-  "north": 5
+  "west": 3,
+  "east": 3,
+  "central": 3,
+  "south": 6,
+  "north": 4
  },
  "hist": [
-  {
-   "t": "2026-11-30T21:00:00+08:00",
-   "psi": {
-    "west": 52,
-    "east": 40,
-    "central": 49,
-    "south": 35,
-    "north": 41
-   }
-  },
   {
    "t": "2026-12-01T12:00:00+08:00",
    "psi": {
@@ -494,9 +484,19 @@
     "south": 31,
     "north": 28
    }
+  },
+  {
+   "t": "2026-12-20T13:00:00+08:00",
+   "psi": {
+    "west": 25,
+    "east": 24,
+    "central": 23,
+    "south": 29,
+    "north": 24
+   }
   }
  ],
- "newsUpdated": "2026-12-20T08:29:57+08:00",
+ "newsUpdated": "2026-12-20T13:29:24+08:00",
  "news": [
   {
    "source": "CNA",
@@ -577,24 +577,17 @@
    "summary": ""
   },
   {
+   "source": "Mena FN",
+   "title": "Singapore Navigates Haze, Energy Security Challenges In 2026 Ahead Of ASEAN Helm",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTWYzWG5OZHRxM2hiSEZTTHctQmc5S2pJOUh2UUFvWXAyV0NUTEl2STNXREtmZVE1RVVWb05VTmxrSHRMcXhTakRoLVFEWlktYmE5MzR0bG03b3FmUG5uOTJRQ3ktanZ3dTBtSDM0RXBMVWxiOXZOaklTY3pfRGQxclpFZnplTmVXUTFGSlhwR2tqXzNvOVZQRDZXMU9YQnRpd0V2bFZtVG5IdW5TY2c?oc=5",
+   "time": "2026-12-18T16:05:13+08:00",
+   "summary": ""
+  },
+  {
    "source": "The Times of India",
    "title": "Gujarat HC finds PSI unaware of basic BNSS provisions for recording rape survivor's statement, slams him",
    "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxOYkZQRFNsblFOUlVZTGlWZ3hmVlNZZmtrTnV4QzhfS0JjQlczbi1UeDh5bTZqZWVHaXFwRzFKVFZsY1pOM182aGFFVldhUFVfLWlfVFliR2tTLURyNjFrbmV5dmhXamd2V3UyOUEzcS1TaXFYUjgwaktGSkxmb0hTZm5BLVdGSS1JWnQ0dkF3Q0twQkNqb2FMXzNLWEc0WXRvb0FxbXZSVTZUd1VBd1QyN1BtSm1FZkxYOHhBLTVsV0dMNkxkYm02OUJfN0NEUkVfZXh3SmY5NVRCbTh2WEVoRlVVajFxSDdOLXJTQWpmazRwWmNJOHFPdnR5XzRieDM1TERTRmVfcnNWUzFhS1hTOWlveUN5a2VKWXFmLUotQ1hpUnNVVm1PTnViX0JYRjUtRzZkdllDMzhkYl9Oek1uTkdGRWFPUm1TYVRaTTgzdjBja3JIYlR6bVhtVm0zWjJtOEVNTUlYQ0J1ME43ZUdIZHU5d2NObXFMbllMazVZT1d4U0JGOE1BaG5jb3BsUdIBkwNBVV95cUxNVDBNaUYtSlRxaXNMdEI4RXZMakwya2k0U25nbkVEN1I2c1R0TVNFMjhCUi11VlBsR0NJN1FidlF4THlaZnpHZnBVLWhEYlBETm5kWGxueGt0V3lsZzA5ZmoybWJ6bzNfVmpDOG9LTWxVV2E4cGwzWGtwR3VwWWRWQVdSY2NaMDZkdXZtQWhfaXp4R25BSDR2V21nY1doMmlrZjNUOGRkQmVUeEpwZkVYdk9ONWVLWS13dlFqdUJGckV2OEVPcDJSRGhXSnI4dUZRT3N4MXA2aXpjNFJNdmMyQ0c4TENKYzl6T1JMd1NGWnNIcmZRZTZQRGZzRlBDcTBHSmw5WDFBT1BLcUFyNHZyYmhPanAzS05JZXhCRnpnM1ZJcjVPb09ZeWFMYXRVTG5aYmJYQ1lEN0FSdi0wRkhuOWhmS3ZXT0Q3dVFxNmN5SFlOVUNTV3VyN1RxMGllOHlXbXBDdWJVQlZHQUhhRkZPZk5lM0xIY2RmNDBQbWgyZklIVEtnUFo0RDNGOTNqT3hPeGJv?oc=5",
    "time": "2026-12-18T14:14:00+08:00",
-   "summary": ""
-  },
-  {
-   "source": "Mongabay",
-   "title": "Indonesian residents win landmark Supreme Court ruling over haze-causing fires",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQjVfQlI0ZjNJdkxUeV9PRkdjeGc3NlNaajRPOUpCaEcwNVFpbUdGeUhjRFNaa1lRMXlFa2J4dzZ0WC15aEs3M2lySGJka1VIeHJsTE1pS1A4dG96dzFIdHdteWVDbHNsSlhpdGl0MWlwcE1ESlJQVU9YWklzdE5RQlF0bGtqWXh6aTlHbkpsRC1Ucjg2YVBEelpKR2RBUEVQYnBkeE0zeGo2THN4LXJ4SGdfRdIBuAFBVV95cUxNLWRsSm1WYS01Y0JLNjFZUktweTdmc2RZUElnOWdrNHdxV2x6V2R0bXVUNEJiTnlnUl90UExiSHQwUHRXRDRpQ2FRQkN3cTJEVG8ycTEwNUJFb0RpdW5xbTRNeHRnQmRHS2tWR1NJdXlZTlJSQnU5cFdEWG9YcDkzRi1QVUc3T1FqcXZaUjdSUVhPLUo4RW1FZmNyUWMyLWVjUW1UeFQzNVA4V1lhaTNTY3VVRmJFeWlO?oc=5",
-   "time": "2026-12-18T12:07:36+08:00",
-   "summary": ""
-  },
-  {
-   "source": "Daily Express Malaysia",
-   "title": "Lingering landfill smoke keeps parts of KK hazy",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORFF1TmNWYk9IdzJLemt4YXR1UDBad1FYRVB5QlcyX1VqckhoSnZ1cVozaHRhTk96ckZDNXY5OTViNEs0NnRwX21VWUlNWTdtRWpoSEtXVDI3d3NTb2xHOExpX3A2eXFwUXh6eDAxTEN2NHA4ejRGYkM1OGJzbGx2VWl6M1hUQ0RyNzMwbkhBaVNydWpQZi1J?oc=5",
-   "time": "2026-12-18T11:49:03+08:00",
    "summary": ""
   }
  ]
