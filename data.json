@@ -1,30 +1,20 @@
 {
- "updated": "2026-12-22T08:00:00+08:00",
+ "updated": "2026-12-22T15:00:00+08:00",
  "psi": {
-  "west": 38,
-  "east": 45,
+  "west": 36,
+  "east": 40,
   "central": 42,
-  "south": 41,
-  "north": 43
+  "south": 39,
+  "north": 40
  },
  "pm25": {
-  "west": 10,
-  "east": 10,
-  "central": 12,
-  "south": 11,
-  "north": 9
+  "west": 7,
+  "east": 4,
+  "central": 9,
+  "south": 6,
+  "north": 8
  },
  "hist": [
-  {
-   "t": "2026-12-06T02:00:00+08:00",
-   "psi": {
-    "west": 53,
-    "east": 55,
-    "central": 59,
-    "south": 55,
-    "north": 51
-   }
-  },
   {
    "t": "2026-12-06T08:00:00+08:00",
    "psi": {
@@ -494,9 +484,19 @@
     "south": 41,
     "north": 43
    }
+  },
+  {
+   "t": "2026-12-22T15:00:00+08:00",
+   "psi": {
+    "west": 36,
+    "east": 40,
+    "central": 42,
+    "south": 39,
+    "north": 40
+   }
   }
  ],
- "newsUpdated": "2026-12-22T08:34:33+08:00",
+ "newsUpdated": "2026-12-22T15:03:21+08:00",
  "news": [
   {
    "source": "CNA",
@@ -505,6 +505,13 @@
    "time": "",
    "summary": "Added by the page owner. Open the article for CNA's full report.",
    "pinned": true
+  },
+  {
+   "source": "The Star",
+   "title": "Ecowatch: From Hormuz to the haze – lessons from a hard year",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcEQzVDVHQlg3cjg2aTV0ZG05dGwxSGRoQkpscDJPM0ZGR0dXam4xeXdQNnk5SnRiaktGVl9BZW42RzBKZVhKdHg1VjcyZDNxODZVc2ZHUms2WFFnVF9uNkY3RF81ZFhzdXVkTDFFT2FHUUpLMTIyamtQQ3Q2SXhMSnVfZ3B6UFZ3TC1MZl9yTmd6c0xCX2dfbGpFRkFQeV9UYTZleHpROXNfRGxCbVVqS0tRdEE?oc=5",
+   "time": "2026-12-22T12:05:48+08:00",
+   "summary": ""
   },
   {
    "source": "Vietnam.vn",
@@ -553,13 +560,6 @@
    "title": "The cost of inaction: Why Malaysia must lead Asean's fight against haze",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb0J2bWVtV2NwQmJOSTJQVzBjRmFLeGFUOGJKUlQ3U09oTEJVa1BSQmhidEVXelV0d1ViM0RaQTRfN2tqSGJHbGVYdVBkVVNZdmlfUnJJWExMRE9EX0JTLWNCRGc1MDh2dDRNa0s5emRrQjFNZE1JWHptSW9DaW5FMi0tMXhsZ0VtSERiUm04YkRGY3FvLUZEWldEN2V2X3ZPREhvbkpJYlRFY1Eza3B6RUsyTWJwRHhJ0gG-AUFVX3lxTE0yaHFSTFFwS2NOVXNWYmVNVTN2SGlLSUVSVkVKdWFtS21GQktjbDlPZllGNUNEMmd0Slk0eEpEQnhxNkY2YWNNQjdsdXVpOWFkNng0NkFtSTZITjBJcGJpTzRraXZPLS1uX05zd0pua0pUUmVvLXd5c1pzU1pfSFJ1ckVicEVpaWszcmlEbGZCMGl4aVpDZDVEdlBLU0JMZVZBQlpzTXF3c2hUbTc4OFE5Ujd1LTU3VUg2VU5zVlE?oc=5",
    "time": "2026-12-20T17:45:38+08:00",
-   "summary": ""
-  },
-  {
-   "source": "Thai PBS World",
-   "title": "Advanced technology to support the battle against wildfires, haze and PM2.5 pollution",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE11N0pZVFdWaHVhOFVtbkEwSUp5UW4xSVN0OGtkQi1LNUFSZkJlRlc2WnBaNElQbnJPNHl2WHRySWQ2a3NPWUVLd1NsRzRCMUlyTHRxSUdoTmRUeGxUdEhjcQ?oc=5",
-   "time": "2026-12-20T12:31:30+08:00",
    "summary": ""
   }
  ]
