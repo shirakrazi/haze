@@ -1,30 +1,20 @@
 {
- "updated": "2026-12-22T22:00:00+08:00",
+ "updated": "2026-12-23T04:00:00+08:00",
  "psi": {
-  "west": 36,
-  "east": 38,
-  "central": 41,
-  "south": 39,
-  "north": 42
+  "west": 34,
+  "east": 33,
+  "central": 38,
+  "south": 36,
+  "north": 33
  },
  "pm25": {
-  "west": 6,
-  "east": 7,
-  "central": 9,
-  "south": 6,
-  "north": 5
+  "west": 7,
+  "east": 5,
+  "central": 4,
+  "south": 4,
+  "north": 4
  },
  "hist": [
-  {
-   "t": "2026-12-06T15:00:00+08:00",
-   "psi": {
-    "west": 52,
-    "east": 49,
-    "central": 54,
-    "south": 47,
-    "north": 45
-   }
-  },
   {
    "t": "2026-12-07T00:00:00+08:00",
    "psi": {
@@ -494,9 +484,19 @@
     "south": 39,
     "north": 42
    }
+  },
+  {
+   "t": "2026-12-23T04:00:00+08:00",
+   "psi": {
+    "west": 34,
+    "east": 33,
+    "central": 38,
+    "south": 36,
+    "north": 33
+   }
   }
  ],
- "newsUpdated": "2026-12-22T22:53:44+08:00",
+ "newsUpdated": "2026-12-23T04:40:58+08:00",
  "news": [
   {
    "source": "CNA",
@@ -505,6 +505,13 @@
    "time": "",
    "summary": "Added by the page owner. Open the article for CNA's full report.",
    "pinned": true
+  },
+  {
+   "source": "IQAir",
+   "title": "Air quality and haze in Telagalangsat",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWUV3X2dOdnJ5aU00X2Q5N1RaWENwNFkwN2NhbU5heENKdFVPV2VfUlktODhBeFVMNjAtQURULXhaZ2ZOY1J6R19TTk4wYUpMQ3p0a29UUkFpXzhfMm11V2ZlUDFnX3VYcTN0SXl2NTFWOFFJOVo1VGF4SmRXRXF2Rzlaaw?oc=5",
+   "time": "2026-12-22T23:41:17+08:00",
+   "summary": ""
   },
   {
    "source": "联合早报",
@@ -525,6 +532,13 @@
    "title": "Towards realizing a transboundary haze-free ASEAN by 2030",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMXg1c0ZPdU5VUmptMTB5bVh3SWxHanNLRHVSajg0c1NZSlhOQVRPY2NrNTlNcmhTQU1GbEdSMWROcThQWjlsSHd1c2haYS1GRW01M3l1dE1fcjhveENuWnFyaFdpelpKSEZMTmNRQnRCekt6ZlRpdTFRQ2pKajZ3NDJEeVJnTjc5a1Z2bVB0N3JZamEwREVwb0lQM2FfTGhJcl9ING1kaFBVdw?oc=5",
    "time": "2026-12-22T19:40:37+08:00",
+   "summary": ""
+  },
+  {
+   "source": "UMY",
+   "title": "Transboundary Haze: Corporate Compliance is Key",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBRbkVVdHZNY3JhdTRqVkpFS0gyVTN5ejZvNXJpdmRYbGxmUWJzaWZXdm12ZmZRSzMyNE1OVjZISlNOMXA5VGl1R1ZKdzBRNlhua1VHY2NR?oc=5",
+   "time": "2026-12-22T19:14:00+08:00",
    "summary": ""
   },
   {
@@ -581,20 +595,6 @@
    "title": "Indonesia Supreme Court issues landmark decision on haze-causing fires",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPR01fWTNUV3NfWENXNTlzTXF6d05tUlJmejBYZzJjbU9uOWUzcWs2MF9Nal9lS0xOWVZwSURhMkR6RDRlT0VHUUtpdm1BcUJqTWlzbmxXN0xpai1DVGxYVnZheVRHTU1FTXhaQXJPem5IOUJkbjlDZUtzcTk4dkZqQmtNYVBKNGlEX3pSdWJyalExZEhyaVF4T3J3UmhLemprRS05aHc3a2M?oc=5",
    "time": "2026-12-21T09:42:00+08:00",
-   "summary": ""
-  },
-  {
-   "source": "Newswav",
-   "title": "Haze is back in Johan Setia, with API hitting 152",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUE11QVE3cjQ5T0ZfQjJJa1g3d2ZNdnBwSks4ZFdlelNhU0U0Qk5rQ3A2bTItWTFMbGV2UE5pT1kyT3NjUWlENmJWWXFTS0J0MHl5OENjVjJEVGlOaC14WEg1QXpjaFk1MTVzMXM0U3B5NGVZTnprN3NzTWNkV21rbWlCV05RbWxCZmZoMFZ0T2VGRTA?oc=5",
-   "time": "2026-12-21T09:40:04+08:00",
-   "summary": ""
-  },
-  {
-   "source": "New Mandala",
-   "title": "When the haze entered the field",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Wa25sOGs0eXc4ZzdXRXNkRXdyOTRpZWNpZ0ZIU0hKQnRHLTQ2NGpGVDJVT05JM1BrbjZfeXlnNElMSEtSZzBJZ1BrS1lkVnN6dVZ3U2lMWDE0MnM3YlpNN0ktd0lhMjY4R2V3?oc=5",
-   "time": "2026-12-21T07:40:51+08:00",
    "summary": ""
   }
  ]
