@@ -1,30 +1,20 @@
 {
- "updated": "2026-12-22T15:00:00+08:00",
+ "updated": "2026-12-22T22:00:00+08:00",
  "psi": {
   "west": 36,
-  "east": 40,
-  "central": 42,
+  "east": 38,
+  "central": 41,
   "south": 39,
-  "north": 40
+  "north": 42
  },
  "pm25": {
-  "west": 7,
-  "east": 4,
+  "west": 6,
+  "east": 7,
   "central": 9,
   "south": 6,
-  "north": 8
+  "north": 5
  },
  "hist": [
-  {
-   "t": "2026-12-06T08:00:00+08:00",
-   "psi": {
-    "west": 52,
-    "east": 52,
-    "central": 54,
-    "south": 52,
-    "north": 42
-   }
-  },
   {
    "t": "2026-12-06T15:00:00+08:00",
    "psi": {
@@ -494,9 +484,19 @@
     "south": 39,
     "north": 40
    }
+  },
+  {
+   "t": "2026-12-22T22:00:00+08:00",
+   "psi": {
+    "west": 36,
+    "east": 38,
+    "central": 41,
+    "south": 39,
+    "north": 42
+   }
   }
  ],
- "newsUpdated": "2026-12-22T15:03:21+08:00",
+ "newsUpdated": "2026-12-22T22:53:44+08:00",
  "news": [
   {
    "source": "CNA",
@@ -505,6 +505,48 @@
    "time": "",
    "summary": "Added by the page owner. Open the article for CNA's full report.",
    "pinned": true
+  },
+  {
+   "source": "联合早报",
+   "title": "Indofood Agri Resources submits documents to NEA over suspected breach of transboundary haze law",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPb05oLWNmYnBYOTVIX19Obmd1Z0FNeUJvajdvRmJpZkJmWEhQSDkxMzE4Q0tYakI0endDR0V0QXk4VU1aWk1oYVBNVExOV2NuTXk1Z2pTeGZWZzgxaVJLdlFVcENacFU5UFpfUk5MVlV0RzM2ZHZ4SnN6bWRxdmFjWUotOXRqOThjNkhadFBFeVBtemlxUjRCQjV6ZE02RDVnbl9NMmVOVHZRWjB0QlJiLXItemZGeWpIcTdhMkNCZ0xCWGxjQk5Ual9zU082a25xRXhj?oc=5",
+   "time": "2026-12-22T22:01:44+08:00",
+   "summary": ""
+  },
+  {
+   "source": "ASEAN Main Portal",
+   "title": "Twenty- First Meeting of the Conference of the Parties to the ASEAN Agreement on Transboundary Haze Pollution (COP-21)",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTlRwajJPdHY1allqcjI4R01kVkZDZXlDajdDNmFuTWNzcktTSGtxbEJlSElpNG81c0w0UjhlSXZUZEt5SjUySTBVakg2SWJFZHFJLWszOVdHcEVPeDUwaXEwMTlVaDFnLUJSM1BWWkRZb2Z4RTdiSlY0TWdCRjFoT3hVU1MyQWdnU3Y0NWZhT1Vna1NWektJMmVXYUNaeVQwa195T3FXdEUtVG4tcHVlV2EyNXU3b2tsS0xHRXRBLVBOREVhM05UcTdRcXhfSVk?oc=5",
+   "time": "2026-12-22T21:39:15+08:00",
+   "summary": ""
+  },
+  {
+   "source": "Vietnam.vn",
+   "title": "Towards realizing a transboundary haze-free ASEAN by 2030",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMXg1c0ZPdU5VUmptMTB5bVh3SWxHanNLRHVSajg0c1NZSlhOQVRPY2NrNTlNcmhTQU1GbEdSMWROcThQWjlsSHd1c2haYS1GRW01M3l1dE1fcjhveENuWnFyaFdpelpKSEZMTmNRQnRCekt6ZlRpdTFRQ2pKajZ3NDJEeVJnTjc5a1Z2bVB0N3JZamEwREVwb0lQM2FfTGhJcl9ING1kaFBVdw?oc=5",
+   "time": "2026-12-22T19:40:37+08:00",
+   "summary": ""
+  },
+  {
+   "source": "Vietnam.vn",
+   "title": "Vietnam and Malaysia cooperate in responding to transboundary haze pollution.",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNR1RldG9RZWQ4d281VEdMT1B1S3BFcEs1c0NzWW8xNjh0clZPM2FSV3dCQTh5QmtmNnd6WGV0REt2b0NUS25zd2kwek91OXNMSm0wMHpiUWNYLTBQc0szWXpiVnBObUlWM1Q0TGhCM1gtd2xTTnVBM3dUZDU1b0dkRi1MNHp6ajVaay1sZmV0eEZoR1FfaXc?oc=5",
+   "time": "2026-12-22T16:40:09+08:00",
+   "summary": ""
+  },
+  {
+   "source": "Modern Ghana",
+   "title": "Indonesia's 2026 wildfire crisis: Toxic haze, deaths and protests",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1Q2g2eE8wT1F4aGhrM09fbUJWSVl4QVo1WUFYYlNPRkpPVDVNTnRPUTJtbUlFemI2ejdQU3J2MGZIZXFXZVk2VS1CVUtGRUxtdTlRNEdhNUljU3JCVzZmRmVKeVRPX3PSAVxBVV95cUxNR2xjNXIydTh4R01UVmg5dGNwakFOSGVwTE1mV3NhMWF5X2RHVFl2dDMyYTJPNTVFSENWQUFIOE1PRTBQYWdJUlhhcWVaVVhOSHZneWVlcFhnaS1EZg?oc=5",
+   "time": "2026-12-22T16:00:00+08:00",
+   "summary": ""
+  },
+  {
+   "source": "CNA",
+   "title": "CNA938 Rewind - Market Watch (12/10): Could the haze place more pressure on Indonesia's economy? #SGToday",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPZ3EzNk44cXNQSmFIT19hc05kMUxwOGd1UmZqcGwzaXBfQ0RFbkxEX1lzczlRSjhhdEptZ1NuaVJwYUZ6QnYtaXlVN2Y0Z0NBT09FOFlMTmhxaGFlUTRicG5IZVdjUkc0R2ZJX3BmZVBkMFNhRlRjWDJ6WUthRlcwMkhFQmJsUFFzQ2VjWlpIS29qczd5Skd5YWRhQnZpSEpaOUxHZEd2c1lYcmh6emJzdi1xQ1BSVXAzclFQWlZyOW9Uc3pUVVllUi12amt3SGlwN2dtTVdLWC10X3pIVHhORU5HbUlyQ2lDbmNnUS1FRTQyeUVHNFprdFBXRUNVZk0?oc=5",
+   "time": "2026-12-22T14:34:18+08:00",
+   "summary": ""
   },
   {
    "source": "The Star",
@@ -553,13 +595,6 @@
    "title": "When the haze entered the field",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Wa25sOGs0eXc4ZzdXRXNkRXdyOTRpZWNpZ0ZIU0hKQnRHLTQ2NGpGVDJVT05JM1BrbjZfeXlnNElMSEtSZzBJZ1BrS1lkVnN6dVZ3U2lMWDE0MnM3YlpNN0ktd0lhMjY4R2V3?oc=5",
    "time": "2026-12-21T07:40:51+08:00",
-   "summary": ""
-  },
-  {
-   "source": "NST Online",
-   "title": "The cost of inaction: Why Malaysia must lead Asean's fight against haze",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb0J2bWVtV2NwQmJOSTJQVzBjRmFLeGFUOGJKUlQ3U09oTEJVa1BSQmhidEVXelV0d1ViM0RaQTRfN2tqSGJHbGVYdVBkVVNZdmlfUnJJWExMRE9EX0JTLWNCRGc1MDh2dDRNa0s5emRrQjFNZE1JWHptSW9DaW5FMi0tMXhsZ0VtSERiUm04YkRGY3FvLUZEWldEN2V2X3ZPREhvbkpJYlRFY1Eza3B6RUsyTWJwRHhJ0gG-AUFVX3lxTE0yaHFSTFFwS2NOVXNWYmVNVTN2SGlLSUVSVkVKdWFtS21GQktjbDlPZllGNUNEMmd0Slk0eEpEQnhxNkY2YWNNQjdsdXVpOWFkNng0NkFtSTZITjBJcGJpTzRraXZPLS1uX05zd0pua0pUUmVvLXd5c1pzU1pfSFJ1ckVicEVpaWszcmlEbGZCMGl4aVpDZDVEdlBLU0JMZVZBQlpzTXF3c2hUbTc4OFE5Ujd1LTU3VUg2VU5zVlE?oc=5",
-   "time": "2026-12-20T17:45:38+08:00",
    "summary": ""
   }
  ]
