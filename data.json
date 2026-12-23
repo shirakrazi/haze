@@ -1,30 +1,20 @@
 {
- "updated": "2026-12-23T04:00:00+08:00",
+ "updated": "2026-12-23T08:00:00+08:00",
  "psi": {
-  "west": 34,
-  "east": 33,
-  "central": 38,
-  "south": 36,
-  "north": 33
+  "west": 31,
+  "east": 32,
+  "central": 35,
+  "south": 35,
+  "north": 30
  },
  "pm25": {
   "west": 7,
-  "east": 5,
-  "central": 4,
-  "south": 4,
-  "north": 4
+  "east": 6,
+  "central": 8,
+  "south": 11,
+  "north": 5
  },
  "hist": [
-  {
-   "t": "2026-12-07T00:00:00+08:00",
-   "psi": {
-    "west": 53,
-    "east": 46,
-    "central": 49,
-    "south": 42,
-    "north": 42
-   }
-  },
   {
    "t": "2026-12-07T07:00:00+08:00",
    "psi": {
@@ -494,9 +484,19 @@
     "south": 36,
     "north": 33
    }
+  },
+  {
+   "t": "2026-12-23T08:00:00+08:00",
+   "psi": {
+    "west": 31,
+    "east": 32,
+    "central": 35,
+    "south": 35,
+    "north": 30
+   }
   }
  ],
- "newsUpdated": "2026-12-23T04:40:58+08:00",
+ "newsUpdated": "2026-12-23T08:46:28+08:00",
  "news": [
   {
    "source": "CNA",
@@ -507,10 +507,31 @@
    "pinned": true
   },
   {
+   "source": "The Straits Times",
+   "title": "After changes to haze law, S’pore’s probe into firms will be keenly watched",
+   "url": "https://www.straitstimes.com/singapore/environment/after-changes-to-haze-law-spores-probe-into-firms-will-be-keenly-watched",
+   "time": "2026-12-23T05:00:00+08:00",
+   "summary": ""
+  },
+  {
+   "source": "Magzter",
+   "title": "After changes to haze law, Republic’s probe into firms will be keenly watched | The Straits Times - newspaper",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWFo1X0hkUzM0TTVObnNON2l2UndnRFZRWnhKbmRkLUdsQU1yMW42TGZKYjI3Rng1ZTV3Qi12Z1BIRjYtMGUtWjZjV2NId2YzZVB5UWxEUTdFcnJaV3YyU2IyYWUzLTJ6UWxzcHI0MkNWOGw1Q2FhU3Y0XzFXQjZUTVBYSDduOHpib1pOcXRrRm1YZGxhc01jMzBOQzlWY3pQN0xRejFqTkoyUXRKWVJtVmkxSzZrWUEtbEJSeHRpM2JvMnNTUEJ2eUNoRmpqWWRI?oc=5",
+   "time": "2026-12-23T04:59:58+08:00",
+   "summary": ""
+  },
+  {
    "source": "IQAir",
    "title": "Air quality and haze in Telagalangsat",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWUV3X2dOdnJ5aU00X2Q5N1RaWENwNFkwN2NhbU5heENKdFVPV2VfUlktODhBeFVMNjAtQURULXhaZ2ZOY1J6R19TTk4wYUpMQ3p0a29UUkFpXzhfMm11V2ZlUDFnX3VYcTN0SXl2NTFWOFFJOVo1VGF4SmRXRXF2Rzlaaw?oc=5",
    "time": "2026-12-22T23:41:17+08:00",
+   "summary": ""
+  },
+  {
+   "source": "Vietnam.vn",
+   "title": "Vietnam proposes three measures to end transboundary haze by 2030.",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWWFUaENqZUVvYlgtQ2ExMlo2V0dWQllIN29WRjRNQXl4YTh2emZscTdRQy1OREVZd1pKZExFWUVqUXdqbEhqaGxPVXFLdEhnTVB0NFdmVG1pd1ZEbVZSQjh3cnlVTklHeU96aXh6Y0xsaXBGSGhVdGlVXzBiMy03NmJUQW52WTY4MGIyWFQ5aG5sRnJlM05kWWJB?oc=5",
+   "time": "2026-12-22T22:35:26+08:00",
    "summary": ""
   },
   {
@@ -570,31 +591,10 @@
    "summary": ""
   },
   {
-   "source": "Vietnam.vn",
-   "title": "Vietnam hosts a series of ASEAN conferences on transboundary haze pollution.",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTzY1eV9IV1pMSVFob2h0NlJuejlVdFhKLWx3S09SNWtGaFI0c05JN2dud3pRVVZoSWFDTEFhOHFfVVV2MVBfS1lGWlpSRWlMWmxUNjFQekN5TFdSOEFKMnFHWDRZd2RlMFJJc25uVDZBckV0YTRQY1k3VWF0SjY1YWFHRmVzLVVVYTVKb1UzaFRiZHJJTmdYVVhjVXhXQjB5?oc=5",
-   "time": "2026-12-21T23:07:02+08:00",
-   "summary": ""
-  },
-  {
    "source": "联合早报",
    "title": "First Resources submits documents to NEA in probe into suspected breach of haze pollution law",
    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWG5IYk1NY3VWcGRtZlZDUmpZZkFjdmxCTTJ6NHZaeGxhbzh6VHB1MGdhbGZobE56Q3BwcUQxVHRwcGJfNWxSeWttS2sxTkVtaVhZSVFqMzBpS25EbnpZdFA4ZnN1WDlTZ3NtV1ZpbXNYbTdCbEwwWWZQeDhabW80LVFoYlp0UGctd3Q1RGtPR2VveV90TTdONGVRM3BYR3ZDSUxOMHQ2MXRZWlJHQ2Jvbi02X1VKOGJxcWtVcnVXd3pHVkNDLTE4LUtuT011eFV6R0U0cUYtZ3lvVGk5dXRoTQ?oc=5",
    "time": "2026-12-21T18:51:25+08:00",
-   "summary": ""
-  },
-  {
-   "source": "The Hitavada",
-   "title": "Mercury set to rise gradually; haze to affect visibility before December 26 thunderstorm alert",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVGg1bTNwZjRSZWlGN2hqRHlua1otb19zNGJDZjBXUVFLdERkY24ybWx2Mkp1QzZZYVVOdXR6R0tVd3Fwbl9hTlNOOGZnVXlfbVh2N2FGa1NrcERma1ByM3ZLNHZFX1dlUkRDSkxPeEQ5eW5GLTJTLWZXWW4xVC1RWHlIWGFqWDNXZHZDT0hscDZNWDZqSW56UzllMUtOUzVMTXlTa2EyeTYwNm1iLWZyN1JCeTVNRFF3akUyQUIzQXRNU1U0Y09vRTJEN05mZjBIR29sLWxBNTA5RTQ?oc=5",
-   "time": "2026-12-21T13:09:46+08:00",
-   "summary": ""
-  },
-  {
-   "source": "Eco-Business",
-   "title": "Indonesia Supreme Court issues landmark decision on haze-causing fires",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPR01fWTNUV3NfWENXNTlzTXF6d05tUlJmejBYZzJjbU9uOWUzcWs2MF9Nal9lS0xOWVZwSURhMkR6RDRlT0VHUUtpdm1BcUJqTWlzbmxXN0xpai1DVGxYVnZheVRHTU1FTXhaQXJPem5IOUJkbjlDZUtzcTk4dkZqQmtNYVBKNGlEX3pSdWJyalExZEhyaVF4T3J3UmhLemprRS05aHc3a2M?oc=5",
-   "time": "2026-12-21T09:42:00+08:00",
    "summary": ""
   }
  ]
