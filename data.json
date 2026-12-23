@@ -1,30 +1,20 @@
 {
- "updated": "2026-12-23T08:00:00+08:00",
+ "updated": "2026-12-23T14:00:00+08:00",
  "psi": {
-  "west": 31,
-  "east": 32,
-  "central": 35,
-  "south": 35,
-  "north": 30
+  "west": 30,
+  "east": 29,
+  "central": 34,
+  "south": 32,
+  "north": 32
  },
  "pm25": {
-  "west": 7,
-  "east": 6,
-  "central": 8,
-  "south": 11,
-  "north": 5
+  "west": 8,
+  "east": 5,
+  "central": 9,
+  "south": 6,
+  "north": 4
  },
  "hist": [
-  {
-   "t": "2026-12-07T07:00:00+08:00",
-   "psi": {
-    "west": 55,
-    "east": 51,
-    "central": 52,
-    "south": 45,
-    "north": 41
-   }
-  },
   {
    "t": "2026-12-07T12:00:00+08:00",
    "psi": {
@@ -494,9 +484,19 @@
     "south": 35,
     "north": 30
    }
+  },
+  {
+   "t": "2026-12-23T14:00:00+08:00",
+   "psi": {
+    "west": 30,
+    "east": 29,
+    "central": 34,
+    "south": 32,
+    "north": 32
+   }
   }
  ],
- "newsUpdated": "2026-12-23T08:46:28+08:00",
+ "newsUpdated": "2026-12-23T14:35:11+08:00",
  "news": [
   {
    "source": "CNA",
@@ -505,6 +505,13 @@
    "time": "",
    "summary": "Added by the page owner. Open the article for CNA's full report.",
    "pinned": true
+  },
+  {
+   "source": "CNA",
+   "title": "CNA938 Rewind - Market Watch (12/10): Could the haze place more pressure on Indonesia's economy? #SGToday",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOc2htMVdIZzBRWWpZZEJyQ1pjalVfUnlILWNWd3B0eXJJSzdLRzYxOGZTU2NETmREWTVRY2NnTDJrSmZoZldTbzNGWUVoeEY2YTB1ZGh5bGJZSDBUaFBzVjN6WUtLVVJLX0Z6OFI0RnN2Qll2bmVUWkk4UVdaRGNRS3ZwX1JDMmt1RVlCaU90V0xGVXZpc2pwZHUyVlpfQjZ4RUR6elFjSU9JTUVhdjR1anBhUFJ1Z2tDMlV0MWNjX0VBcVFsdzBRSHhsQ0xDcVZPdzFlN0pGX0FRWFk?oc=5",
+   "time": "2026-12-23T11:57:21+08:00",
+   "summary": ""
   },
   {
    "source": "The Straits Times",
@@ -574,13 +581,6 @@
    "title": "Indonesia's 2026 wildfire crisis: Toxic haze, deaths and protests",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1Q2g2eE8wT1F4aGhrM09fbUJWSVl4QVo1WUFYYlNPRkpPVDVNTnRPUTJtbUlFemI2ejdQU3J2MGZIZXFXZVk2VS1CVUtGRUxtdTlRNEdhNUljU3JCVzZmRmVKeVRPX3PSAVxBVV95cUxNR2xjNXIydTh4R01UVmg5dGNwakFOSGVwTE1mV3NhMWF5X2RHVFl2dDMyYTJPNTVFSENWQUFIOE1PRTBQYWdJUlhhcWVaVVhOSHZneWVlcFhnaS1EZg?oc=5",
    "time": "2026-12-22T16:00:00+08:00",
-   "summary": ""
-  },
-  {
-   "source": "CNA",
-   "title": "CNA938 Rewind - Market Watch (12/10): Could the haze place more pressure on Indonesia's economy? #SGToday",
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPZ3EzNk44cXNQSmFIT19hc05kMUxwOGd1UmZqcGwzaXBfQ0RFbkxEX1lzczlRSjhhdEptZ1NuaVJwYUZ6QnYtaXlVN2Y0Z0NBT09FOFlMTmhxaGFlUTRicG5IZVdjUkc0R2ZJX3BmZVBkMFNhRlRjWDJ6WUthRlcwMkhFQmJsUFFzQ2VjWlpIS29qczd5Skd5YWRhQnZpSEpaOUxHZEd2c1lYcmh6emJzdi1xQ1BSVXAzclFQWlZyOW9Uc3pUVVllUi12amt3SGlwN2dtTVdLWC10X3pIVHhORU5HbUlyQ2lDbmNnUS1FRTQyeUVHNFprdFBXRUNVZk0?oc=5",
-   "time": "2026-12-22T14:34:18+08:00",
    "summary": ""
   },
   {
