@@ -1,30 +1,20 @@
 {
- "updated": "2026-12-23T22:00:00+08:00",
+ "updated": "2026-12-24T04:00:00+08:00",
  "psi": {
-  "west": 28,
-  "east": 33,
-  "central": 34,
+  "west": 27,
+  "east": 32,
+  "central": 31,
   "south": 35,
-  "north": 27
+  "north": 29
  },
  "pm25": {
-  "west": 7,
-  "east": 10,
+  "west": 9,
+  "east": 9,
   "central": 5,
-  "south": 9,
-  "north": 5
+  "south": 4,
+  "north": 9
  },
  "hist": [
-  {
-   "t": "2026-12-07T23:00:00+08:00",
-   "psi": {
-    "west": 55,
-    "east": 52,
-    "central": 52,
-    "south": 40,
-    "north": 40
-   }
-  },
   {
    "t": "2026-12-08T12:00:00+08:00",
    "psi": {
@@ -494,9 +484,19 @@
     "south": 35,
     "north": 27
    }
+  },
+  {
+   "t": "2026-12-24T04:00:00+08:00",
+   "psi": {
+    "west": 27,
+    "east": 32,
+    "central": 31,
+    "south": 35,
+    "north": 29
+   }
   }
  ],
- "newsUpdated": "2026-12-23T22:22:51+08:00",
+ "newsUpdated": "2026-12-24T04:04:52+08:00",
  "news": [
   {
    "source": "CNA",
@@ -505,6 +505,13 @@
    "time": "",
    "summary": "Added by the page owner. Open the article for CNA's full report.",
    "pinned": true
+  },
+  {
+   "source": "Newswav",
+   "title": "Malaysia urges ASEAN to ratify haze centre deal",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPY2xQMDJNSnNoSXlvcEZsTDV3NFJfVjRGM3NtLTVZN3RZZ0tjOVZ6dFFVRjB6UGNtaU1fVmppX0xOR2tEYWVUS09BejlscjhuMERid1hHYVgtcW9jZXJURXcwMEFIYlIwaTUzbDZzWTlaY2Z2OV9fMEVxVmFMSGdoTkpBd2hzRjJ2RU1JNGp5QkZ0QQ?oc=5",
+   "time": "2026-12-23T22:56:40+08:00",
+   "summary": ""
   },
   {
    "source": "The Edge Malaysia",
@@ -517,7 +524,14 @@
    "source": "Focus Malaysia",
    "title": "MCA urges government to prepare for El Niño’s water and haze risks",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdTczdzhuRkp5aTU0NWkxa2Y5LXVVcmZ4aGxnU0hPMUdqLWlBMDFEd1VRQXJvODdPRnViZGNIZkJrN0xZR0Z6WnpnOXJLc253ZlZOeDBzU1psS3V0UXJ3OHI2UEhpeXd6R1BFbFdSNUE5LUpxM3R3WTRQNWMwYWtacTBVOTJGSWdTb2pnSDUxUE1kamVoMmc?oc=5",
-   "time": "2026-12-23T19:40:10+08:00",
+   "time": "2026-12-23T20:40:34+08:00",
+   "summary": ""
+  },
+  {
+   "source": "CNA",
+   "title": "CNA938 Rewind - Market Watch (12/10): Could the haze place more pressure on Indonesia's economy? #SGToday",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPRjdzcmFTQ19feHpSNnF4MzRlYlljN1FQdEV6N2VBaWFGNXJSeUNBTkc3U293ZmxkZHU0b0dTTDFPbDQ3SlVMNHRMN3BpNlJzWWlMT1pNZTNIMlZTQk91LUJSWlpQaE5FcVk4Z1pOdTQ0YTVwZ0xpaThUU05LQUZGZVBaOVl3dUtNNEdqNExtdUVEdUhORVdyVTFuQXZLRjY4ZWN5c2ttU2NmTzZYbHJERzV0ZXR1alY5LWRlV3B2T0JfM0Mzb2RZeEVyQnhzMzdlUVhLMW9XZXZZVllwLUxvX0N0VU5OYUZQWmRlMW1yS0xHaHV3RW5faEFTcDgtbWVu?oc=5",
+   "time": "2026-12-23T20:05:48+08:00",
    "summary": ""
   },
   {
@@ -528,10 +542,10 @@
    "summary": ""
   },
   {
-   "source": "CNA",
-   "title": "CNA938 Rewind - Market Watch (12/10): Could the haze place more pressure on Indonesia's economy? #SGToday",
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNajZQd2xRLWVMeGg2VXhhZGdaenNLYnMydUV2NzRmN2F0MGpmSk1TX3NkV3RFQkpXV21wX0p5QzJtVFdVeUI4ZEM1MHY4SWlsdnZSTjE1ZUc1T1lGOFJaYUdIbTltSDlfWFF6MEU5YXl5OFhKMGFxVVNLZHYycnNMVGszdWJaT3gwOUxmZ050Qy00RjZPQU9zQ1k0X2VZVDAySE8xYUNRbGFZUVI0QWtlWTFScDRqVXBJekNNc3BKcGd5bWxIWTk5Z2FaeXVpR0RtTU1pOFpOY0o4M3hDX2xwZkZ6UUgtVDRlbGhuRmFsd0Y0SDFZTVdHangwWFFQMGM?oc=5",
-   "time": "2026-12-23T15:27:38+08:00",
+   "source": "www.malaysiasun.com",
+   "title": "Malaysia highlights regional challenges posed by transboundary haze",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWWl2SzM5TVVKUnB3SWhTT1NXSVJaWHFZR1Via3JNSXJMRjdnVlhWZmJGQldxemRvdjNmdEJzZVh2LTdHZlZST1ZxYmpTWm9EOGM2TXdBdmNGaWJIR1FnQURrQjFlTzY2TGFJeHQ3U19WM0VGajctdTJuTjRRS0JaRmc4dlp6Wl9jbF9UbWsxb0RGb2wxLXRWOW5CVExBVlZkQnhtU1VZblptN19MWmc?oc=5",
+   "time": "2026-12-23T17:45:00+08:00",
    "summary": ""
   },
   {
@@ -581,20 +595,6 @@
    "title": "Indofood Agri Resources submits documents to NEA over suspected breach of transboundary haze law",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPb05oLWNmYnBYOTVIX19Obmd1Z0FNeUJvajdvRmJpZkJmWEhQSDkxMzE4Q0tYakI0endDR0V0QXk4VU1aWk1oYVBNVExOV2NuTXk1Z2pTeGZWZzgxaVJLdlFVcENacFU5UFpfUk5MVlV0RzM2ZHZ4SnN6bWRxdmFjWUotOXRqOThjNkhadFBFeVBtemlxUjRCQjV6ZE02RDVnbl9NMmVOVHZRWjB0QlJiLXItemZGeWpIcTdhMkNCZ0xCWGxjQk5Ual9zU082a25xRXhj?oc=5",
    "time": "2026-12-22T22:01:44+08:00",
-   "summary": ""
-  },
-  {
-   "source": "ASEAN Main Portal",
-   "title": "Twenty- First Meeting of the Conference of the Parties to the ASEAN Agreement on Transboundary Haze Pollution (COP-21)",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTlRwajJPdHY1allqcjI4R01kVkZDZXlDajdDNmFuTWNzcktTSGtxbEJlSElpNG81c0w0UjhlSXZUZEt5SjUySTBVakg2SWJFZHFJLWszOVdHcEVPeDUwaXEwMTlVaDFnLUJSM1BWWkRZb2Z4RTdiSlY0TWdCRjFoT3hVU1MyQWdnU3Y0NWZhT1Vna1NWektJMmVXYUNaeVQwa195T3FXdEUtVG4tcHVlV2EyNXU3b2tsS0xHRXRBLVBOREVhM05UcTdRcXhfSVk?oc=5",
-   "time": "2026-12-22T21:39:15+08:00",
-   "summary": ""
-  },
-  {
-   "source": "Vietnam.vn",
-   "title": "Towards realizing a transboundary haze-free ASEAN by 2030",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMXg1c0ZPdU5VUmptMTB5bVh3SWxHanNLRHVSajg0c1NZSlhOQVRPY2NrNTlNcmhTQU1GbEdSMWROcThQWjlsSHd1c2haYS1GRW01M3l1dE1fcjhveENuWnFyaFdpelpKSEZMTmNRQnRCekt6ZlRpdTFRQ2pKajZ3NDJEeVJnTjc5a1Z2bVB0N3JZamEwREVwb0lQM2FfTGhJcl9ING1kaFBVdw?oc=5",
-   "time": "2026-12-22T19:40:37+08:00",
    "summary": ""
   }
  ]
