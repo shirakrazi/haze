@@ -1,30 +1,20 @@
 {
- "updated": "2026-12-23T14:00:00+08:00",
+ "updated": "2026-12-23T22:00:00+08:00",
  "psi": {
-  "west": 30,
-  "east": 29,
+  "west": 28,
+  "east": 33,
   "central": 34,
-  "south": 32,
-  "north": 32
+  "south": 35,
+  "north": 27
  },
  "pm25": {
-  "west": 8,
-  "east": 5,
-  "central": 9,
-  "south": 6,
-  "north": 4
+  "west": 7,
+  "east": 10,
+  "central": 5,
+  "south": 9,
+  "north": 5
  },
  "hist": [
-  {
-   "t": "2026-12-07T12:00:00+08:00",
-   "psi": {
-    "west": 56,
-    "east": 52,
-    "central": 52,
-    "south": 42,
-    "north": 41
-   }
-  },
   {
    "t": "2026-12-07T23:00:00+08:00",
    "psi": {
@@ -494,9 +484,19 @@
     "south": 32,
     "north": 32
    }
+  },
+  {
+   "t": "2026-12-23T22:00:00+08:00",
+   "psi": {
+    "west": 28,
+    "east": 33,
+    "central": 34,
+    "south": 35,
+    "north": 27
+   }
   }
  ],
- "newsUpdated": "2026-12-23T14:35:11+08:00",
+ "newsUpdated": "2026-12-23T22:22:51+08:00",
  "news": [
   {
    "source": "CNA",
@@ -507,10 +507,38 @@
    "pinned": true
   },
   {
+   "source": "The Edge Malaysia",
+   "title": "Malaysia urges Asean to expedite ratification of transboundary haze centre agreement",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE43VUQ0Q0FFdzN1ZU5sTWVPcGJ1VWpOaGpUOGZGRDBPLWlEWDR0bWYzZ3pjRVpUeWJYLXEyOFRjMU5pa2Nid2pxLTBmUWVCdHpZ?oc=5",
+   "time": "2026-12-23T21:40:06+08:00",
+   "summary": ""
+  },
+  {
+   "source": "Focus Malaysia",
+   "title": "MCA urges government to prepare for El Niño’s water and haze risks",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdTczdzhuRkp5aTU0NWkxa2Y5LXVVcmZ4aGxnU0hPMUdqLWlBMDFEd1VRQXJvODdPRnViZGNIZkJrN0xZR0Z6WnpnOXJLc253ZlZOeDBzU1psS3V0UXJ3OHI2UEhpeXd6R1BFbFdSNUE5LUpxM3R3WTRQNWMwYWtacTBVOTJGSWdTb2pnSDUxUE1kamVoMmc?oc=5",
+   "time": "2026-12-23T19:40:10+08:00",
+   "summary": ""
+  },
+  {
+   "source": "NST Online",
+   "title": "Malaysia rolls out two systems to improve haze forecasting, fire warnings",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQU1Kc1pqeUd4UUlMSjFsTDN5UGJxSEhqZ1N4WEVDR0t0Yllacm1DVGI1anNqSU90c0t2M1YxbFk3XzZ6dVN3NlIyZmUyQ2JBZUZFNlRrVVZjVE5lTW1vTG9fU0VfNWJ0S2FfQXAxd0JDTjNnTHM5RHhNN2E1QmVjQXZxN3pmaGtkTW9LZk5ucl9BQWRhX1BiWk12TjNzck1XalByQlFXaElCQmZuRE5VS1hQbVZRYnNnSzREUNIBwgFBVV95cUxQV3p0R3FQVXhEU05iSXJGSmc4cDNpUm9SekpuUldVbVlSQTFSNmVGbDlsSmlNbTk5TmpibDkzd3VYTjl0OFR3MWJtajZCcURtMkhPZ1ZqcDJ5WVNfXzdEYWhXNFlfeV9UZ1BrZktGSHZ0RlVrUkVPb1F2R1ZRSmdHUUhuM2hLOFpaSEJ3VmJ3cFpyTV9BdzJDRjVvODdObUVUc25Ja1JVbHVHMG1XMERuRTNDMWFmLW82d3FSRVotdGJ2Zw?oc=5",
+   "time": "2026-12-23T19:11:03+08:00",
+   "summary": ""
+  },
+  {
    "source": "CNA",
    "title": "CNA938 Rewind - Market Watch (12/10): Could the haze place more pressure on Indonesia's economy? #SGToday",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOc2htMVdIZzBRWWpZZEJyQ1pjalVfUnlILWNWd3B0eXJJSzdLRzYxOGZTU2NETmREWTVRY2NnTDJrSmZoZldTbzNGWUVoeEY2YTB1ZGh5bGJZSDBUaFBzVjN6WUtLVVJLX0Z6OFI0RnN2Qll2bmVUWkk4UVdaRGNRS3ZwX1JDMmt1RVlCaU90V0xGVXZpc2pwZHUyVlpfQjZ4RUR6elFjSU9JTUVhdjR1anBhUFJ1Z2tDMlV0MWNjX0VBcVFsdzBRSHhsQ0xDcVZPdzFlN0pGX0FRWFk?oc=5",
-   "time": "2026-12-23T11:57:21+08:00",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNajZQd2xRLWVMeGg2VXhhZGdaenNLYnMydUV2NzRmN2F0MGpmSk1TX3NkV3RFQkpXV21wX0p5QzJtVFdVeUI4ZEM1MHY4SWlsdnZSTjE1ZUc1T1lGOFJaYUdIbTltSDlfWFF6MEU5YXl5OFhKMGFxVVNLZHYycnNMVGszdWJaT3gwOUxmZ050Qy00RjZPQU9zQ1k0X2VZVDAySE8xYUNRbGFZUVI0QWtlWTFScDRqVXBJekNNc3BKcGd5bWxIWTk5Z2FaeXVpR0RtTU1pOFpOY0o4M3hDX2xwZkZ6UUgtVDRlbGhuRmFsd0Y0SDFZTVdHangwWFFQMGM?oc=5",
+   "time": "2026-12-23T15:27:38+08:00",
+   "summary": ""
+  },
+  {
+   "source": "Ateneo de Manila University",
+   "title": "ACRI wins EPIC Air Quality Fund award to build Cebu City's first air quality sensor network",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSmMzeWg4bzZsLUtJUzNvY0luWVI1LUpLeUVPN0hWTUg2MDVhdWRfWEREelJxZnBfWEN0ZkFEVmZNaUxMYTlJUDlQWDlfSmVkTlItTnItSENlcmlmSE02RTA3VkV5ejJvV283LURUZ3NncEg2ZmE1ektNRk5OcUwya0kxWTRMMHFQLTBsOTNOTVZ6SktkdVpoOUhMQ216bmF0T0hhbmhSM2N1Z2x5cnZZMUc2dGVLZw?oc=5",
+   "time": "2026-12-23T15:10:24+08:00",
    "summary": ""
   },
   {
@@ -532,6 +560,13 @@
    "title": "Air quality and haze in Telagalangsat",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWUV3X2dOdnJ5aU00X2Q5N1RaWENwNFkwN2NhbU5heENKdFVPV2VfUlktODhBeFVMNjAtQURULXhaZ2ZOY1J6R19TTk4wYUpMQ3p0a29UUkFpXzhfMm11V2ZlUDFnX3VYcTN0SXl2NTFWOFFJOVo1VGF4SmRXRXF2Rzlaaw?oc=5",
    "time": "2026-12-22T23:41:17+08:00",
+   "summary": ""
+  },
+  {
+   "source": "Vietnam.vn",
+   "title": "ASEAN increases cooperation in controlling transboundary haze pollution.",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORnRsMDZqclN0X0JGUldWQ0M1TlRudmVRV18tSmJmLWc3WWxmdF9pX183UlhtUnFqa21sd3RmUnRkS1RTYVVjTzdKdk9ydF9ORllJRnFuYVBrUFdSR1E3MExmZ0xDR0lvVHhJSG1jMHhRbGdOSWMzM3dtZ0FKOWxNS1ZmaTB5cGRxbHFPWlVTQQ?oc=5",
+   "time": "2026-12-22T22:38:08+08:00",
    "summary": ""
   },
   {
@@ -560,41 +595,6 @@
    "title": "Towards realizing a transboundary haze-free ASEAN by 2030",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMXg1c0ZPdU5VUmptMTB5bVh3SWxHanNLRHVSajg0c1NZSlhOQVRPY2NrNTlNcmhTQU1GbEdSMWROcThQWjlsSHd1c2haYS1GRW01M3l1dE1fcjhveENuWnFyaFdpelpKSEZMTmNRQnRCekt6ZlRpdTFRQ2pKajZ3NDJEeVJnTjc5a1Z2bVB0N3JZamEwREVwb0lQM2FfTGhJcl9ING1kaFBVdw?oc=5",
    "time": "2026-12-22T19:40:37+08:00",
-   "summary": ""
-  },
-  {
-   "source": "UMY",
-   "title": "Transboundary Haze: Corporate Compliance is Key",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBRbkVVdHZNY3JhdTRqVkpFS0gyVTN5ejZvNXJpdmRYbGxmUWJzaWZXdm12ZmZRSzMyNE1OVjZISlNOMXA5VGl1R1ZKdzBRNlhua1VHY2NR?oc=5",
-   "time": "2026-12-22T19:14:00+08:00",
-   "summary": ""
-  },
-  {
-   "source": "Vietnam.vn",
-   "title": "Vietnam and Malaysia cooperate in responding to transboundary haze pollution.",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNR1RldG9RZWQ4d281VEdMT1B1S3BFcEs1c0NzWW8xNjh0clZPM2FSV3dCQTh5QmtmNnd6WGV0REt2b0NUS25zd2kwek91OXNMSm0wMHpiUWNYLTBQc0szWXpiVnBObUlWM1Q0TGhCM1gtd2xTTnVBM3dUZDU1b0dkRi1MNHp6ajVaay1sZmV0eEZoR1FfaXc?oc=5",
-   "time": "2026-12-22T16:40:09+08:00",
-   "summary": ""
-  },
-  {
-   "source": "Modern Ghana",
-   "title": "Indonesia's 2026 wildfire crisis: Toxic haze, deaths and protests",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1Q2g2eE8wT1F4aGhrM09fbUJWSVl4QVo1WUFYYlNPRkpPVDVNTnRPUTJtbUlFemI2ejdQU3J2MGZIZXFXZVk2VS1CVUtGRUxtdTlRNEdhNUljU3JCVzZmRmVKeVRPX3PSAVxBVV95cUxNR2xjNXIydTh4R01UVmg5dGNwakFOSGVwTE1mV3NhMWF5X2RHVFl2dDMyYTJPNTVFSENWQUFIOE1PRTBQYWdJUlhhcWVaVVhOSHZneWVlcFhnaS1EZg?oc=5",
-   "time": "2026-12-22T16:00:00+08:00",
-   "summary": ""
-  },
-  {
-   "source": "The Star",
-   "title": "Ecowatch: From Hormuz to the haze – lessons from a hard year",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcEQzVDVHQlg3cjg2aTV0ZG05dGwxSGRoQkpscDJPM0ZGR0dXam4xeXdQNnk5SnRiaktGVl9BZW42RzBKZVhKdHg1VjcyZDNxODZVc2ZHUms2WFFnVF9uNkY3RF81ZFhzdXVkTDFFT2FHUUpLMTIyamtQQ3Q2SXhMSnVfZ3B6UFZ3TC1MZl9yTmd6c0xCX2dfbGpFRkFQeV9UYTZleHpROXNfRGxCbVVqS0tRdEE?oc=5",
-   "time": "2026-12-22T12:05:48+08:00",
-   "summary": ""
-  },
-  {
-   "source": "联合早报",
-   "title": "First Resources submits documents to NEA in probe into suspected breach of haze pollution law",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWG5IYk1NY3VWcGRtZlZDUmpZZkFjdmxCTTJ6NHZaeGxhbzh6VHB1MGdhbGZobE56Q3BwcUQxVHRwcGJfNWxSeWttS2sxTkVtaVhZSVFqMzBpS25EbnpZdFA4ZnN1WDlTZ3NtV1ZpbXNYbTdCbEwwWWZQeDhabW80LVFoYlp0UGctd3Q1RGtPR2VveV90TTdONGVRM3BYR3ZDSUxOMHQ2MXRZWlJHQ2Jvbi02X1VKOGJxcWtVcnVXd3pHVkNDLTE4LUtuT011eFV6R0U0cUYtZ3lvVGk5dXRoTQ?oc=5",
-   "time": "2026-12-21T18:51:25+08:00",
    "summary": ""
   }
  ]
