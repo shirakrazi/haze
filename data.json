@@ -1,30 +1,20 @@
 {
- "updated": "2026-12-24T08:00:00+08:00",
+ "updated": "2026-12-24T14:00:00+08:00",
  "psi": {
   "west": 28,
-  "east": 34,
-  "central": 33,
-  "south": 35,
-  "north": 34
+  "east": 35,
+  "central": 34,
+  "south": 34,
+  "north": 32
  },
  "pm25": {
-  "west": 10,
-  "east": 13,
-  "central": 10,
-  "south": 5,
-  "north": 9
+  "west": 5,
+  "east": 5,
+  "central": 8,
+  "south": 11,
+  "north": 8
  },
  "hist": [
-  {
-   "t": "2026-12-08T23:00:00+08:00",
-   "psi": {
-    "west": 57,
-    "east": 42,
-    "central": 56,
-    "south": 40,
-    "north": 47
-   }
-  },
   {
    "t": "2026-12-09T09:00:00+08:00",
    "psi": {
@@ -494,9 +484,19 @@
     "south": 35,
     "north": 34
    }
+  },
+  {
+   "t": "2026-12-24T14:00:00+08:00",
+   "psi": {
+    "west": 28,
+    "east": 35,
+    "central": 34,
+    "south": 34,
+    "north": 32
+   }
   }
  ],
- "newsUpdated": "2026-12-24T08:20:49+08:00",
+ "newsUpdated": "2026-12-24T14:32:56+08:00",
  "news": [
   {
    "source": "CNA",
@@ -505,6 +505,20 @@
    "time": "",
    "summary": "Added by the page owner. Open the article for CNA's full report.",
    "pinned": true
+  },
+  {
+   "source": "South China Morning Post",
+   "title": "Choking haze, deadly floods and failed talks: how 2026 pushed Asia to the brink",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdkJUZ1RGak1RcUZBaHlfdHROLTM5WFl0T201NGxfSzNNYVBlRXJQX0U2dlFfZnlXQkVvVWc0RDhhRHNuT0xkajV5Y3dhc2xnYU85U09yZDVGVVlRUkZJM1h4Z0RqRFlaczVpQWI5WjBYMHQwTzVoMEJXNW5EcGU3MWFXSVFqWTQ3NVlVdklUVEtxcUZzMnoxNjBScTdSd0V1ZXM0ZUExRXdTYVFUS04wZXZGMHB4WlFTZXhRY3RxOWQ3azlnZWVUdjE0aThJdXNTU3fSAdIBQVVfeXFMTlZNdWRvQUZ3WDZ3WXV2RGFFejRRNFJWTWdKdzMwNnNwaC1tYkhwT0FXajFjalFNNDRBZW1JaU96clh0akNiVG9wd0htMHNPSHh2VUJsNkJKVjQ4QWZocXlpa1hQcVk5akFZRk5id3lIc3FFSnhWdVNYSlpFMkJnSXFJNjVBUE9kLVFSYmxOMGcxWmQxVXpzNnE5OUVmeDM4MDlndVh3dGNFVmpCYVE0MVhWcTdmWGcwRGliQkc0QW9UdVNOZkVNLXdXRWcwSjVxTC1R?oc=5",
+   "time": "2026-12-24T13:00:09+08:00",
+   "summary": ""
+  },
+  {
+   "source": "Malay Mail",
+   "title": "Malaysia urges Asean to expedite haze centre ratification as hotspots surge 410pc",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYlFsVXlGN3lpX2p6LTA0Ui0wZXFCSWs2Z2o4RXVwQnlmM3Z4eEx3djlwZnR4aUJTSnpPSFM3eGpDUjFjTTlFNVBJRHlocEdlUnFyQURpeUtRWGIzeFNaTG5JSzk2Q3laQm9OWkVTQ3otZzdNejJJS3g5c0M0SE05Skh5a3U0YUJRX1RFS29mYkpZWlJ0RlJoS0hEUzVBNlZTRHd1RlVJZTlGZld5YndaTWloWDFQbHVCanEwZWo4dmk5SlpkdnhyU2tjWnVkOUI1UjZiSnZn?oc=5",
+   "time": "2026-12-24T10:19:01+08:00",
+   "summary": ""
   },
   {
    "source": "Malaysiakini",
@@ -581,20 +595,6 @@
    "title": "Air quality and haze in Telagalangsat",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWUV3X2dOdnJ5aU00X2Q5N1RaWENwNFkwN2NhbU5heENKdFVPV2VfUlktODhBeFVMNjAtQURULXhaZ2ZOY1J6R19TTk4wYUpMQ3p0a29UUkFpXzhfMm11V2ZlUDFnX3VYcTN0SXl2NTFWOFFJOVo1VGF4SmRXRXF2Rzlaaw?oc=5",
    "time": "2026-12-22T23:41:17+08:00",
-   "summary": ""
-  },
-  {
-   "source": "Vietnam.vn",
-   "title": "ASEAN increases cooperation in controlling transboundary haze pollution.",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORnRsMDZqclN0X0JGUldWQ0M1TlRudmVRV18tSmJmLWc3WWxmdF9pX183UlhtUnFqa21sd3RmUnRkS1RTYVVjTzdKdk9ydF9ORllJRnFuYVBrUFdSR1E3MExmZ0xDR0lvVHhJSG1jMHhRbGdOSWMzM3dtZ0FKOWxNS1ZmaTB5cGRxbHFPWlVTQQ?oc=5",
-   "time": "2026-12-22T22:38:08+08:00",
-   "summary": ""
-  },
-  {
-   "source": "Vietnam.vn",
-   "title": "Vietnam proposes three measures to end transboundary haze by 2030.",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWWFUaENqZUVvYlgtQ2ExMlo2V0dWQllIN29WRjRNQXl4YTh2emZscTdRQy1OREVZd1pKZExFWUVqUXdqbEhqaGxPVXFLdEhnTVB0NFdmVG1pd1ZEbVZSQjh3cnlVTklHeU96aXh6Y0xsaXBGSGhVdGlVXzBiMy03NmJUQW52WTY4MGIyWFQ5aG5sRnJlM05kWWJB?oc=5",
-   "time": "2026-12-22T22:35:26+08:00",
    "summary": ""
   }
  ]
