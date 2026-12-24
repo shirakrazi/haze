@@ -1,30 +1,20 @@
 {
- "updated": "2026-12-25T03:00:00+08:00",
+ "updated": "2026-12-25T07:00:00+08:00",
  "psi": {
-  "west": 32,
-  "east": 38,
-  "central": 42,
+  "west": 31,
+  "east": 43,
+  "central": 40,
   "south": 39,
-  "north": 34
+  "north": 32
  },
  "pm25": {
-  "west": 6,
-  "east": 10,
-  "central": 12,
-  "south": 8,
-  "north": 9
+  "west": 9,
+  "east": 15,
+  "central": 7,
+  "south": 6,
+  "north": 4
  },
  "hist": [
-  {
-   "t": "2026-12-10T12:00:00+08:00",
-   "psi": {
-    "west": 46,
-    "east": 40,
-    "central": 49,
-    "south": 38,
-    "north": 39
-   }
-  },
   {
    "t": "2026-12-11T04:00:00+08:00",
    "psi": {
@@ -494,9 +484,19 @@
     "south": 39,
     "north": 34
    }
+  },
+  {
+   "t": "2026-12-25T07:00:00+08:00",
+   "psi": {
+    "west": 31,
+    "east": 43,
+    "central": 40,
+    "south": 39,
+    "north": 32
+   }
   }
  ],
- "newsUpdated": "2026-12-25T03:59:36+08:00",
+ "newsUpdated": "2026-12-25T07:55:52+08:00",
  "news": [
   {
    "source": "CNA",
@@ -505,6 +505,13 @@
    "time": "",
    "summary": "Added by the page owner. Open the article for CNA's full report.",
    "pinned": true
+  },
+  {
+   "source": "CNA",
+   "title": "CNA938 Rewind - When haze hits 'very unhealthy', do you need to wear your mask indoors as well? #SGToday",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNWDNuVnFMRUcxOUx2UzNlcy0ydF85WVlkRjFBc2RsSzd1STlDRTEzbVFoQ09VdXpBYlBzZnNjeFQ2b1JsbzN2b0RuUlJBeXBBV0MxaGdfb01OODExSFQzMFdIenRya2dLMkxGRW5IYVQzNjdJWVh3UWdRV0NnYXNlLXlGdlUwZE9nSWE4TWdHQmZhX3VSLVhPOE1LeXIwYlN0bVYwV1ZnSWI3MVVHbDR5eUl0bVlZOW1LUVdFWFhsQUI3dGdTR3E0QjdIV25RQUx1S3BwQ19DMERiSDByd05uQzFOUmx5Z3o1MU40UF82OUdOTE9XOUpVUzBOMHhUR3RKQnc?oc=5",
+   "time": "2026-12-25T02:53:19+08:00",
+   "summary": ""
   },
   {
    "source": "International Business Times",
@@ -588,13 +595,6 @@
    "title": "Malaysia highlights regional challenges posed by transboundary haze",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWWl2SzM5TVVKUnB3SWhTT1NXSVJaWHFZR1Via3JNSXJMRjdnVlhWZmJGQldxemRvdjNmdEJzZVh2LTdHZlZST1ZxYmpTWm9EOGM2TXdBdmNGaWJIR1FnQURrQjFlTzY2TGFJeHQ3U19WM0VGajctdTJuTjRRS0JaRmc4dlp6Wl9jbF9UbWsxb0RGb2wxLXRWOW5CVExBVlZkQnhtU1VZblptN19MWmc?oc=5",
    "time": "2026-12-23T17:45:00+08:00",
-   "summary": ""
-  },
-  {
-   "source": "Ateneo de Manila University",
-   "title": "ACRI wins EPIC Air Quality Fund award to build Cebu City's first air quality sensor network",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSmMzeWg4bzZsLUtJUzNvY0luWVI1LUpLeUVPN0hWTUg2MDVhdWRfWEREelJxZnBfWEN0ZkFEVmZNaUxMYTlJUDlQWDlfSmVkTlItTnItSENlcmlmSE02RTA3VkV5ejJvV283LURUZ3NncEg2ZmE1ektNRk5OcUwya0kxWTRMMHFQLTBsOTNOTVZ6SktkdVpoOUhMQ216bmF0T0hhbmhSM2N1Z2x5cnZZMUc2dGVLZw?oc=5",
-   "time": "2026-12-23T15:10:24+08:00",
    "summary": ""
   }
  ]
