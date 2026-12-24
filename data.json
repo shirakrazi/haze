@@ -1,30 +1,20 @@
 {
- "updated": "2026-12-24T04:00:00+08:00",
+ "updated": "2026-12-24T08:00:00+08:00",
  "psi": {
-  "west": 27,
-  "east": 32,
-  "central": 31,
+  "west": 28,
+  "east": 34,
+  "central": 33,
   "south": 35,
-  "north": 29
+  "north": 34
  },
  "pm25": {
-  "west": 9,
-  "east": 9,
-  "central": 5,
-  "south": 4,
+  "west": 10,
+  "east": 13,
+  "central": 10,
+  "south": 5,
   "north": 9
  },
  "hist": [
-  {
-   "t": "2026-12-08T12:00:00+08:00",
-   "psi": {
-    "west": 57,
-    "east": 49,
-    "central": 55,
-    "south": 39,
-    "north": 45
-   }
-  },
   {
    "t": "2026-12-08T23:00:00+08:00",
    "psi": {
@@ -494,9 +484,19 @@
     "south": 35,
     "north": 29
    }
+  },
+  {
+   "t": "2026-12-24T08:00:00+08:00",
+   "psi": {
+    "west": 28,
+    "east": 34,
+    "central": 33,
+    "south": 35,
+    "north": 34
+   }
   }
  ],
- "newsUpdated": "2026-12-24T04:04:52+08:00",
+ "newsUpdated": "2026-12-24T08:20:49+08:00",
  "news": [
   {
    "source": "CNA",
@@ -505,6 +505,13 @@
    "time": "",
    "summary": "Added by the page owner. Open the article for CNA's full report.",
    "pinned": true
+  },
+  {
+   "source": "Malaysiakini",
+   "title": "M'sia urges Asean to expedite ratification of transboundary haze centre agreement",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdzZSMDJZRTFNOExtczkxZU5lNnkweHNVc1Z1VEpMeVZuUmp4LUxfOU1VR2tOdVJicXM2TVV5d2xtNTdKVk1tamRwa2xwTlJQYndMZE8zSF9Vb2lsWmpLVDdMLURWTXFMSXFRQW1HSHNsSnlHSW5qY3VHTnluZkJ2NzU4VVhrR1RPcVlPcU14b1FDQWhsRkpsMDA0NC1qM1BGY1REM2JRR09PdEMtVUh0TGE2UmFCMGR2SnMtYTJR?oc=5",
+   "time": "2026-12-24T07:00:00+08:00",
+   "summary": ""
   },
   {
    "source": "Newswav",
@@ -588,13 +595,6 @@
    "title": "Vietnam proposes three measures to end transboundary haze by 2030.",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWWFUaENqZUVvYlgtQ2ExMlo2V0dWQllIN29WRjRNQXl4YTh2emZscTdRQy1OREVZd1pKZExFWUVqUXdqbEhqaGxPVXFLdEhnTVB0NFdmVG1pd1ZEbVZSQjh3cnlVTklHeU96aXh6Y0xsaXBGSGhVdGlVXzBiMy03NmJUQW52WTY4MGIyWFQ5aG5sRnJlM05kWWJB?oc=5",
    "time": "2026-12-22T22:35:26+08:00",
-   "summary": ""
-  },
-  {
-   "source": "联合早报",
-   "title": "Indofood Agri Resources submits documents to NEA over suspected breach of transboundary haze law",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPb05oLWNmYnBYOTVIX19Obmd1Z0FNeUJvajdvRmJpZkJmWEhQSDkxMzE4Q0tYakI0endDR0V0QXk4VU1aWk1oYVBNVExOV2NuTXk1Z2pTeGZWZzgxaVJLdlFVcENacFU5UFpfUk5MVlV0RzM2ZHZ4SnN6bWRxdmFjWUotOXRqOThjNkhadFBFeVBtemlxUjRCQjV6ZE02RDVnbl9NMmVOVHZRWjB0QlJiLXItemZGeWpIcTdhMkNCZ0xCWGxjQk5Ual9zU082a25xRXhj?oc=5",
-   "time": "2026-12-22T22:01:44+08:00",
    "summary": ""
   }
  ]
