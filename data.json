@@ -1,30 +1,20 @@
 {
- "updated": "2026-12-25T07:00:00+08:00",
+ "updated": "2026-12-25T12:00:00+08:00",
  "psi": {
   "west": 31,
-  "east": 43,
-  "central": 40,
-  "south": 39,
-  "north": 32
+  "east": 46,
+  "central": 43,
+  "south": 41,
+  "north": 34
  },
  "pm25": {
-  "west": 9,
-  "east": 15,
-  "central": 7,
-  "south": 6,
-  "north": 4
+  "west": 12,
+  "east": 20,
+  "central": 17,
+  "south": 8,
+  "north": 12
  },
  "hist": [
-  {
-   "t": "2026-12-11T04:00:00+08:00",
-   "psi": {
-    "west": 42,
-    "east": 43,
-    "central": 43,
-    "south": 32,
-    "north": 43
-   }
-  },
   {
    "t": "2026-12-11T18:00:00+08:00",
    "psi": {
@@ -494,9 +484,19 @@
     "south": 39,
     "north": 32
    }
+  },
+  {
+   "t": "2026-12-25T12:00:00+08:00",
+   "psi": {
+    "west": 31,
+    "east": 46,
+    "central": 43,
+    "south": 41,
+    "north": 34
+   }
   }
  ],
- "newsUpdated": "2026-12-25T07:55:52+08:00",
+ "newsUpdated": "2026-12-25T12:45:28+08:00",
  "news": [
   {
    "source": "CNA",
@@ -507,10 +507,24 @@
    "pinned": true
   },
   {
+   "source": "The Straits Times",
+   "title": "Transboundary Haze Pollution Act: Can it stop the haze?",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBFRDdIeDNjenV4cmYyTnJGVEt3ckg5SktYTXZkMWEzSjRzTlM5OGZmODh5bzZpc2E1YkNERHRXb2hua2FUZlZMN2plMHZJMlBfd3BWZS1vQUpXTG1SOVE?oc=5",
+   "time": "2026-12-25T09:42:39+08:00",
+   "summary": ""
+  },
+  {
    "source": "CNA",
    "title": "CNA938 Rewind - When haze hits 'very unhealthy', do you need to wear your mask indoors as well? #SGToday",
    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNWDNuVnFMRUcxOUx2UzNlcy0ydF85WVlkRjFBc2RsSzd1STlDRTEzbVFoQ09VdXpBYlBzZnNjeFQ2b1JsbzN2b0RuUlJBeXBBV0MxaGdfb01OODExSFQzMFdIenRya2dLMkxGRW5IYVQzNjdJWVh3UWdRV0NnYXNlLXlGdlUwZE9nSWE4TWdHQmZhX3VSLVhPOE1LeXIwYlN0bVYwV1ZnSWI3MVVHbDR5eUl0bVlZOW1LUVdFWFhsQUI3dGdTR3E0QjdIV25RQUx1S3BwQ19DMERiSDByd05uQzFOUmx5Z3o1MU40UF82OUdOTE9XOUpVUzBOMHhUR3RKQnc?oc=5",
    "time": "2026-12-25T02:53:19+08:00",
+   "summary": ""
+  },
+  {
+   "source": "South China Morning Post",
+   "title": "Haze isn’t inevitable in Southeast Asia, so why won’t it end?",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY2tSYmNBXzM2SUowYUpXZlBjUWV3X25aMDgwNWVNWnVVM0dWOXl1Y2dXNmVYX0RHVjdqUldERGxRWFlCekpQTF9PdURWbDE1T0lYUFp0NWx3czlMdGFhUDJYdVhUNzEtaGJkZkp0VXhIWTJkczV0VGpZdE5hLWNOUC1ZYlF1MS04STBaZUJYN0wzQ0xWVTdCM1hScExwc1VIaG1KdVJ5bW85Wko4?oc=5",
+   "time": "2026-12-25T02:00:00+08:00",
    "summary": ""
   },
   {
@@ -581,20 +595,6 @@
    "title": "CNA938 Rewind - Market Watch (12/10): Could the haze place more pressure on Indonesia's economy? #SGToday",
    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPRjdzcmFTQ19feHpSNnF4MzRlYlljN1FQdEV6N2VBaWFGNXJSeUNBTkc3U293ZmxkZHU0b0dTTDFPbDQ3SlVMNHRMN3BpNlJzWWlMT1pNZTNIMlZTQk91LUJSWlpQaE5FcVk4Z1pOdTQ0YTVwZ0xpaThUU05LQUZGZVBaOVl3dUtNNEdqNExtdUVEdUhORVdyVTFuQXZLRjY4ZWN5c2ttU2NmTzZYbHJERzV0ZXR1alY5LWRlV3B2T0JfM0Mzb2RZeEVyQnhzMzdlUVhLMW9XZXZZVllwLUxvX0N0VU5OYUZQWmRlMW1yS0xHaHV3RW5faEFTcDgtbWVu?oc=5",
    "time": "2026-12-23T20:05:48+08:00",
-   "summary": ""
-  },
-  {
-   "source": "NST Online",
-   "title": "Malaysia rolls out two systems to improve haze forecasting, fire warnings",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQU1Kc1pqeUd4UUlMSjFsTDN5UGJxSEhqZ1N4WEVDR0t0Yllacm1DVGI1anNqSU90c0t2M1YxbFk3XzZ6dVN3NlIyZmUyQ2JBZUZFNlRrVVZjVE5lTW1vTG9fU0VfNWJ0S2FfQXAxd0JDTjNnTHM5RHhNN2E1QmVjQXZxN3pmaGtkTW9LZk5ucl9BQWRhX1BiWk12TjNzck1XalByQlFXaElCQmZuRE5VS1hQbVZRYnNnSzREUNIBwgFBVV95cUxQV3p0R3FQVXhEU05iSXJGSmc4cDNpUm9SekpuUldVbVlSQTFSNmVGbDlsSmlNbTk5TmpibDkzd3VYTjl0OFR3MWJtajZCcURtMkhPZ1ZqcDJ5WVNfXzdEYWhXNFlfeV9UZ1BrZktGSHZ0RlVrUkVPb1F2R1ZRSmdHUUhuM2hLOFpaSEJ3VmJ3cFpyTV9BdzJDRjVvODdObUVUc25Ja1JVbHVHMG1XMERuRTNDMWFmLW82d3FSRVotdGJ2Zw?oc=5",
-   "time": "2026-12-23T19:11:03+08:00",
-   "summary": ""
-  },
-  {
-   "source": "www.malaysiasun.com",
-   "title": "Malaysia highlights regional challenges posed by transboundary haze",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWWl2SzM5TVVKUnB3SWhTT1NXSVJaWHFZR1Via3JNSXJMRjdnVlhWZmJGQldxemRvdjNmdEJzZVh2LTdHZlZST1ZxYmpTWm9EOGM2TXdBdmNGaWJIR1FnQURrQjFlTzY2TGFJeHQ3U19WM0VGajctdTJuTjRRS0JaRmc4dlp6Wl9jbF9UbWsxb0RGb2wxLXRWOW5CVExBVlZkQnhtU1VZblptN19MWmc?oc=5",
-   "time": "2026-12-23T17:45:00+08:00",
    "summary": ""
   }
  ]
