@@ -1,30 +1,20 @@
 {
- "updated": "2026-12-25T12:00:00+08:00",
+ "updated": "2026-12-25T19:00:00+08:00",
  "psi": {
-  "west": 31,
-  "east": 46,
-  "central": 43,
-  "south": 41,
-  "north": 34
+  "west": 35,
+  "east": 45,
+  "central": 40,
+  "south": 38,
+  "north": 35
  },
  "pm25": {
-  "west": 12,
-  "east": 20,
-  "central": 17,
-  "south": 8,
-  "north": 12
+  "west": 6,
+  "east": 6,
+  "central": 10,
+  "south": 5,
+  "north": 9
  },
  "hist": [
-  {
-   "t": "2026-12-11T18:00:00+08:00",
-   "psi": {
-    "west": 48,
-    "east": 49,
-    "central": 52,
-    "south": 43,
-    "north": 52
-   }
-  },
   {
    "t": "2026-12-12T11:00:00+08:00",
    "psi": {
@@ -494,9 +484,19 @@
     "south": 41,
     "north": 34
    }
+  },
+  {
+   "t": "2026-12-25T19:00:00+08:00",
+   "psi": {
+    "west": 35,
+    "east": 45,
+    "central": 40,
+    "south": 38,
+    "north": 35
+   }
   }
  ],
- "newsUpdated": "2026-12-25T12:45:28+08:00",
+ "newsUpdated": "2026-12-25T19:49:14+08:00",
  "news": [
   {
    "source": "CNA",
@@ -563,6 +563,13 @@
    "summary": ""
   },
   {
+   "source": "BMKG - Badan Meteorologi, Klimatologi, dan Geofisika",
+   "title": "BMKG: Government Uses Dry Ice to Disperse Haze from Forest and Land Fires in Sumatra and Kalimantan",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNV0FPbUR2TTloS19CaGpkT0s0ZXdhQ01tSEg4NnRUSFdXUFdYUUhSekJteUw4QzJwX1FhQkVOdnpHOWJJTHZxRDhweXZaeFNfclBhZkxCVVk3bER1T1dyRnE0WXVvb1Z1WVM0ZElJajhoNzNjdmZ5TVZxcS1YcXVqOG04SWstWTNEYVl1SXNzYjBmNEgwbWhNTTNxZV9QWWdvamtYRkw4QWIzb3d0eVg1bFdJSHc1U3B2aTE1WERHalljQnNVMzRYeQ?oc=5",
+   "time": "2026-12-24T08:00:05+08:00",
+   "summary": ""
+  },
+  {
    "source": "Malaysiakini",
    "title": "M'sia urges Asean to expedite ratification of transboundary haze centre agreement",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdzZSMDJZRTFNOExtczkxZU5lNnkweHNVc1Z1VEpMeVZuUmp4LUxfOU1VR2tOdVJicXM2TVV5d2xtNTdKVk1tamRwa2xwTlJQYndMZE8zSF9Vb2lsWmpLVDdMLURWTXFMSXFRQW1HSHNsSnlHSW5qY3VHTnluZkJ2NzU4VVhrR1RPcVlPcU14b1FDQWhsRkpsMDA0NC1qM1BGY1REM2JRR09PdEMtVUh0TGE2UmFCMGR2SnMtYTJR?oc=5",
@@ -588,13 +595,6 @@
    "title": "MCA urges government to prepare for El Niño’s water and haze risks",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdTczdzhuRkp5aTU0NWkxa2Y5LXVVcmZ4aGxnU0hPMUdqLWlBMDFEd1VRQXJvODdPRnViZGNIZkJrN0xZR0Z6WnpnOXJLc253ZlZOeDBzU1psS3V0UXJ3OHI2UEhpeXd6R1BFbFdSNUE5LUpxM3R3WTRQNWMwYWtacTBVOTJGSWdTb2pnSDUxUE1kamVoMmc?oc=5",
    "time": "2026-12-23T20:40:34+08:00",
-   "summary": ""
-  },
-  {
-   "source": "CNA",
-   "title": "CNA938 Rewind - Market Watch (12/10): Could the haze place more pressure on Indonesia's economy? #SGToday",
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPRjdzcmFTQ19feHpSNnF4MzRlYlljN1FQdEV6N2VBaWFGNXJSeUNBTkc3U293ZmxkZHU0b0dTTDFPbDQ3SlVMNHRMN3BpNlJzWWlMT1pNZTNIMlZTQk91LUJSWlpQaE5FcVk4Z1pOdTQ0YTVwZ0xpaThUU05LQUZGZVBaOVl3dUtNNEdqNExtdUVEdUhORVdyVTFuQXZLRjY4ZWN5c2ttU2NmTzZYbHJERzV0ZXR1alY5LWRlV3B2T0JfM0Mzb2RZeEVyQnhzMzdlUVhLMW9XZXZZVllwLUxvX0N0VU5OYUZQWmRlMW1yS0xHaHV3RW5faEFTcDgtbWVu?oc=5",
-   "time": "2026-12-23T20:05:48+08:00",
    "summary": ""
   }
  ]
