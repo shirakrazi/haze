@@ -1,30 +1,20 @@
 {
- "updated": "2026-12-26T02:00:00+08:00",
+ "updated": "2026-12-26T07:00:00+08:00",
  "psi": {
   "west": 29,
-  "east": 43,
-  "central": 37,
-  "south": 33,
-  "north": 36
+  "east": 35,
+  "central": 39,
+  "south": 32,
+  "north": 35
  },
  "pm25": {
   "west": 3,
   "east": 7,
   "central": 9,
-  "south": 7,
-  "north": 9
+  "south": 4,
+  "north": 5
  },
  "hist": [
-  {
-   "t": "2026-12-12T23:00:00+08:00",
-   "psi": {
-    "west": 41,
-    "east": 33,
-    "central": 38,
-    "south": 34,
-    "north": 29
-   }
-  },
   {
    "t": "2026-12-13T15:00:00+08:00",
    "psi": {
@@ -494,9 +484,19 @@
     "south": 33,
     "north": 36
    }
+  },
+  {
+   "t": "2026-12-26T07:00:00+08:00",
+   "psi": {
+    "west": 29,
+    "east": 35,
+    "central": 39,
+    "south": 32,
+    "north": 35
+   }
   }
  ],
- "newsUpdated": "2026-12-26T02:21:28+08:00",
+ "newsUpdated": "2026-12-26T07:07:57+08:00",
  "news": [
   {
    "source": "CNA",
@@ -507,10 +507,24 @@
    "pinned": true
   },
   {
+   "source": "CNA",
+   "title": "CNA938 Rewind - Market Watch (12/10): Could the haze place more pressure on Indonesia's economy? #SGToday",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVi01dFNZanA3VzRYWlB2Yi0tY01OLVBZc1BoWkt1MzRwQ2NqODBpZEVaaVZoaGk4ZF8yaTN6WHllMEIwYndlODdCWHlMQ2xlN2Y5dEt1aDdEOGEtYktFZ0xpRFdJV1ZqdzZTWmdSU09iRl9RRHMyd2dnQjRRQXNvMG0xbXRhSEpXaXZWMzBZbF9UZjJZTldqWjZ1aWtHTHNyQ0VwT21semNMV25OWUxWZFg1blBNMzNxdEx3dGVGVmV4eFl2ZEdUR2ZLSkgtbDhVeGRxeFZyNXdLZ2Zwc2c?oc=5",
+   "time": "2026-12-25T20:00:15+08:00",
+   "summary": ""
+  },
+  {
    "source": "The Straits Times",
    "title": "Singapore haze law: Amendments will be made at next Parliament sitting",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mYWNkaDU3aGd6b2tySXJCVFpucXV0TnpPLXRnU2p2RUxqVHI3RVVhNXp4aG1iYktGR2ZObElQTWtvNnhfV1dvOERxeGg3M2VVS1FNU0lPd3lRUDBRX0E?oc=5",
    "time": "2026-12-25T18:04:43+08:00",
+   "summary": ""
+  },
+  {
+   "source": "DD News",
+   "title": "Toxic haze splits ASEAN, sparks diplomatic showdown",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdzhWNzFVRHV3NE5iNTd5LXVoejM1Rng4X2MyeF9ndkw1dlloRjQ2UDgxelF3U2gyZzF4TXhOVXIyZzZiNlJkdzVFa1hYQlMzQ2drcXBtRV8zaGJCRFQ1YWZiLTBHU284cFB0eDRRTWJvQkl1NUdYcDRfRU44TjRXWDRB?oc=5",
+   "time": "2026-12-25T12:45:25+08:00",
    "summary": ""
   },
   {
@@ -556,6 +570,13 @@
    "summary": ""
   },
   {
+   "source": "RGE (Royal Golden Eagle) Group",
+   "title": "APRIL Participates in Singapore’s Inaugural Haze Exhibition",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPN08zQV8zWkVkN2taSWo5UHVhWkROajR6ci1ZQkFRQnpWb29GT2tLdE4tMFVkQ3NNdHdnMnZOeGtlZ3ppeG9xa0VJVERyU2Z6RVpCVkZzYUtWaVByZk9RNXVOOERzNDVVb3RDZzNGZ01YdS16clhBdXgxOW1PS3ZaeUxmZjlfUzJSMm5xZVU4QVR4bnVTWHR4QTdjTTlEOUR0?oc=5",
+   "time": "2026-12-24T16:25:27+08:00",
+   "summary": ""
+  },
+  {
    "source": "South China Morning Post",
    "title": "Choking haze, deadly floods and failed talks: how 2026 pushed Asia to the brink",
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdkJUZ1RGak1RcUZBaHlfdHROLTM5WFl0T201NGxfSzNNYVBlRXJQX0U2dlFfZnlXQkVvVWc0RDhhRHNuT0xkajV5Y3dhc2xnYU85U09yZDVGVVlRUkZJM1h4Z0RqRFlaczVpQWI5WjBYMHQwTzVoMEJXNW5EcGU3MWFXSVFqWTQ3NVlVdklUVEtxcUZzMnoxNjBScTdSd0V1ZXM0ZUExRXdTYVFUS04wZXZGMHB4WlFTZXhRY3RxOWQ3azlnZWVUdjE0aThJdXNTU3fSAdIBQVVfeXFMTlZNdWRvQUZ3WDZ3WXV2RGFFejRRNFJWTWdKdzMwNnNwaC1tYkhwT0FXajFjalFNNDRBZW1JaU96clh0akNiVG9wd0htMHNPSHh2VUJsNkJKVjQ4QWZocXlpa1hQcVk5akFZRk5id3lIc3FFSnhWdVNYSlpFMkJnSXFJNjVBUE9kLVFSYmxOMGcxWmQxVXpzNnE5OUVmeDM4MDlndVh3dGNFVmpCYVE0MVhWcTdmWGcwRGliQkc0QW9UdVNOZkVNLXdXRWcwSjVxTC1R?oc=5",
@@ -574,13 +595,6 @@
    "title": "BMKG: Government Uses Dry Ice to Disperse Haze from Forest and Land Fires in Sumatra and Kalimantan",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNV0FPbUR2TTloS19CaGpkT0s0ZXdhQ01tSEg4NnRUSFdXUFdYUUhSekJteUw4QzJwX1FhQkVOdnpHOWJJTHZxRDhweXZaeFNfclBhZkxCVVk3bER1T1dyRnE0WXVvb1Z1WVM0ZElJajhoNzNjdmZ5TVZxcS1YcXVqOG04SWstWTNEYVl1SXNzYjBmNEgwbWhNTTNxZV9QWWdvamtYRkw4QWIzb3d0eVg1bFdJSHc1U3B2aTE1WERHalljQnNVMzRYeQ?oc=5",
    "time": "2026-12-24T08:00:05+08:00",
-   "summary": ""
-  },
-  {
-   "source": "Malaysiakini",
-   "title": "M'sia urges Asean to expedite ratification of transboundary haze centre agreement",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdzZSMDJZRTFNOExtczkxZU5lNnkweHNVc1Z1VEpMeVZuUmp4LUxfOU1VR2tOdVJicXM2TVV5d2xtNTdKVk1tamRwa2xwTlJQYndMZE8zSF9Vb2lsWmpLVDdMLURWTXFMSXFRQW1HSHNsSnlHSW5qY3VHTnluZkJ2NzU4VVhrR1RPcVlPcU14b1FDQWhsRkpsMDA0NC1qM1BGY1REM2JRR09PdEMtVUh0TGE2UmFCMGR2SnMtYTJR?oc=5",
-   "time": "2026-12-24T07:00:00+08:00",
    "summary": ""
   }
  ]
