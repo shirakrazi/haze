@@ -1,30 +1,20 @@
 {
- "updated": "2026-12-26T10:00:00+08:00",
+ "updated": "2026-12-26T17:00:00+08:00",
  "psi": {
-  "west": 26,
-  "east": 33,
-  "central": 35,
-  "south": 29,
-  "north": 32
+  "west": 22,
+  "east": 30,
+  "central": 29,
+  "south": 26,
+  "north": 28
  },
  "pm25": {
-  "west": 5,
-  "east": 6,
-  "central": 6,
-  "south": 4,
-  "north": 6
+  "west": 13,
+  "east": 4,
+  "central": 9,
+  "south": 7,
+  "north": 5
  },
  "hist": [
-  {
-   "t": "2026-12-14T07:00:00+08:00",
-   "psi": {
-    "west": 43,
-    "east": 34,
-    "central": 37,
-    "south": 28,
-    "north": 31
-   }
-  },
   {
    "t": "2026-12-14T18:00:00+08:00",
    "psi": {
@@ -494,9 +484,19 @@
     "south": 29,
     "north": 32
    }
+  },
+  {
+   "t": "2026-12-26T17:00:00+08:00",
+   "psi": {
+    "west": 22,
+    "east": 30,
+    "central": 29,
+    "south": 26,
+    "north": 28
+   }
   }
  ],
- "newsUpdated": "2026-12-26T10:59:15+08:00",
+ "newsUpdated": "2026-12-26T17:27:28+08:00",
  "news": [
   {
    "source": "CNA",
@@ -567,20 +567,6 @@
    "title": "Singapore’s viral highlights: minister’s Dear You slip, haze row and AI risks",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaDBpeU1SN2ZNcVFpejZJbktFRVlPNERfbUQ0UVRRR25ST1o0Z2VDY2hjUWtBQlVpaWhoSHBQS3FZNkpmcjV0Z1dqbnRPajdna09rcEVkX0RzOVdZWmM5ZzYtal9VcXpKWmdUUTlUMFZGTXFMSkg1OFBvd1ItcEVmeXRfUkc1bDhpMkJTaVJmYjVZaW5TOU9XMWdNODB3clRpR0U4Ym02N0hPcWRkRGxTbkNTVDYyY0dMdm5xQ0xPczdHUnY0SXJDV2hIWVdzMUHSAc8BQVVfeXFMTUpUQTBOY1JtUDdPUmxhZzJFMjNmYl94Wlc0bHFNUXowMHBVenJjb3haWE42SWVEel9WQkNTdHgxS0t4NWYxRUFJY2M3bFJRVWVTcmt5blNzZjZKUC1oWkZBMnc1MldwLXRZLXplUkx5OGtrN19zTzlKdGhDZDdZQmlCUGZ6WUFUVHpNb2ZwdlRSaG5tbmF1STlwbHZLb3NtdEFuVTV5T0tTdmhVRHpMaEZESDg0TGx2V2dTQkJLeDRvWEViYllMUkIzXy1INEhJ?oc=5",
    "time": "2026-12-24T18:00:08+08:00",
-   "summary": ""
-  },
-  {
-   "source": "RGE (Royal Golden Eagle) Group",
-   "title": "APRIL Participates in Singapore’s Inaugural Haze Exhibition",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPN08zQV8zWkVkN2taSWo5UHVhWkROajR6ci1ZQkFRQnpWb29GT2tLdE4tMFVkQ3NNdHdnMnZOeGtlZ3ppeG9xa0VJVERyU2Z6RVpCVkZzYUtWaVByZk9RNXVOOERzNDVVb3RDZzNGZ01YdS16clhBdXgxOW1PS3ZaeUxmZjlfUzJSMm5xZVU4QVR4bnVTWHR4QTdjTTlEOUR0?oc=5",
-   "time": "2026-12-24T16:25:27+08:00",
-   "summary": ""
-  },
-  {
-   "source": "South China Morning Post",
-   "title": "Choking haze, deadly floods and failed talks: how 2026 pushed Asia to the brink",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdkJUZ1RGak1RcUZBaHlfdHROLTM5WFl0T201NGxfSzNNYVBlRXJQX0U2dlFfZnlXQkVvVWc0RDhhRHNuT0xkajV5Y3dhc2xnYU85U09yZDVGVVlRUkZJM1h4Z0RqRFlaczVpQWI5WjBYMHQwTzVoMEJXNW5EcGU3MWFXSVFqWTQ3NVlVdklUVEtxcUZzMnoxNjBScTdSd0V1ZXM0ZUExRXdTYVFUS04wZXZGMHB4WlFTZXhRY3RxOWQ3azlnZWVUdjE0aThJdXNTU3fSAdIBQVVfeXFMTlZNdWRvQUZ3WDZ3WXV2RGFFejRRNFJWTWdKdzMwNnNwaC1tYkhwT0FXajFjalFNNDRBZW1JaU96clh0akNiVG9wd0htMHNPSHh2VUJsNkJKVjQ4QWZocXlpa1hQcVk5akFZRk5id3lIc3FFSnhWdVNYSlpFMkJnSXFJNjVBUE9kLVFSYmxOMGcxWmQxVXpzNnE5OUVmeDM4MDlndVh3dGNFVmpCYVE0MVhWcTdmWGcwRGliQkc0QW9UdVNOZkVNLXdXRWcwSjVxTC1R?oc=5",
-   "time": "2026-12-24T13:00:09+08:00",
    "summary": ""
   }
  ]
