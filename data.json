@@ -1,30 +1,20 @@
 {
- "updated": "2026-12-28T00:00:00+08:00",
+ "updated": "2026-12-28T04:00:00+08:00",
  "psi": {
-  "west": 22,
-  "east": 29,
-  "central": 29,
-  "south": 28,
-  "north": 23
+  "west": 20,
+  "east": 27,
+  "central": 31,
+  "south": 29,
+  "north": 22
  },
  "pm25": {
-  "west": 4,
+  "west": 3,
   "east": 7,
-  "central": 8,
-  "south": 15,
+  "central": 7,
+  "south": 4,
   "north": 7
  },
  "hist": [
-  {
-   "t": "2026-12-17T16:00:00+08:00",
-   "psi": {
-    "west": 24,
-    "east": 34,
-    "central": 28,
-    "south": 28,
-    "north": 32
-   }
-  },
   {
    "t": "2026-12-17T23:00:00+08:00",
    "psi": {
@@ -494,9 +484,19 @@
     "south": 28,
     "north": 23
    }
+  },
+  {
+   "t": "2026-12-28T04:00:00+08:00",
+   "psi": {
+    "west": 20,
+    "east": 27,
+    "central": 31,
+    "south": 29,
+    "north": 22
+   }
   }
  ],
- "newsUpdated": "2026-12-28T00:10:25+08:00",
+ "newsUpdated": "2026-12-28T04:39:38+08:00",
  "news": [
   {
    "source": "CNA",
@@ -507,10 +507,24 @@
    "pinned": true
   },
   {
+   "source": "The Straits Times",
+   "title": "Thailand could face five months of PM2.5 haze from January 2027",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNWctM0todW5yTEhyU0lFQ2xvXzYyWTJUYVZZZ0dvVGRQVk84cnNGZFVaLVUxZk9tcjFBdnBIMW5hbUhUcFdXaVpVN2FwNUtac0FsWnVnVTZwVi1qWFZaa3RBN3g3eWhfN09ZN2o4d0NiNV9Tc21yRlNGOGtTRHNQYkdUWTh6MjFiMFBKdE1IdVhOZXhGNHJ4ODdzU3k5cHllZUNHYmFNZ0Q?oc=5",
+   "time": "2026-12-27T20:55:00+08:00",
+   "summary": ""
+  },
+  {
    "source": "South China Morning Post",
    "title": "Political shake-ups, a dialect debate and choking haze: Singapore’s 2026",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPS20wSllSZlNMTXFTVjlmTUFWQndvYnZ5TElpQ2k1eHN6VG9xNlpvMkVENDNxbExNODU2Y2xiR0FBSWxRd2h2QjZUTjhvdml6aFFDbUgyNUkyckxnRktUcGxUU21yTDhBUGU1MnlIS1J2SEY5SmtsVmVLM1pxUlhweXo1eUo4WER2clNfVDcxZHhFdEFxZk9XRDNnUldVRWRtUG1nczFCWTQyNEhyX2RqUFRTU2habGxNZzVlXzc2dkdFUVV5U003ZdIByAFBVV95cUxPZWo3VFpEZjFmN2t1WWZqMDlVY0FSRWhfNGxyYmZMbWt2dTFMM2ZWV21xVUJZbVp4TC1pVWVDX25ueU1tMDUzamRlTGdreE5hNXZ3S0p2blE1Z3pncXJTMkI4RUt6LVpxY2xoQVhqVElnUkQtcTRVSnQ3TGl3RFFvczZDTFZwdEkyWDVSbnp5QlVqZ0ZmX1hqQjVlQ2JXdldaVlpsV0NqcnR2WWE3V2NUUWpjc2lmRGtFV2xWbnFlV09VSm1UTGN5Vg?oc=5",
    "time": "2026-12-27T11:00:10+08:00",
+   "summary": ""
+  },
+  {
+   "source": "CNA",
+   "title": "CNA938 Rewind - When haze hits 'very unhealthy', do you need to wear your mask indoors as well? #SGToday",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOVjk0M3VmYkxrMWo0c1ljT0RYS0kydktGcFhDYUVVQzYzdlNqTm5MRXlOanZKYmhFU1VkRE00ckhRdUhnOFVUWllBTjNyNUc4LWlLS1BrTzNYVlZLeWhEb0JaWXNndk02UHJhWFVzQUJobkw4eTd1X0VmZzl5ZTNuRldScDdvQmZINTNQc3Mwa3ZPX052S0c0dks1WkRMUUU3ZVdYUE5VR0d1UEpfMUw0S0NXZWhJY3VPTU5qVjl0emdCeGE0a0pQU2xubnNtTFcyOEVBR0pkNmEwaW9ZeW94eHNaZGZ6LXFmeUxSQ2Rrb2RXUXg3LWtJeHJkZU84a0VxUHc?oc=5",
+   "time": "2026-12-27T10:37:42+08:00",
    "summary": ""
   },
   {
