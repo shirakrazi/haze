@@ -1,30 +1,20 @@
 {
- "updated": "2026-12-27T10:00:00+08:00",
+ "updated": "2026-12-27T17:00:00+08:00",
  "psi": {
-  "west": 27,
-  "east": 33,
-  "central": 32,
-  "south": 30,
-  "north": 31
+  "west": 24,
+  "east": 29,
+  "central": 33,
+  "south": 28,
+  "north": 29
  },
  "pm25": {
-  "west": 6,
-  "east": 3,
-  "central": 7,
-  "south": 5,
-  "north": 4
+  "west": 4,
+  "east": 5,
+  "central": 4,
+  "south": 4,
+  "north": 3
  },
  "hist": [
-  {
-   "t": "2026-12-17T06:00:00+08:00",
-   "psi": {
-    "west": 28,
-    "east": 31,
-    "central": 35,
-    "south": 32,
-    "north": 31
-   }
-  },
   {
    "t": "2026-12-17T10:00:00+08:00",
    "psi": {
@@ -494,9 +484,19 @@
     "south": 30,
     "north": 31
    }
+  },
+  {
+   "t": "2026-12-27T17:00:00+08:00",
+   "psi": {
+    "west": 24,
+    "east": 29,
+    "central": 33,
+    "south": 28,
+    "north": 29
+   }
   }
  ],
- "newsUpdated": "2026-12-27T10:21:57+08:00",
+ "newsUpdated": "2026-12-27T17:12:48+08:00",
  "news": [
   {
    "source": "CNA",
@@ -505,6 +505,13 @@
    "time": "",
    "summary": "Added by the page owner. Open the article for CNA's full report.",
    "pinned": true
+  },
+  {
+   "source": "South China Morning Post",
+   "title": "Political shake-ups, a dialect debate and choking haze: Singapore’s 2026",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPS20wSllSZlNMTXFTVjlmTUFWQndvYnZ5TElpQ2k1eHN6VG9xNlpvMkVENDNxbExNODU2Y2xiR0FBSWxRd2h2QjZUTjhvdml6aFFDbUgyNUkyckxnRktUcGxUU21yTDhBUGU1MnlIS1J2SEY5SmtsVmVLM1pxUlhweXo1eUo4WER2clNfVDcxZHhFdEFxZk9XRDNnUldVRWRtUG1nczFCWTQyNEhyX2RqUFRTU2habGxNZzVlXzc2dkdFUVV5U003ZdIByAFBVV95cUxPZWo3VFpEZjFmN2t1WWZqMDlVY0FSRWhfNGxyYmZMbWt2dTFMM2ZWV21xVUJZbVp4TC1pVWVDX25ueU1tMDUzamRlTGdreE5hNXZ3S0p2blE1Z3pncXJTMkI4RUt6LVpxY2xoQVhqVElnUkQtcTRVSnQ3TGl3RFFvczZDTFZwdEkyWDVSbnp5QlVqZ0ZmX1hqQjVlQ2JXdldaVlpsV0NqcnR2WWE3V2NUUWpjc2lmRGtFV2xWbnFlV09VSm1UTGN5Vg?oc=5",
+   "time": "2026-12-27T11:00:10+08:00",
+   "summary": ""
   },
   {
    "source": "IQAir",
@@ -532,13 +539,6 @@
    "title": "Singapore haze law: Amendments will be made at next Parliament sitting",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mYWNkaDU3aGd6b2tySXJCVFpucXV0TnpPLXRnU2p2RUxqVHI3RVVhNXp4aG1iYktGR2ZObElQTWtvNnhfV1dvOERxeGg3M2VVS1FNU0lPd3lRUDBRX0E?oc=5",
    "time": "2026-12-25T18:04:43+08:00",
-   "summary": ""
-  },
-  {
-   "source": "DD News",
-   "title": "Toxic haze splits ASEAN, sparks diplomatic showdown",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdzhWNzFVRHV3NE5iNTd5LXVoejM1Rng4X2MyeF9ndkw1dlloRjQ2UDgxelF3U2gyZzF4TXhOVXIyZzZiNlJkdzVFa1hYQlMzQ2drcXBtRV8zaGJCRFQ1YWZiLTBHU284cFB0eDRRTWJvQkl1NUdYcDRfRU44TjRXWDRB?oc=5",
-   "time": "2026-12-25T12:45:25+08:00",
    "summary": ""
   }
  ]
