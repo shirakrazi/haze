@@ -1,30 +1,20 @@
 {
- "updated": "2026-12-27T17:00:00+08:00",
+ "updated": "2026-12-28T00:00:00+08:00",
  "psi": {
-  "west": 24,
+  "west": 22,
   "east": 29,
-  "central": 33,
+  "central": 29,
   "south": 28,
-  "north": 29
+  "north": 23
  },
  "pm25": {
   "west": 4,
-  "east": 5,
-  "central": 4,
-  "south": 4,
-  "north": 3
+  "east": 7,
+  "central": 8,
+  "south": 15,
+  "north": 7
  },
  "hist": [
-  {
-   "t": "2026-12-17T10:00:00+08:00",
-   "psi": {
-    "west": 25,
-    "east": 32,
-    "central": 30,
-    "south": 30,
-    "north": 31
-   }
-  },
   {
    "t": "2026-12-17T16:00:00+08:00",
    "psi": {
@@ -494,9 +484,19 @@
     "south": 28,
     "north": 29
    }
+  },
+  {
+   "t": "2026-12-28T00:00:00+08:00",
+   "psi": {
+    "west": 22,
+    "east": 29,
+    "central": 29,
+    "south": 28,
+    "north": 23
+   }
   }
  ],
- "newsUpdated": "2026-12-27T17:12:48+08:00",
+ "newsUpdated": "2026-12-28T00:10:25+08:00",
  "news": [
   {
    "source": "CNA",
@@ -525,20 +525,6 @@
    "title": "CNA938 Rewind - #HazeHealth: Rainy days may seem to result in \"cleaner\" air, but it's not a haze silver bullet",
    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNbnZVMnc0UlpnTVpaa3J4NFBrSERBZDFPNXVRbmw5Rmw1RXFPTDhWaUlvVUpLXzBPdU45VUo2d3A0dE9XcFRrTm44UTByeWdFb0RBMmk2RjNpakJ6SVA3OHZ3U2hSSGNkNU5wTnV1YU1RRWh5dGZPc2xiOW9YRld0RU1fQnpaS3BfOWpONmpOc0FGblZVN09kZEkwaFVDYXNYcXo4dXZFRzBwOU12bXFjVHZvd2VWdHJxMUR2eFZaZjllaFdkU0xIMU1SWVZQY29qNDUxUGh6SGU4LVp0Tk5CejlfaVhzQTdNNURoNlVmUVo5SGVEOWVnenhQQzhrUEJEOHktUA?oc=5",
    "time": "2026-12-26T14:49:46+08:00",
-   "summary": ""
-  },
-  {
-   "source": "CNA",
-   "title": "CNA938 Rewind - Market Watch (12/10): Could the haze place more pressure on Indonesia's economy? #SGToday",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVi01dFNZanA3VzRYWlB2Yi0tY01OLVBZc1BoWkt1MzRwQ2NqODBpZEVaaVZoaGk4ZF8yaTN6WHllMEIwYndlODdCWHlMQ2xlN2Y5dEt1aDdEOGEtYktFZ0xpRFdJV1ZqdzZTWmdSU09iRl9RRHMyd2dnQjRRQXNvMG0xbXRhSEpXaXZWMzBZbF9UZjJZTldqWjZ1aWtHTHNyQ0VwT21semNMV25OWUxWZFg1blBNMzNxdEx3dGVGVmV4eFl2ZEdUR2ZLSkgtbDhVeGRxeFZyNXdLZ2Zwc2c?oc=5",
-   "time": "2026-12-25T20:00:15+08:00",
-   "summary": ""
-  },
-  {
-   "source": "The Straits Times",
-   "title": "Singapore haze law: Amendments will be made at next Parliament sitting",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mYWNkaDU3aGd6b2tySXJCVFpucXV0TnpPLXRnU2p2RUxqVHI3RVVhNXp4aG1iYktGR2ZObElQTWtvNnhfV1dvOERxeGg3M2VVS1FNU0lPd3lRUDBRX0E?oc=5",
-   "time": "2026-12-25T18:04:43+08:00",
    "summary": ""
   }
  ]
