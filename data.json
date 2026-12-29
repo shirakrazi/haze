@@ -1,30 +1,20 @@
 {
- "updated": "2026-12-30T00:00:00+08:00",
+ "updated": "2026-12-30T06:00:00+08:00",
  "psi": {
-  "west": 25,
-  "east": 27,
-  "central": 26,
-  "south": 26,
-  "north": 30
+  "west": 29,
+  "east": 36,
+  "central": 32,
+  "south": 35,
+  "north": 32
  },
  "pm25": {
-  "west": 7,
-  "east": 13,
-  "central": 7,
-  "south": 6,
-  "north": 14
+  "west": 10,
+  "east": 18,
+  "central": 10,
+  "south": 13,
+  "north": 11
  },
  "hist": [
-  {
-   "t": "2026-12-19T04:00:00+08:00",
-   "psi": {
-    "west": 41,
-    "east": 28,
-    "central": 36,
-    "south": 30,
-    "north": 25
-   }
-  },
   {
    "t": "2026-12-19T07:00:00+08:00",
    "psi": {
@@ -494,9 +484,19 @@
     "south": 26,
     "north": 30
    }
+  },
+  {
+   "t": "2026-12-30T06:00:00+08:00",
+   "psi": {
+    "west": 29,
+    "east": 36,
+    "central": 32,
+    "south": 35,
+    "north": 32
+   }
   }
  ],
- "newsUpdated": "2026-12-30T00:41:54+08:00",
+ "newsUpdated": "2026-12-30T06:25:41+08:00",
  "news": [
   {
    "source": "CNA",
@@ -522,6 +522,13 @@
   },
   {
    "source": "IQAir",
+   "title": "Simanggang Air Quality Index (AQI), Haze and Malaysia Air Pollution",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtYWxRWXE3b2ZCbmg2VTBlbFBkSWlSSTBMT2Y0blQ3dlJtNWpwLVVvY1ZVeXdza3R0NVlXdWtPNGdha3ZySkVLZUtncHd4bklWQWQ2TG5OMmc1T3MwaUdOR3lHTDVpYkY1aWExZ0JmVkRZR0d0a1E?oc=5",
+   "time": "2026-12-29T05:27:07+08:00",
+   "summary": ""
+  },
+  {
+   "source": "IQAir",
    "title": "Air quality and haze in Waipare",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84cl9NRllZWEZVYkZ1ZFE2djNhSmlId1ZaMnFDMmJnZC1xb1IzU1ltOVhWdVQxbXBHaU5UMURwb21IaUVVSGVNZmZvdmJpXzJRTmdOTlEwTWpBay1kREEtOXY3Z2F2MGV6cU5FMk9nQlNRbUFYSW9KTnpJYnVxTk0?oc=5",
    "time": "2026-12-29T03:48:26+08:00",
@@ -532,13 +539,6 @@
    "title": "Air quality and haze in Kedondong",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9WamM3M3h3ckhQdlFwd2pVY3RsaklmanR1Yjc3TE5JSnJpWk15UlBOTzJGbUJfNm9MN0ZUWU9ubW93SWJUY09FSEFfQVFCbUE5ZjNIVklrcDhULWl2VnpTVkVrNWNoQVZDV2RMX3d1T0p2dw?oc=5",
    "time": "2026-12-29T03:28:21+08:00",
-   "summary": ""
-  },
-  {
-   "source": "IQAir",
-   "title": "Air quality and haze in Long Layu",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZVNfc2Rqa0hMdVRTUHFUUUpKT0ZZQ2ZnTVZnVU1pc3VEekZ2TzdrRnJTNHFBdjkzNm1pa05Qc0hreENfLVBaR3A4V1Nkc3RRRWFTcTBCRW9Jb3lwWFBPQ05GaE1VQUJVNmJCVGRCMW5DMVZQc3RCbm11Y3k1TVNBNThB?oc=5",
-   "time": "2026-12-29T02:55:23+08:00",
    "summary": ""
   },
   {
