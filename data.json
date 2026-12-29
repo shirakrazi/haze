@@ -1,30 +1,20 @@
 {
- "updated": "2026-12-29T09:00:00+08:00",
+ "updated": "2026-12-29T16:00:00+08:00",
  "psi": {
-  "west": 22,
-  "east": 19,
-  "central": 26,
-  "south": 20,
-  "north": 31
+  "west": 23,
+  "east": 22,
+  "central": 21,
+  "south": 22,
+  "north": 26
  },
  "pm25": {
-  "west": 4,
-  "east": 4,
-  "central": 4,
-  "south": 5,
-  "north": 6
+  "west": 5,
+  "east": 3,
+  "central": 6,
+  "south": 6,
+  "north": 5
  },
  "hist": [
-  {
-   "t": "2026-12-18T16:00:00+08:00",
-   "psi": {
-    "west": 32,
-    "east": 28,
-    "central": 36,
-    "south": 25,
-    "north": 25
-   }
-  },
   {
    "t": "2026-12-18T23:00:00+08:00",
    "psi": {
@@ -494,9 +484,19 @@
     "south": 20,
     "north": 31
    }
+  },
+  {
+   "t": "2026-12-29T16:00:00+08:00",
+   "psi": {
+    "west": 23,
+    "east": 22,
+    "central": 21,
+    "south": 22,
+    "north": 26
+   }
   }
  ],
- "newsUpdated": "2026-12-29T09:12:18+08:00",
+ "newsUpdated": "2026-12-29T16:20:01+08:00",
  "news": [
   {
    "source": "CNA",
@@ -514,24 +514,31 @@
    "summary": ""
   },
   {
-   "source": "IQAir",
-   "title": "Air quality and haze in Serpong",
-   "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQN3R3S1Z5QkZCWFRaNERpLWJVb2tzbWFsSmc5UTA1MWNQTUhCX0dfUjUwbl9aWXVad2NMQ0ZPbEFaLUEySEpZdndwMkNMREhvMzRTWWVJc1B0azBlTUF6WGFiY0JNQUtTR1YxUUY1cjFYMHBZOHpseHk1VUU4blE4NGg4Zld4S0NLWS1Gcml1Z2VwM0plamZQSXVsdlBDMXdCMVoyMDBYOE1od1lIazBtcUNTVWMyeklvUDc0UWFPNG1aV2xnaVdZTGt4OF95czB2enlJSjhVeGRjSGtRT1RQXzQ3WWN5OFdBeWlZUk53Mjhsa1Jwem9PUjVuWUhZSU9YYXBTSldodGYzRlBZR3lTTVNJTUsyYU90bUFFOVV0S2lzR2ZaZVdGNC11VGEzYUVPRlpZ?oc=5",
-   "time": "2026-12-28T18:37:11+08:00",
+   "source": "CNA",
+   "title": "CNA938 Rewind - Market Watch (12/10): Could the haze place more pressure on Indonesia's economy? #SGToday",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPTC02aTluYnE1bjE3Vld3Ti1ZaWx2cl9HdV9lRldqbmtaTHpSLXVFSkd2dkgxdTV3aDFrcUpyaThTd3JvTVUtNlpkOHk3blNVRktnY0ZZWUZjVjE0TjVBanVFSE55R0lZVXI5YXlRNjRZNnVFenYtYWdCM0c1OXVVcEdhd081UTFPZS0xV3J1ejlLWGpJQThwR0Q3R3J6VlEtaGI5MW1PNm9zaU02QlQzamJzckVzQ2xoQWFPdTB3cUdGQ2Q1cVhIZ012SnFUV0x3SmZzNnBxTTB3aHlIRklHcXVSaU41T0poU2ZPU1I3TGMyNVp1WEdoMEx1SHprdw?oc=5",
+   "time": "2026-12-29T05:01:37+08:00",
    "summary": ""
   },
   {
    "source": "IQAir",
-   "title": "Air quality and haze in Pulautemiang",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5NclBLNTNtU0pqWE5wMk9fNXZNcHpyR3RyTXNZbzRoYXNDSVNQVEtWZ1UyQ0R5enZOQTdrdXlYaHItSTNxY2k0a200cEdUakpJbHVjMnd2U2VKZDU1akY4R0ZuWDdISGl1dFJEQXhzWjJCRGs?oc=5",
-   "time": "2026-12-28T17:45:10+08:00",
+   "title": "Air quality and haze in Waipare",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84cl9NRllZWEZVYkZ1ZFE2djNhSmlId1ZaMnFDMmJnZC1xb1IzU1ltOVhWdVQxbXBHaU5UMURwb21IaUVVSGVNZmZvdmJpXzJRTmdOTlEwTWpBay1kREEtOXY3Z2F2MGV6cU5FMk9nQlNRbUFYSW9KTnpJYnVxTk0?oc=5",
+   "time": "2026-12-29T03:48:26+08:00",
    "summary": ""
   },
   {
    "source": "IQAir",
-   "title": "Air quality and haze in Gadingrejo",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1vdHRHeW1DVHNmWG1ta2o5NHloN1RaMmVDTVlvMi0wN3FIZ1g0YlY2V1hsVjlQU1lPaDYtbTYwOXJwZkJJalRxMlRla1RJZ25vR2hKZzFFamFhTHFFVjdhVlljRjQtaFduVVlvZG1mVXh0MkZEUE04?oc=5",
-   "time": "2026-12-28T15:57:03+08:00",
+   "title": "Air quality and haze in Kedondong",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9WamM3M3h3ckhQdlFwd2pVY3RsaklmanR1Yjc3TE5JSnJpWk15UlBOTzJGbUJfNm9MN0ZUWU9ubW93SWJUY09FSEFfQVFCbUE5ZjNIVklrcDhULWl2VnpTVkVrNWNoQVZDV2RMX3d1T0p2dw?oc=5",
+   "time": "2026-12-29T03:28:21+08:00",
+   "summary": ""
+  },
+  {
+   "source": "IQAir",
+   "title": "Air quality and haze in Long Layu",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZVNfc2Rqa0hMdVRTUHFUUUpKT0ZZQ2ZnTVZnVU1pc3VEekZ2TzdrRnJTNHFBdjkzNm1pa05Qc0hreENfLVBaR3A4V1Nkc3RRRWFTcTBCRW9Jb3lwWFBPQ05GaE1VQUJVNmJCVGRCMW5DMVZQc3RCbm11Y3k1TVNBNThB?oc=5",
+   "time": "2026-12-29T02:55:23+08:00",
    "summary": ""
   },
   {
@@ -546,20 +553,6 @@
    "title": "Thailand could face five months of PM2.5 haze from January 2027",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNWctM0todW5yTEhyU0lFQ2xvXzYyWTJUYVZZZ0dvVGRQVk84cnNGZFVaLVUxZk9tcjFBdnBIMW5hbUhUcFdXaVpVN2FwNUtac0FsWnVnVTZwVi1qWFZaa3RBN3g3eWhfN09ZN2o4d0NiNV9Tc21yRlNGOGtTRHNQYkdUWTh6MjFiMFBKdE1IdVhOZXhGNHJ4ODdzU3k5cHllZUNHYmFNZ0Q?oc=5",
    "time": "2026-12-27T20:55:00+08:00",
-   "summary": ""
-  },
-  {
-   "source": "South China Morning Post",
-   "title": "Political shake-ups, a dialect debate and choking haze: Singapore’s 2026",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPS20wSllSZlNMTXFTVjlmTUFWQndvYnZ5TElpQ2k1eHN6VG9xNlpvMkVENDNxbExNODU2Y2xiR0FBSWxRd2h2QjZUTjhvdml6aFFDbUgyNUkyckxnRktUcGxUU21yTDhBUGU1MnlIS1J2SEY5SmtsVmVLM1pxUlhweXo1eUo4WER2clNfVDcxZHhFdEFxZk9XRDNnUldVRWRtUG1nczFCWTQyNEhyX2RqUFRTU2habGxNZzVlXzc2dkdFUVV5U003ZdIByAFBVV95cUxPZWo3VFpEZjFmN2t1WWZqMDlVY0FSRWhfNGxyYmZMbWt2dTFMM2ZWV21xVUJZbVp4TC1pVWVDX25ueU1tMDUzamRlTGdreE5hNXZ3S0p2blE1Z3pncXJTMkI4RUt6LVpxY2xoQVhqVElnUkQtcTRVSnQ3TGl3RFFvczZDTFZwdEkyWDVSbnp5QlVqZ0ZmX1hqQjVlQ2JXdldaVlpsV0NqcnR2WWE3V2NUUWpjc2lmRGtFV2xWbnFlV09VSm1UTGN5Vg?oc=5",
-   "time": "2026-12-27T11:00:10+08:00",
-   "summary": ""
-  },
-  {
-   "source": "CNA",
-   "title": "CNA938 Rewind - When haze hits 'very unhealthy', do you need to wear your mask indoors as well? #SGToday",
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOVjk0M3VmYkxrMWo0c1ljT0RYS0kydktGcFhDYUVVQzYzdlNqTm5MRXlOanZKYmhFU1VkRE00ckhRdUhnOFVUWllBTjNyNUc4LWlLS1BrTzNYVlZLeWhEb0JaWXNndk02UHJhWFVzQUJobkw4eTd1X0VmZzl5ZTNuRldScDdvQmZINTNQc3Mwa3ZPX052S0c0dks1WkRMUUU3ZVdYUE5VR0d1UEpfMUw0S0NXZWhJY3VPTU5qVjl0emdCeGE0a0pQU2xubnNtTFcyOEVBR0pkNmEwaW9ZeW94eHNaZGZ6LXFmeUxSQ2Rrb2RXUXg3LWtJeHJkZU84a0VxUHc?oc=5",
-   "time": "2026-12-27T10:37:42+08:00",
    "summary": ""
   }
  ]
