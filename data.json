@@ -1,30 +1,20 @@
 {
- "updated": "2026-12-31T19:00:00+08:00",
+ "updated": "2027-01-01T03:00:00+08:00",
  "psi": {
-  "west": 31,
-  "east": 43,
-  "central": 32,
-  "south": 32,
-  "north": 31
+  "west": 26,
+  "east": 36,
+  "central": 31,
+  "south": 35,
+  "north": 28
  },
  "pm25": {
   "west": 7,
-  "east": 11,
-  "central": 7,
-  "south": 11,
-  "north": 4
+  "east": 9,
+  "central": 10,
+  "south": 13,
+  "north": 11
  },
  "hist": [
-  {
-   "t": "2026-12-20T08:00:00+08:00",
-   "psi": {
-    "west": 26,
-    "east": 27,
-    "central": 26,
-    "south": 31,
-    "north": 28
-   }
-  },
   {
    "t": "2026-12-20T13:00:00+08:00",
    "psi": {
@@ -494,9 +484,19 @@
     "south": 32,
     "north": 31
    }
+  },
+  {
+   "t": "2027-01-01T03:00:00+08:00",
+   "psi": {
+    "west": 26,
+    "east": 36,
+    "central": 31,
+    "south": 35,
+    "north": 28
+   }
   }
  ],
- "newsUpdated": "2026-12-31T19:36:26+08:00",
+ "newsUpdated": "2027-01-01T03:01:20+08:00",
  "news": [
   {
    "source": "CNA",
@@ -507,17 +507,24 @@
    "pinned": true
   },
   {
-   "source": "KLSE Screener",
-   "title": "HAZE: Moving beyond diplomacy to hold haze-linked businesses accountable",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNalVsbHhxSWtxMjVqeUs4dUxfM1lMZkJ6ODJsSDhSZkRtMnpCMVNfUjBldzZKT1Z1eDBnenFyeUx1OW1IamdJNHAtd0prLXJGd1IzU0hnODZHZmNrZDFvV19sbnRRMGhXWlZzZDcySjZfU0pTcjhRamw1RUNCUkpDRWZTLW9lc0pZbHFXOXhlYnZfQzFiWE5kazF4WTRXaHUxM1c5cERtSlFLN1haUGdxZ2NHMHVFQU9TOTAtUVFR?oc=5",
-   "time": "2026-12-31T00:00:03+08:00",
+   "source": "IQAir",
+   "title": "Air quality and haze in Sibigo",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1lakUtdnRmWk1LeE9ZU0RXSllYVUdWd2F1T0EybTVSTXB4MjdLTVF5WUVsTkN6c0ppazc5YmVnZ2RaMlRKN1ItQWlZeXlDU1N5YVlzNHliclVEcENCUlBYUHVtdkIxVEJJSGc?oc=5",
+   "time": "2026-12-31T18:08:20+08:00",
    "summary": ""
   },
   {
    "source": "CNA",
    "title": "CNA938 Rewind - Market Watch (12/10): Could the haze place more pressure on Indonesia's economy? #SGToday",
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQU3BHSTJhZzY5dHlNbmNMdklpTlR3NWwwYjE4emF1MU01XzVvWWtUY21aazFvMGcyNjI4X21xWFRzNFNCX19lbXFnbU5QSldpdGVOVEtDNDdOVVNGX2t4X1p3Wk8xVThaUFlzLWdBSjRRTG9UOVd6NUl0UDRRN0VzMllsbVhPSGZybXZPV1RuR3NzZXcwc1FyR3FDME1nZE9Mdkdjdk9XVmVieWl1Q1FhRmg3Y0x2ZFdla1lsSjdzWUQ2N0cwckJmMXdVT3VybWI4LUlkWVRkd0xUOF9vajlYUFFrWVpvSTlZTG9NamcxZUxzcWg0Wmx0WUJUSDhXd2s?oc=5",
-   "time": "2026-12-30T20:35:53+08:00",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPTFZiWmxfUHByaTVnQXcwZVRBV21HU2htVmVhZWQ2VTNGbFMxelZsc3ZheVpvdjlfNUFWS1dQOUl2R21zTHpWNmlDR3l5YkJ3RzJNQ1I5VTBKb21KUGs2NFRVb1J6VkdKWm1NRUUyd3dxTlhzdnBhVEpjSTVpUTRoVWxWd1ZLUWhWMVRNcmE1cjhUSHBQZ0lPck9EWXhzbGtER0xSbmVfY1ZlU1JBWWVQdWNYZUkzT2Flam5KaWloZHV4eXVwcmFGYzlTTVRPNnJWTlRjWWZuUWtYUFByRV9lVnhQVXJJbEVWd01SUF9JdHVuRW9CRlo3TGI2ejRNUlE?oc=5",
+   "time": "2026-12-31T10:26:08+08:00",
+   "summary": ""
+  },
+  {
+   "source": "KLSE Screener",
+   "title": "HAZE: Moving beyond diplomacy to hold haze-linked businesses accountable",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNalVsbHhxSWtxMjVqeUs4dUxfM1lMZkJ6ODJsSDhSZkRtMnpCMVNfUjBldzZKT1Z1eDBnenFyeUx1OW1IamdJNHAtd0prLXJGd1IzU0hnODZHZmNrZDFvV19sbnRRMGhXWlZzZDcySjZfU0pTcjhRamw1RUNCUkpDRWZTLW9lc0pZbHFXOXhlYnZfQzFiWE5kazF4WTRXaHUxM1c5cERtSlFLN1haUGdxZ2NHMHVFQU9TOTAtUVFR?oc=5",
+   "time": "2026-12-31T00:00:03+08:00",
    "summary": ""
   },
   {
