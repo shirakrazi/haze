@@ -1,30 +1,20 @@
 {
- "updated": "2026-12-31T11:00:00+08:00",
+ "updated": "2026-12-31T19:00:00+08:00",
  "psi": {
-  "west": 27,
-  "east": 42,
-  "central": 34,
-  "south": 36,
-  "north": 29
+  "west": 31,
+  "east": 43,
+  "central": 32,
+  "south": 32,
+  "north": 31
  },
  "pm25": {
-  "west": 11,
+  "west": 7,
   "east": 11,
   "central": 7,
   "south": 11,
-  "north": 8
+  "north": 4
  },
  "hist": [
-  {
-   "t": "2026-12-20T05:00:00+08:00",
-   "psi": {
-    "west": 27,
-    "east": 28,
-    "central": 26,
-    "south": 29,
-    "north": 29
-   }
-  },
   {
    "t": "2026-12-20T08:00:00+08:00",
    "psi": {
@@ -494,9 +484,19 @@
     "south": 36,
     "north": 29
    }
+  },
+  {
+   "t": "2026-12-31T19:00:00+08:00",
+   "psi": {
+    "west": 31,
+    "east": 43,
+    "central": 32,
+    "south": 32,
+    "north": 31
+   }
   }
  ],
- "newsUpdated": "2026-12-31T11:43:18+08:00",
+ "newsUpdated": "2026-12-31T19:36:26+08:00",
  "news": [
   {
    "source": "CNA",
@@ -516,15 +516,15 @@
   {
    "source": "CNA",
    "title": "CNA938 Rewind - Market Watch (12/10): Could the haze place more pressure on Indonesia's economy? #SGToday",
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPUkE2NW9SYWdlZjRFdFBoLXRGUFhUMU5hRy0tQ0FGRDNFRkhRS2tKbGtQV0JCZTJFSFUtTXVyS0huYTJWcUVNNjZDSzI0NW5CaVhSejNRazlPcnc4Nm5meG9IVVJNSlYwc2I2OGRwdjdSLWY4Q1k2NjRBSXZtOWs3OGJNRXNNZ1JlVGNhOS11U3RtVDJBczFjZmExT2NQV0VpU01hUXY1X0g2X2pTTzFaREZDcXRxbHNTQVJxZ2c5a2xTT2NOdF8yTFlTdmRUajBZem5JMTQ2NmVnNE1GQWJvSDdsZ2FGX2poSVdRTzlsa1NkTmVTcVl0LWYxYmtzUzg?oc=5",
-   "time": "2026-12-30T11:18:56+08:00",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQU3BHSTJhZzY5dHlNbmNMdklpTlR3NWwwYjE4emF1MU01XzVvWWtUY21aazFvMGcyNjI4X21xWFRzNFNCX19lbXFnbU5QSldpdGVOVEtDNDdOVVNGX2t4X1p3Wk8xVThaUFlzLWdBSjRRTG9UOVd6NUl0UDRRN0VzMllsbVhPSGZybXZPV1RuR3NzZXcwc1FyR3FDME1nZE9Mdkdjdk9XVmVieWl1Q1FhRmg3Y0x2ZFdla1lsSjdzWUQ2N0cwckJmMXdVT3VybWI4LUlkWVRkd0xUOF9vajlYUFFrWVpvSTlZTG9NamcxZUxzcWg0Wmx0WUJUSDhXd2s?oc=5",
+   "time": "2026-12-30T20:35:53+08:00",
    "summary": ""
   },
   {
-   "source": "SPOTV NOW",
-   "title": "When MotoGP raced through one of Malaysia’s worst haze episodes",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZFJJMllsM0hTbk4wY2hTMlNLVWNzdFg1Q1gtYXBxZzkwX3FtWHNSRGN4S29fNkhjZXZMN1ZhRFhPTVRYZmIza2ZnanVsNXU2eWhfR3FWQzBMUHNnLVJ0cG1lS1VSeHoxSkt6NXVSZFFBQ3lnbUoxZEp4UHNDZnllUUZJdFkyVkhsMnVVSVFpOW0ycGpwOHZMcA?oc=5",
-   "time": "2026-12-29T16:47:03+08:00",
+   "source": "IQAir",
+   "title": "Air quality and haze in Blangkejeren",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LS0wtUFNaSGphMk9rZnc5UW04RUtLeklKR08yNTdyMVN5UVNXVHRFZ3Q2VlhzWlJoUDBVRTQwdzdrMGxlVW9qU3V0RkthLXhqZ1BfZTR4R2xRazg2aW93VGNOOHk4aGpzX3dQSldyQ3NZdzdHWVE?oc=5",
+   "time": "2026-12-30T13:37:02+08:00",
    "summary": ""
   }
  ]
