@@ -1,30 +1,20 @@
 {
- "updated": "2027-01-01T03:00:00+08:00",
+ "updated": "2027-01-01T08:00:00+08:00",
  "psi": {
-  "west": 26,
-  "east": 36,
-  "central": 31,
-  "south": 35,
-  "north": 28
+  "west": 39,
+  "east": 34,
+  "central": 33,
+  "south": 38,
+  "north": 32
  },
  "pm25": {
-  "west": 7,
+  "west": 18,
   "east": 9,
-  "central": 10,
-  "south": 13,
-  "north": 11
+  "central": 4,
+  "south": 7,
+  "north": 9
  },
  "hist": [
-  {
-   "t": "2026-12-20T13:00:00+08:00",
-   "psi": {
-    "west": 25,
-    "east": 24,
-    "central": 23,
-    "south": 29,
-    "north": 24
-   }
-  },
   {
    "t": "2026-12-20T18:00:00+08:00",
    "psi": {
@@ -494,9 +484,19 @@
     "south": 35,
     "north": 28
    }
+  },
+  {
+   "t": "2027-01-01T08:00:00+08:00",
+   "psi": {
+    "west": 39,
+    "east": 34,
+    "central": 33,
+    "south": 38,
+    "north": 32
+   }
   }
  ],
- "newsUpdated": "2027-01-01T03:01:20+08:00",
+ "newsUpdated": "2027-01-01T08:08:47+08:00",
  "news": [
   {
    "source": "CNA",
@@ -511,6 +511,13 @@
    "title": "Air quality and haze in Sibigo",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1lakUtdnRmWk1LeE9ZU0RXSllYVUdWd2F1T0EybTVSTXB4MjdLTVF5WUVsTkN6c0ppazc5YmVnZ2RaMlRKN1ItQWlZeXlDU1N5YVlzNHliclVEcENCUlBYUHVtdkIxVEJJSGc?oc=5",
    "time": "2026-12-31T18:08:20+08:00",
+   "summary": ""
+  },
+  {
+   "source": "IQAir",
+   "title": "Air quality and haze in Gosong Telaga",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1uVXlrbDQ5UFRHQ3lUVmNqcUtpeUNKeFRrU1dHRjU2RzFlX0dNSnlzWlVfY3lkMGgxTlVBTENON1Q4SHRscXcydk9zN29QVElVNDdUckplZld3VXM5YVBOMV81R0p2NHlDcGQ4SjZqZXpWOFU?oc=5",
+   "time": "2026-12-31T14:15:48+08:00",
    "summary": ""
   },
   {
