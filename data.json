@@ -1,30 +1,20 @@
 {
- "updated": "2027-01-01T14:00:00+08:00",
+ "updated": "2027-01-01T23:00:00+08:00",
  "psi": {
-  "west": 40,
-  "east": 32,
-  "central": 31,
-  "south": 35,
-  "north": 30
+  "west": 36,
+  "east": 28,
+  "central": 29,
+  "south": 28,
+  "north": 28
  },
  "pm25": {
   "west": 4,
-  "east": 3,
-  "central": 5,
-  "south": 6,
-  "north": 3
+  "east": 4,
+  "central": 4,
+  "south": 4,
+  "north": 7
  },
  "hist": [
-  {
-   "t": "2026-12-20T23:00:00+08:00",
-   "psi": {
-    "west": 22,
-    "east": 19,
-    "central": 23,
-    "south": 25,
-    "north": 20
-   }
-  },
   {
    "t": "2026-12-21T03:00:00+08:00",
    "psi": {
@@ -494,9 +484,19 @@
     "south": 35,
     "north": 30
    }
+  },
+  {
+   "t": "2027-01-01T23:00:00+08:00",
+   "psi": {
+    "west": 36,
+    "east": 28,
+    "central": 29,
+    "south": 28,
+    "north": 28
+   }
   }
  ],
- "newsUpdated": "2027-01-01T14:53:11+08:00",
+ "newsUpdated": "2027-01-01T23:36:09+08:00",
  "news": [
   {
    "source": "CNA",
@@ -508,16 +508,23 @@
   },
   {
    "source": "CNA",
-   "title": "Deep Dive - Does air-con keep you safe from haze? What we might be getting wrong about haze safety",
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPQ2pYQVFFN3JmdFJZd0J0X2tIaE5wSEJYVThHNHNkTEJkN0xHWHppc01nN3dNbEFUQWUwNnNLM2pabmdOVXVHRE95VHhiNV9rOFRGOFFFTTdicHY1SkpQNW5mWlpPZU9TaEw5eFpsWTFzRnhMMXE1SkJuek1vRlJiM3JDdUNIaTctX2o2VlJRWW5NajNMLUgtcTEtMWVKUVRyVjJHWDZIRHM2NFpLa0YyalZYeVlBa3FRa2VhNmxGdGMzVVlwckhKM0lXQnI1bjUxdjNfWmZsZ2Y0SHg3NF9Gbm9hQmpTemJma0h5ekZLWTBVUk9XNVFiYk5mZ3BDNDQ?oc=5",
-   "time": "2027-01-01T04:01:28+08:00",
+   "title": "CNA938 Rewind - Market Watch (12/10): Could the haze place more pressure on Indonesia's economy? #SGToday",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNX3FWUDdXYmF6TjNjQXlFUDllRE8tTkhidTV6dGJlQ3JLMWpuc1FuSmdRRHAxUmk3ZWFnMWxtNzU2b3F6dDBac2ZkQ3Budk5XQ2NDdEEwWURodEZjMlRNYmJOZ2J6UUJYTC1tVy0teTAtUGJhb1VKR3FheXlHdWJmNVo0ZDhsUER5ZEdNVW9pNUxpZ0FjZG1FZnVRWjhDRUNtZ3NzVHh1bHRkMDVvNVZwaURTOVhnOGdnU2hnVUFSUnhPVVo3N19ndjRwMHA4TFFWSWFwNklTNElUSW9aT2hQMUFOSEoteDJ3ZUVlRFVvWUlNZ0JwNU56TTJpeG5hakk?oc=5",
+   "time": "2027-01-01T18:03:55+08:00",
+   "summary": ""
+  },
+  {
+   "source": "IQAir",
+   "title": "Air quality and haze in Sarikei",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE50aWc1ZWdqNTZmTkhUM3dKa25HeWxxaFE0RW1UMHp0aGhjTHhHdjF6c0FLZEFSVzZxRkd1TmdfYldiSzN3MndxM3BuUjVmcVI4d29mMG9hb2dLYUt5UHhlVzNycG1mRGExSXNLTHpn?oc=5",
+   "time": "2027-01-01T14:16:06+08:00",
    "summary": ""
   },
   {
    "source": "CNA",
-   "title": "CNA938 Rewind - Market Watch (12/10): Could the haze place more pressure on Indonesia's economy? #SGToday",
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMVVSbXNfMzNvbi1hUDM5NXdzdnpBQ1dVbVpqZ0E1Y3dUbmsyWFV2Wm5CNl9HakpxREVOVlR2cG9ESzk0Y0xLRWc1LUE5LTFQVjYyVk9mQ3lxS2JReWFUeXl2bGs5SXhSS0w5SXN2Q1c2WUlnaXM2R3dYYldPakR2ZTV1TndHZnFEMDZtbFd1NnJGR0tyZU43RGliWWhQQ0J5clhMWUN1MGRaRHNtMU92Slp5SEg2MjlwemJhTWVTTS1YallHVGV2OGtsMTJYN2t1aU5uckctUXdpTlVpbEljdEl1UG0tMzgxZTBTa2YzYlFWWjZfMmFMbmp0NmlJYzA?oc=5",
-   "time": "2026-12-31T19:52:30+08:00",
+   "title": "Deep Dive - Does air-con keep you safe from haze? What we might be getting wrong about haze safety",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPQ2pYQVFFN3JmdFJZd0J0X2tIaE5wSEJYVThHNHNkTEJkN0xHWHppc01nN3dNbEFUQWUwNnNLM2pabmdOVXVHRE95VHhiNV9rOFRGOFFFTTdicHY1SkpQNW5mWlpPZU9TaEw5eFpsWTFzRnhMMXE1SkJuek1vRlJiM3JDdUNIaTctX2o2VlJRWW5NajNMLUgtcTEtMWVKUVRyVjJHWDZIRHM2NFpLa0YyalZYeVlBa3FRa2VhNmxGdGMzVVlwckhKM0lXQnI1bjUxdjNfWmZsZ2Y0SHg3NF9Gbm9hQmpTemJma0h5ekZLWTBVUk9XNVFiYk5mZ3BDNDQ?oc=5",
+   "time": "2027-01-01T04:01:28+08:00",
    "summary": ""
   },
   {
@@ -532,13 +539,6 @@
    "title": "Air quality and haze in Gosong Telaga",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1uVXlrbDQ5UFRHQ3lUVmNqcUtpeUNKeFRrU1dHRjU2RzFlX0dNSnlzWlVfY3lkMGgxTlVBTENON1Q4SHRscXcydk9zN29QVElVNDdUckplZld3VXM5YVBOMV81R0p2NHlDcGQ4SjZqZXpWOFU?oc=5",
    "time": "2026-12-31T14:15:48+08:00",
-   "summary": ""
-  },
-  {
-   "source": "IQAir",
-   "title": "Air quality and haze in Tideng Pale",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObEdzWjhMcVRXSDgyMGpYUFptWnNRVm5hZ0ZoNTItVjBBTU1NUWMtdjZDV0M5RUxfTUZWamQ1NXpOVURlSlI5bDhtcVlnbGhha2pFN2tNbE9ha1FKN1dEWDRFc3ZVNFJEa0VBUVduNzBPX24xTS01cGRqMEVwQmpiRQ?oc=5",
-   "time": "2026-12-31T13:11:08+08:00",
    "summary": ""
   },
   {
