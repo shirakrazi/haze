@@ -1,30 +1,20 @@
 {
- "updated": "2027-01-01T23:00:00+08:00",
+ "updated": "2027-01-02T05:00:00+08:00",
  "psi": {
-  "west": 36,
-  "east": 28,
-  "central": 29,
-  "south": 28,
-  "north": 28
+  "west": 32,
+  "east": 27,
+  "central": 24,
+  "south": 24,
+  "north": 26
  },
  "pm25": {
-  "west": 4,
-  "east": 4,
-  "central": 4,
-  "south": 4,
-  "north": 7
+  "west": 6,
+  "east": 12,
+  "central": 5,
+  "south": 6,
+  "north": 4
  },
  "hist": [
-  {
-   "t": "2026-12-21T03:00:00+08:00",
-   "psi": {
-    "west": 21,
-    "east": 19,
-    "central": 23,
-    "south": 26,
-    "north": 23
-   }
-  },
   {
    "t": "2026-12-21T06:00:00+08:00",
    "psi": {
@@ -494,9 +484,19 @@
     "south": 28,
     "north": 28
    }
+  },
+  {
+   "t": "2027-01-02T05:00:00+08:00",
+   "psi": {
+    "west": 32,
+    "east": 27,
+    "central": 24,
+    "south": 24,
+    "north": 26
+   }
   }
  ],
- "newsUpdated": "2027-01-01T23:36:09+08:00",
+ "newsUpdated": "2027-01-02T05:49:39+08:00",
  "news": [
   {
    "source": "CNA",
@@ -505,6 +505,13 @@
    "time": "",
    "summary": "Added by the page owner. Open the article for CNA's full report.",
    "pinned": true
+  },
+  {
+   "source": "CNA",
+   "title": "CNA938 Rewind - When haze hits 'very unhealthy', do you need to wear your mask indoors as well? #SGToday",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPYjJoOHFERGJiNFRYTU5CVXRIamd1MS0wcnozSHRscFhDeDdkaF9VSW9mYmtsVl9laGQ3SEduQTkzOE1aMk12MUEyZjFaSk5IS0Q2aEhka21kY1Y1RWVPaXNmUGJ6S2owbTJSbnljbV9hMVVjMVJaS25uVXhDem1jY2RpeWFTenpLdFhSRHdPbTVVSGV6QzB1bDlNZ1ZBanpERTNLYjNsSXN0VHRPS0xCeldHZld3Q0pCU1BkWHB4QUtFUWNvRE9tdFRRb0p0bDJsLTJ5WGMtZFFfdWFiNGNqZEJLUXpzclFqZnNvMGtHdXdvWk1YUnZYR0h3OVNXSV9wcVE?oc=5",
+   "time": "2027-01-02T01:24:46+08:00",
+   "summary": ""
   },
   {
    "source": "CNA",
@@ -539,13 +546,6 @@
    "title": "Air quality and haze in Gosong Telaga",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1uVXlrbDQ5UFRHQ3lUVmNqcUtpeUNKeFRrU1dHRjU2RzFlX0dNSnlzWlVfY3lkMGgxTlVBTENON1Q4SHRscXcydk9zN29QVElVNDdUckplZld3VXM5YVBOMV81R0p2NHlDcGQ4SjZqZXpWOFU?oc=5",
    "time": "2026-12-31T14:15:48+08:00",
-   "summary": ""
-  },
-  {
-   "source": "KLSE Screener",
-   "title": "HAZE: Moving beyond diplomacy to hold haze-linked businesses accountable",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNalVsbHhxSWtxMjVqeUs4dUxfM1lMZkJ6ODJsSDhSZkRtMnpCMVNfUjBldzZKT1Z1eDBnenFyeUx1OW1IamdJNHAtd0prLXJGd1IzU0hnODZHZmNrZDFvV19sbnRRMGhXWlZzZDcySjZfU0pTcjhRamw1RUNCUkpDRWZTLW9lc0pZbHFXOXhlYnZfQzFiWE5kazF4WTRXaHUxM1c5cERtSlFLN1haUGdxZ2NHMHVFQU9TOTAtUVFR?oc=5",
-   "time": "2026-12-31T00:00:03+08:00",
    "summary": ""
   }
  ]
