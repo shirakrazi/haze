@@ -1,30 +1,20 @@
 {
- "updated": "2027-01-02T10:00:00+08:00",
+ "updated": "2027-01-02T17:00:00+08:00",
  "psi": {
-  "west": 25,
-  "east": 25,
-  "central": 23,
-  "south": 24,
-  "north": 24
+  "west": 28,
+  "east": 27,
+  "central": 27,
+  "south": 27,
+  "north": 28
  },
  "pm25": {
   "west": 13,
-  "east": 8,
-  "central": 12,
-  "south": 12,
+  "east": 5,
+  "central": 9,
+  "south": 8,
   "north": 10
  },
  "hist": [
-  {
-   "t": "2026-12-21T09:00:00+08:00",
-   "psi": {
-    "west": 23,
-    "east": 22,
-    "central": 26,
-    "south": 25,
-    "north": 26
-   }
-  },
   {
    "t": "2026-12-21T16:00:00+08:00",
    "psi": {
@@ -494,9 +484,19 @@
     "south": 24,
     "north": 24
    }
+  },
+  {
+   "t": "2027-01-02T17:00:00+08:00",
+   "psi": {
+    "west": 28,
+    "east": 27,
+    "central": 27,
+    "south": 27,
+    "north": 28
+   }
   }
  ],
- "newsUpdated": "2027-01-02T10:25:48+08:00",
+ "newsUpdated": "2027-01-02T17:28:04+08:00",
  "news": [
   {
    "source": "CNA",
@@ -508,16 +508,16 @@
   },
   {
    "source": "CNA",
-   "title": "CNA938 Rewind - When haze hits 'very unhealthy', do you need to wear your mask indoors as well? #SGToday",
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPYjJoOHFERGJiNFRYTU5CVXRIamd1MS0wcnozSHRscFhDeDdkaF9VSW9mYmtsVl9laGQ3SEduQTkzOE1aMk12MUEyZjFaSk5IS0Q2aEhka21kY1Y1RWVPaXNmUGJ6S2owbTJSbnljbV9hMVVjMVJaS25uVXhDem1jY2RpeWFTenpLdFhSRHdPbTVVSGV6QzB1bDlNZ1ZBanpERTNLYjNsSXN0VHRPS0xCeldHZld3Q0pCU1BkWHB4QUtFUWNvRE9tdFRRb0p0bDJsLTJ5WGMtZFFfdWFiNGNqZEJLUXpzclFqZnNvMGtHdXdvWk1YUnZYR0h3OVNXSV9wcVE?oc=5",
-   "time": "2027-01-02T01:24:46+08:00",
+   "title": "CNA938 Rewind - Market Watch (12/10): Could the haze place more pressure on Indonesia's economy? #SGToday",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQSU5qb0hVaUZDVHBJcXdTREV0bV9ja2hkSzhvZ3FTeS1STXROdk9ZdHgyUC0wdnZlZmNLdXQyRVVhVk8weTB3eWNBNG1SYU1nd1J0OFhkRURtQVBscU1LeHplR1V6dFpKdGd2a3AxTkY4OFBQQ3dpZ3VfOUlKUEtLSmM5NFJnSnBtbVNzalQ3Sl9TWGpDcUliY0xMU3YyQzRKU3ZyUktxSnc3LWJiUDlROENmVU04S1NldGxmSmNPeEl1dkUxNlB1bWlITFJRSWtZV2tEc1hpR3NZOGtMQXhLeEFTNmpKSTZQMVZjdDFoSmwyVmRhRFNpUUpHR3diMVE?oc=5",
+   "time": "2027-01-02T03:06:41+08:00",
    "summary": ""
   },
   {
    "source": "CNA",
-   "title": "CNA938 Rewind - Market Watch (12/10): Could the haze place more pressure on Indonesia's economy? #SGToday",
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNX3FWUDdXYmF6TjNjQXlFUDllRE8tTkhidTV6dGJlQ3JLMWpuc1FuSmdRRHAxUmk3ZWFnMWxtNzU2b3F6dDBac2ZkQ3Budk5XQ2NDdEEwWURodEZjMlRNYmJOZ2J6UUJYTC1tVy0teTAtUGJhb1VKR3FheXlHdWJmNVo0ZDhsUER5ZEdNVW9pNUxpZ0FjZG1FZnVRWjhDRUNtZ3NzVHh1bHRkMDVvNVZwaURTOVhnOGdnU2hnVUFSUnhPVVo3N19ndjRwMHA4TFFWSWFwNklTNElUSW9aT2hQMUFOSEoteDJ3ZUVlRFVvWUlNZ0JwNU56TTJpeG5hakk?oc=5",
-   "time": "2027-01-01T18:03:55+08:00",
+   "title": "CNA938 Rewind - When haze hits 'very unhealthy', do you need to wear your mask indoors as well? #SGToday",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPYjJoOHFERGJiNFRYTU5CVXRIamd1MS0wcnozSHRscFhDeDdkaF9VSW9mYmtsVl9laGQ3SEduQTkzOE1aMk12MUEyZjFaSk5IS0Q2aEhka21kY1Y1RWVPaXNmUGJ6S2owbTJSbnljbV9hMVVjMVJaS25uVXhDem1jY2RpeWFTenpLdFhSRHdPbTVVSGV6QzB1bDlNZ1ZBanpERTNLYjNsSXN0VHRPS0xCeldHZld3Q0pCU1BkWHB4QUtFUWNvRE9tdFRRb0p0bDJsLTJ5WGMtZFFfdWFiNGNqZEJLUXpzclFqZnNvMGtHdXdvWk1YUnZYR0h3OVNXSV9wcVE?oc=5",
+   "time": "2027-01-02T01:24:46+08:00",
    "summary": ""
   },
   {
@@ -539,13 +539,6 @@
    "title": "Air quality and haze in Sibigo",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1lakUtdnRmWk1LeE9ZU0RXSllYVUdWd2F1T0EybTVSTXB4MjdLTVF5WUVsTkN6c0ppazc5YmVnZ2RaMlRKN1ItQWlZeXlDU1N5YVlzNHliclVEcENCUlBYUHVtdkIxVEJJSGc?oc=5",
    "time": "2026-12-31T18:08:20+08:00",
-   "summary": ""
-  },
-  {
-   "source": "IQAir",
-   "title": "Air quality and haze in Gosong Telaga",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1uVXlrbDQ5UFRHQ3lUVmNqcUtpeUNKeFRrU1dHRjU2RzFlX0dNSnlzWlVfY3lkMGgxTlVBTENON1Q4SHRscXcydk9zN29QVElVNDdUckplZld3VXM5YVBOMV81R0p2NHlDcGQ4SjZqZXpWOFU?oc=5",
-   "time": "2026-12-31T14:15:48+08:00",
    "summary": ""
   }
  ]
