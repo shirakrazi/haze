@@ -1,30 +1,20 @@
 {
- "updated": "2027-01-02T17:00:00+08:00",
+ "updated": "2027-01-03T00:00:00+08:00",
  "psi": {
-  "west": 28,
-  "east": 27,
-  "central": 27,
-  "south": 27,
-  "north": 28
+  "west": 33,
+  "east": 30,
+  "central": 31,
+  "south": 32,
+  "north": 31
  },
  "pm25": {
-  "west": 13,
+  "west": 7,
   "east": 5,
   "central": 9,
-  "south": 8,
-  "north": 10
+  "south": 10,
+  "north": 6
  },
  "hist": [
-  {
-   "t": "2026-12-21T16:00:00+08:00",
-   "psi": {
-    "west": 28,
-    "east": 33,
-    "central": 32,
-    "south": 31,
-    "north": 32
-   }
-  },
   {
    "t": "2026-12-22T02:00:00+08:00",
    "psi": {
@@ -494,9 +484,19 @@
     "south": 27,
     "north": 28
    }
+  },
+  {
+   "t": "2027-01-03T00:00:00+08:00",
+   "psi": {
+    "west": 33,
+    "east": 30,
+    "central": 31,
+    "south": 32,
+    "north": 31
+   }
   }
  ],
- "newsUpdated": "2027-01-02T17:28:04+08:00",
+ "newsUpdated": "2027-01-03T00:29:37+08:00",
  "news": [
   {
    "source": "CNA",
@@ -505,6 +505,20 @@
    "time": "",
    "summary": "Added by the page owner. Open the article for CNA's full report.",
    "pinned": true
+  },
+  {
+   "source": "GMA Network",
+   "title": "Malabon air quality 'very unhealthy,' Navotas 'unhealthy for sensitive groups' on Saturday morning — DENR-EMB",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOeGc0VTY5QzRBT1F6N09ZT2k4eVNZZ2JpbWU5RnkyU1E1b1lfc090bHA3TmJjRDFpY0ZoWndNSC1aYXczOXVDVEc2aC1FalBQQWJId1VmNlB3bkdOMFdRYTZmNnNpal9OcDNoRDcyZE5VOUpZR2lPNF83SURERHZUX2JDZnNfVU9xSmc4d1V0Zi1Qb0ZkT2FNSjVzUnlaTVptald6OGpFSjRkNG50Y3FHTTVHTUZZTmUzam5ISFlIMVN1MnUzUUhKaHU0Q2l2aWl5aVVvdG9yZjNFclZZTkxsZXFxVERBd3I0OTJTOHg3X0t2eGQ2ckh1c1ZR0gH_AUFVX3lxTFBwNF8xRlFWTnVyNXhlUHkxSURmd1FObTluX1Y5dnlPQXFpVnZCbXhkUldxamdlSDI1dG1MdEE5aEZhQS1DVGxWU0h6OU9CRi1QdzBrUHlZTUROcjZFSEhhWnM2eE9GMVlqRUdpWGNhZWZEejdXYXFzWWdQWUE2Q0hycldJcHFsbVc4bDdIN2ZXam5NTVBmNlFIUXJhR0xCcTRRejdWbkMxRXpwUDRrRjNlcHBzT0VER3MyaldGQWVJWlVxY0VxTVBBaU41Q3RvX0VYUEkySWRBbFppODZBWURHQ2ktN2ZzUy1qeGR0cWJQcmc2R001VGtUa1hDRmoxNA?oc=5",
+   "time": "2027-01-02T19:28:58+08:00",
+   "summary": ""
+  },
+  {
+   "source": "East Asia Forum",
+   "title": "ASEAN struggles to clear Indonesia’s haze",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMnAwbUlNSHV6d3MycWlKekRVQjhvU0xEZ1JmcWhDeF94N2lVWDc3X2dlX2xjbVJfNmpXMFB4QkFqYWQ2eTFoTEl4bzVQNTlxeV9KV0U5Vk9EWmNnRktTYlVfdF9tenZpUG0wemcxOWpxb0w3M25tdVdoS3BNeVJJeFBDRG8?oc=5",
+   "time": "2027-01-02T19:00:00+08:00",
+   "summary": ""
   },
   {
    "source": "CNA",
@@ -532,13 +546,6 @@
    "title": "Deep Dive - Does air-con keep you safe from haze? What we might be getting wrong about haze safety",
    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPQ2pYQVFFN3JmdFJZd0J0X2tIaE5wSEJYVThHNHNkTEJkN0xHWHppc01nN3dNbEFUQWUwNnNLM2pabmdOVXVHRE95VHhiNV9rOFRGOFFFTTdicHY1SkpQNW5mWlpPZU9TaEw5eFpsWTFzRnhMMXE1SkJuek1vRlJiM3JDdUNIaTctX2o2VlJRWW5NajNMLUgtcTEtMWVKUVRyVjJHWDZIRHM2NFpLa0YyalZYeVlBa3FRa2VhNmxGdGMzVVlwckhKM0lXQnI1bjUxdjNfWmZsZ2Y0SHg3NF9Gbm9hQmpTemJma0h5ekZLWTBVUk9XNVFiYk5mZ3BDNDQ?oc=5",
    "time": "2027-01-01T04:01:28+08:00",
-   "summary": ""
-  },
-  {
-   "source": "IQAir",
-   "title": "Air quality and haze in Sibigo",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1lakUtdnRmWk1LeE9ZU0RXSllYVUdWd2F1T0EybTVSTXB4MjdLTVF5WUVsTkN6c0ppazc5YmVnZ2RaMlRKN1ItQWlZeXlDU1N5YVlzNHliclVEcENCUlBYUHVtdkIxVEJJSGc?oc=5",
-   "time": "2026-12-31T18:08:20+08:00",
    "summary": ""
   }
  ]
